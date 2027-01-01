@@ -1,5 +1,9 @@
 # 小墨学习岛（Xiaomo Island）
 
+> [English](README.en.md) · **协议**：[MIT](LICENSE)
+
+![小墨学习岛界面总览](docs/assets/overview.jpg)
+
 离线运行的小学（含三年级）语数英互动学习平台，包含 **Web 互动网站**、**Kotlin + Jetpack Compose 安卓 App**、**教材抽取与内容生成工具链**以及可选的本机 AI 老师服务。
 
 > ⚠️ **版权声明**：本开源仓库**不包含**任何受版权保护的教材 PDF、扫描页图片、音频或大体积模型文件。请从合法渠道自行准备教材放入 `textbooks/` 目录，再使用 `tools/` 下的脚本生成本地学习内容与离线包。

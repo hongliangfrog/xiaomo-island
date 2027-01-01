@@ -1,9 +1,9 @@
 <div align="center">
 
-# 小墨学习岛（Xiaomo Island）
+# Xiaomo Island (小墨学习岛)
 
-**离线优先的小学语数英互动学习平台**  
-Web 网站 + 安卓 App · 教材抽取与生成工具链 · 可选本机 AI 老师服务 · 自备教材开箱即用
+**An offline-first primary-school Chinese / Math / English interactive learning platform**  
+Web + Android App · Textbook extraction & generation tools · Optional local AI tutor server · Bring your own textbooks
 
 <p>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square" alt="License MIT" /></a>
@@ -14,71 +14,42 @@ Web 网站 + 安卓 App · 教材抽取与生成工具链 · 可选本机 AI 老
 </p>
 
 <p>
-  <a href="README.en.md">English</a> ·
-  <a href="#快速开始">快速开始</a> ·
-  <a href="#目录结构">目录结构</a> ·
+  <a href="README.zh-CN.md">中文说明</a> ·
+  <a href="#quick-start">Quick Start</a> ·
+  <a href="#structure">Structure</a> ·
   <a href="LICENSE">MIT License</a>
 </p>
 
-<img src="docs/assets/overview.jpg" width="860" alt="小墨学习岛 12 宫格界面总览" />
+<img src="docs/assets/overview.jpg" width="860" alt="Xiaomo Island 12-screen overview" />
 
 </div>
 
 ---
 
-离线运行的小学（含三年级）语数英互动学习平台，包含 **Web 互动网站**、**Kotlin + Jetpack Compose 安卓 App**、**教材抽取与内容生成工具链**以及可选的本机 AI 老师服务。
+An **offline-first primary-school (Grade 3+) Chinese / Math / English interactive learning platform**, featuring a **Web app**, **Kotlin + Jetpack Compose Android app**, content-extraction & generation tools, and an optional local AI tutor server.
 
-> ⚠️ **版权声明**：本开源仓库**不包含**任何受版权保护的教材 PDF、扫描页图片、音频或大体积模型文件。请从合法渠道自行准备教材放入 `textbooks/` 目录，再使用 `tools/` 下的脚本生成本地学习内容与离线包。
+> ⚠️ **Copyright Notice**: This repository contains **code and tools only** — no copyrighted textbook PDFs, scanned pages, audio, or large model weights are included. Please supply your own legally obtained textbooks in `textbooks/` and run the scripts under `tools/`.
 
-## 目录结构
+## Structure
 
 ```text
-web/          网页端源码：chinese、math、english、shared
-android/      Kotlin + Jetpack Compose 安卓工程
-tools/        内容抽取、网页生成、安卓资源构建、测试与本机 AI 老师服务
-docs/         方案、设计与说明文档
-index.html    网页端总入口
-学习报告.html  学习进度与报告视图
-start_xiaomo.sh  启动本机 AI 老师服务（可选）
+web/             Web app source: chinese, math, english, shared
+android/         Kotlin + Jetpack Compose Android project
+tools/           Content extraction, page generators, Android asset builders, optional AI tutor server
+docs/            Design & planning docs
+index.html       Web entry point
+start_xiaomo.sh  Optional local AI tutor server launcher
 ```
 
-## 快速开始
+## Quick Start
 
-### 1. 准备教材（自带）
-将你的教材 PDF 按如下目录结构放入 `textbooks/`：
-```text
-textbooks/
-├── people/   # 人教版等
-├── primary/  # 小学各年级
-└── new/      # 新版教材
-```
+1. **Web Preview**: open `index.html` in a browser, or run `python3 -m http.server 8000`.
+2. **Android Build**:
+   ```bash
+   cd android && ./gradlew assembleDebug
+   ```
+3. **Optional AI Tutor Server**: create `tools/.venv/`, place a `sherpa-onnx` model under `tools/agent/models/`, and run `./start_xiaomo.sh`.
 
-### 2. 网页端预览
-直接用浏览器打开根目录 `index.html`，或启动本地静态服务器：
-```bash
-python3 -m http.server 8000
-```
+## License
 
-### 3. 本机 AI 老师服务（可选）
-如需离线语音识别 / 语音合成与 AI 对话：
-1. 创建虚拟环境 `tools/.venv/` 并安装依赖；
-2. 自行下载 `sherpa-onnx` 模型放到 `tools/agent/models/`；
-3. 运行 `./start_xiaomo.sh`。
-
-### 4. 安卓端构建
-```bash
-cd android
-./gradlew assembleDebug
-```
-> 提示：如需打包离线教材资源，先运行 `tools/` 下对应的 `android_*.py` 脚本生成 `android/app/src/main/assets/` 内容。
-
-## 常用检查
-
-```bash
-python3 -m compileall -q tools
-python3 tools/t_names.py
-```
-
-## 开源协议
-
-[MIT License](LICENSE)
+[MIT](LICENSE)

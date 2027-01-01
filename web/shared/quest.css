@@ -1,0 +1,64 @@
+.stage3d{position:relative;width:100%;border-radius:22px;overflow:hidden;background:radial-gradient(circle at 50% 35%,#fffaf0,#f1e6d0)}
+.stage3d canvas{display:block;width:100%!important;touch-action:none}
+.hero-chip{padding:3px 12px 3px 4px}
+.hero-chip img,.hero-chip>span:first-child{width:30px;height:30px;border-radius:50%;object-fit:cover;background:#FFF3C9;display:grid;place-items:center}
+#coin-count{font-weight:600}#coin-count.bump{animation:bump .4s}
+.fly-coin{position:fixed;z-index:300;font-size:26px;transition:all .8s cubic-bezier(.5,-.3,.6,1);pointer-events:none;margin:-13px 0 0 -13px}
+.quest-chip{background:linear-gradient(135deg,#FFE7A6,#FFD0A0)}
+/* 地图 */
+.qm-hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap;padding:20px 24px;background:linear-gradient(120deg,#FFF3D6,#fff 70%)}
+.qm-hero h1{margin:0;font-family:var(--kaiM);font-size:32px}
+.qm-face{width:96px;height:96px;border-radius:50%;overflow:hidden;background:#FFF3C9;box-shadow:inset 0 0 0 4px #fff,var(--sh);flex-shrink:0}
+.qm-face img{width:100%;height:100%;object-fit:cover}
+.qm-stats{display:flex;gap:14px}.qm-stats div{background:#fff;border-radius:16px;padding:8px 14px;text-align:center;font-size:14px;color:var(--ink2);box-shadow:var(--sh)}
+.qm-stats b{display:block;font-size:22px;color:var(--ink)}
+.qm-unit{margin-top:18px;padding:18px 22px}
+.qm-uhead{display:flex;gap:10px;align-items:center}.qm-uhead h2{margin:0;font-family:var(--kaiM);font-size:24px;flex:1}
+.qm-uico{font-size:30px}
+.qm-path{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px 14px;padding:14px 4px 6px;position:relative}
+.qm-node{position:relative;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;padding:8px 4px;transform:translateY(calc(var(--x) * 10px));transition:transform .2s}
+.qm-node:hover{transform:translateY(calc(var(--x) * 10px - 4px))}
+.qm-ball{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-size:32px;background:radial-gradient(circle at 35% 30%,#fff,var(--u2) 40%,var(--u));
+  color:#fff;box-shadow:0 6px 0 rgba(0,0,0,.15),0 10px 20px rgba(0,0,0,.12);text-shadow:0 2px 3px #0003;font-weight:700}
+.qm-node.done .qm-ball{background:radial-gradient(circle at 35% 30%,#FFF6C8,#F7C948 45%,#D9951C);font-size:36px}
+.qm-node.lock .qm-ball{background:#E6DED0;color:#9a9080;box-shadow:none;font-size:26px}
+.qm-node.cur .qm-ball{animation:pulse 1.6s infinite;outline:4px solid #fff}
+.qm-name{font-size:15px;text-align:center;line-height:1.35;max-width:150px}
+.qm-stars{color:#F2B135;letter-spacing:2px;font-size:15px}
+.qm-me{position:absolute;top:-34px;width:52px;height:52px;border-radius:50%;background:#fff;box-shadow:var(--sh);animation:bob 2s infinite;z-index:2}
+/* 关卡 */
+.ql-head{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:14px 20px}
+.ql-head h2{margin:0;font-family:var(--kaiM);font-size:26px}
+.ql-steps{display:flex;gap:8px;flex-wrap:wrap}
+.ql-step{display:flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:#f2ece1;color:#8a8070;font-size:15px}
+.ql-step i{font-style:normal}.ql-step.on{background:var(--u);color:#fff}.ql-step.ok{background:#DDF4E9;color:#1f7d68}
+.ql-step.ok:after{content:" ✓"}
+.ql-bar{display:flex;gap:12px;align-items:center;margin:14px 0;padding:12px 18px;border-radius:18px;background:#E6F6EE;font-size:18px;animation:popin .3s}
+.in-quest .next-st,.in-quest .stations{display:none!important}
+.in-quest{margin-top:14px}
+/* 宝箱 */
+.chest-wrap{max-width:720px;margin:0 auto}
+.chest-txt{text-align:center}.chest-txt h2{font-family:var(--kaiM);margin:6px 0}
+.chest-txt .stars{font-size:46px;letter-spacing:6px;color:var(--gold);text-shadow:0 3px 0 #d9951c}.chest-txt .stars .off{color:#e6dccb;text-shadow:none}
+.chest-gift{display:inline-flex;gap:14px;align-items:center;background:#fff;border-radius:20px;padding:10px 18px;box-shadow:var(--sh);margin:8px;animation:popin .5s}
+.chest-gift img{width:76px;height:76px}.chest-gift b{font-size:20px}
+.chest-coins{font-size:26px;font-weight:700;color:#B07A00;margin:6px}
+/* 人物和商店 */
+.hero-wrap{display:grid;grid-template-columns:minmax(300px,1fr) 1.3fr;gap:22px;padding:20px}
+.hero-left{display:flex;flex-direction:column;gap:12px}
+.hero-stage .stage3d{aspect-ratio:1/1.1;background:radial-gradient(circle at 50% 40%,#FFFDF5,#F3E6CC)}
+.hero-info{display:flex;flex-direction:column;gap:10px;background:var(--paper);border-radius:18px;padding:14px}
+.big-coin{font-size:26px}
+.hero-right h2{margin:0 0 10px;font-family:var(--kaiM)}
+.shop-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;max-height:620px;overflow:auto;padding:4px}
+.shop-item{position:relative;border:0;border-radius:18px;background:#fff;box-shadow:0 0 0 2px color-mix(in srgb,var(--tc) 35%,transparent),var(--sh);padding:10px 8px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;transition:transform .15s}
+.shop-item:hover{transform:translateY(-3px)}
+.shop-item img,.aura-ico{width:96px;height:96px;object-fit:contain}
+.shop-item b{font-size:15px}.shop-item .tier{position:absolute;left:8px;top:6px;font-size:12px;color:#fff;background:var(--tc);border-radius:99px;padding:0 8px}
+.shop-item .price{font-size:14px;color:#B07A00;font-weight:600}.shop-item .own{font-size:13px;color:var(--jade)}
+.shop-item.on{box-shadow:0 0 0 4px var(--tc),var(--sh);background:color-mix(in srgb,var(--tc) 10%,#fff)}
+.shop-item.locked{filter:grayscale(.85);opacity:.6}
+.aura-ico{border-radius:50%;background:radial-gradient(circle,#fff 0 20%,transparent 21%),conic-gradient(#FFE07A,#FFF6C8,#FFE07A)}
+.aura-ico[data-k=aura_rainbow]{background:radial-gradient(circle,#fff 0 30%,transparent 31%),conic-gradient(#FF5A5A,#FFB53C,#FFE07A,#6FD08C,#4F9BD8,#B07CD8,#FF5A5A)}
+.aura-ico[data-k=aura_gold]{background:radial-gradient(circle,#fff 0 25%,#FFD24C 26%,#FFB53C 60%,transparent 62%)}
+@media (max-width:1000px){.hero-wrap{grid-template-columns:1fr}}

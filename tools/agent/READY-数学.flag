@@ -1,0 +1,30 @@
+数学共用引擎已就绪（2026-11-05 20:30，由四年级上册完成）。三年级回归（t_gen、t_ex、t_math_new、t_math_new3d）全部通过；
+三年级的全部数据和页面文件与改动前校验值一致，只有下面这 5 个引擎文件有改动，且都向后兼容（三年级页面不设 window.GRADE，行为一点不变）。
+
+## 新书页面模板
+复制 web/math/四年级上册.html，改：标题、window.GRADE / VOL / BOOK / STORE_KEY（sx{4,5,6}{s,x}-v1）、data/units-{书号}.js、data/kp-{书号}.js、data/examples-{书号}.js、
+以及 skills-{书号}*.js、labs-{书号}.js、labs3d-{书号}.js、ex-tpl-{书号}*.js、ex-map-{书号}.js、media/3d/{书号}-*.js（如有 Blender 模型）。
+脚本顺序（不要乱）：units → kp → core → three → kit3d/toykit/toys → quest* → math.js → diag.js → labs3d.js → ex-engine.js → ex-tpl.js、ex-tpl2.js、ex-tpl3.js → hi-kit.js → examples → 本书 skills → 本书 labs → 本书 ex-tpl → 本书 ex-map → math-app.js → quest-sx.js → web/shared/agent/*。
+hi-kit.js 一加载就清空三年级库文件（labs3d.js 等）顺手登记的实验室、本领、例题，所以本书的东西必须放在它后面。
+
+## 引擎新接口（math.js / diag.js / math-app.js / quest-sx.js / css/math.css 的追加）
+- window.GRADE（'四'/'五'/'六'）：复刻路径 MBOOK、首页标题、"去上/下册"和"换一本书"下拉都跟着变；Quest.vol = window.BOOK。
+- 数字键盘：答案里用到才出现新键（分数线 /、带分数 又、负号 -、比号 :、百分号 %、字母 a-z），也可 p.keys 手动指定。
+- 判对 p.eq：'value' 数值相等（0.5=1/2=50%）｜'frac' 最简分数（p.mixed=true 只收带分数，false 只收假分数）｜'ratio' 最简整数比（p.lowest=false 不要求最简）｜'set' 几个空不分先后；不写 = 三年级老规则。p.eqTip 可自己写提示，false 不显示。p.maxLen 默认 14。
+- 题目里写分数：fr(分子, 分母, 整数部分?) → 竖排分数，朗读读作"四分之三"；frS('3/4')、frS('2又1/3') 把答案字符串变成竖排分数。
+- diag.js：plainQ 先把 data-say 换成读法。
+- hi-kit.js：E(id, 单元, 标题, [本领], 课本题目, () => 模板(...), {bridge,y0,y1})；HI.ch4 选项；cnNum(n) 大数读法；sep4(n) 四位一分；PLACEN 数位名；
+  画图工具 D.ftext / numline（含负数）/ fbar / fpie / protractor / angle / grid / bars（含 grow 动画）/ places（数位顺序表）/ box3d / cyl / cone / poly / type；HK.svg(w,h,s=>…) 直接得到 SVG 字符串（出题带图用 pic）；lab2d(el,{w,hh}) 2D 实验室框架（svg、btn、say、side、pt）。
+- 4上 里可复用的模板和工具（ex-tpl-4上*.js、skills-4上*.js）：H4.cells/mark/nums/pop、T4_place（数位表读写数）、T4_cmp、T4_wan、T4_approx、T4_calc、T4_nine、T4_area、T4_prot（量角器量角、画角）、T4_kinds、T4_mulcol（面积图+竖式）、T4_mulzero、T4_pattern、T4_rel、T4_ldiv（长除法：用 ops 脚本表示试商、调商、商 0）、T4_divPat、T4_divOral、T4_bar1/2/3、T4_tea、T4_cake、T4_horse；
+  tfSkill（判断题库）、barSVG（条形统计图）、bigN；H4gantt（时间轴）；L4.press（SVG 上拖动）。
+- 数学互动 3D：labs3d.js 里的 lab3d(el,{cam,target,aspect,ground,minD,maxD}) → { st, tools, side, say, btn }；Blender 模型：tools/sx_hi_4s_blender.py → media/3d/{书号}-xxx.js（K3.reg），实验室里 K3.obj(名, 物体名)。
+
+## 测试
+tools/t_hi_sx.py（BOOK=4上 选书；不带参数跑全部检查；--3d 软件渲染 3D 实验室；参数 home、u=单元号、r=路由、strip、q=本领id、lab=实验室名、例题id:步 截图到 .agents/tasks/hi-sx-{代号}/screens/）。
+每本书的总测试 tools/t_hi_sx_{代号}.py（4上 的在 tools/t_hi_sx_4s.py，照它改）。
+内存不够时 safe.sh 会拒绝运行：MEM=1200 之类调小；浏览器用 tools/.venv/bin/python。
+## 2026-11-06 04:45：六册全部完成
+数学 4上、4下、5上、5下、6上、6下 六本书都做完了（各书的 PROGRESS-高年级-数学-*.md）。最后一轮回归：三年级 t_gen、t_ex、t_math_new、t_math_new3d 全部通过；
+六本书 tools/t_hi_sx.py 全部通过；三年级数据和页面校验值（.agents/tasks/hi-sx-4s/baseline-sha256.txt）只有上面 5 个引擎文件不同（有意改动）。字体子集已重新生成（2982 字）。
+后来加进 hi-kit.js 的共用工具：D.mline（一行带竖排分数的算式）、fx/ds/dmul 等小数工具、factors/fstr/mstr/FS/KF 等分数工具、PI/pi、E() 的 o.tag。
+五年级起的黑板模板用 ex-tpl-5下.js 的 T5x_board；“试一试”：分数 TRYF，负数 TRYN、比 TRYR（ex-tpl-6下.js）。

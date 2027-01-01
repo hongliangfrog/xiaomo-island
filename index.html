@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>三年级学习岛</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏝️</text></svg>">
+<link rel="stylesheet" href="web/shared/base.css">
+<style>
+.hub-hero{position:relative;border-radius:30px;overflow:hidden;box-shadow:var(--sh);aspect-ratio:1920/820;display:flex;align-items:flex-end;
+  background:url(web/shared/img/hub.webp) center/cover}
+.hub-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,60,90,.35),transparent 28%,transparent 75%,rgba(20,60,90,.45));pointer-events:none}
+.hub-hero .t{position:absolute;left:0;top:0;z-index:2;padding:22px 30px;color:#fff;text-shadow:0 2px 10px #0006}
+.hub-spot{position:absolute;z-index:3;transform:translate(-50%,-50%);border:0;background:transparent;cursor:pointer;border-radius:50%}
+.hub-spot span{position:absolute;left:50%;bottom:-6%;transform:translateX(-50%);background:#fff;border-radius:99px;padding:6px 16px;font-size:clamp(14px,1.6vw,20px);
+  box-shadow:0 4px 12px #0003;white-space:nowrap;font-family:var(--kaiM);transition:transform .2s}
+.hub-spot:hover span{transform:translateX(-50%) translateY(-5px) scale(1.06)}
+.hub-hero h1{margin:0;font-family:var(--kaiM);font-size:clamp(34px,5vw,58px);letter-spacing:6px}
+.hub-hero p{margin:4px 0 0;font-size:19px}
+.subj{margin-top:26px}
+.subj h2{font-family:var(--kaiM);font-size:28px;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px}
+.book{display:flex;gap:16px;padding:16px;text-decoration:none;align-items:center;transition:transform .15s}
+.book:hover{transform:translateY(-4px)}
+.book img{width:96px;aspect-ratio:521/737;object-fit:cover;border-radius:6px;box-shadow:0 6px 14px #0003;background:#fff}
+.book h3{margin:0;font-family:var(--kaiM);font-size:22px}
+.book p{margin:4px 0 8px;color:var(--ink2);font-size:15px}
+.book .acts{display:flex;gap:8px;flex-wrap:wrap}
+.tip{margin-top:26px;padding:18px 22px}
+.tip li{margin:4px 0}
+.hub-quest{display:flex;gap:20px;align-items:center;padding:18px 24px;margin-top:18px;flex-wrap:wrap}.hub-quest img,.hq-face{width:110px;height:110px;border-radius:50%;background:#FFF3D6;object-fit:cover;display:grid;place-items:center;font-size:60px;box-shadow:0 4px 14px #0002}.hub-quest h2{margin:0}.hq-stats{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px;font-size:17px}.hq-go{display:flex;flex-direction:column;gap:8px}
+</style>
+<link rel="stylesheet" href="web/shared/agent/xiaomo.css">
+</head>
+<body>
+<header id="topbar"><a class="logo" href="index.html" id="logo"></a><span class="grow"></span><span class="muted" style="font-size:15px">语文 · 数学 · 英语　三年级上下册</span></header>
+<main>
+  <section class="hub-hero"><div class="t"><h1>三年级学习岛</h1><p>和小墨一起，把课本变成会说话、能动手的小岛</p></div></section>
+  <div id="subjects"></div>
+  <section class="card tip">
+    <h3 class="title-kai" style="margin:0 0 6px">👪 给家长的使用建议</h3>
+    <ul>
+      <li>每天 15～25 分钟就够了：先做"今日复习"（几分钟），再学一点新内容。</li>
+      <li>学完一课，请孩子合上屏幕讲给你听，或者给你出一道题。讲得出来，才是真的懂了。</li>
+      <li>学习记录只保存在这台电脑的浏览器里。换电脑前，在各岛的"家长/进度"页导出进度。</li>
+      <li>每个页面都有"看原书 / 看课本"按钮，可以随时打开对应的课本页。</li>
+    </ul>
+  </section>
+</main>
+<script src="web/shared/core.js"></script>
+<script src="web/shared/img/hub_spots.js"></script>
+<script src="web/shared/agent/token.js"></script>
+<script src="web/shared/agent/lines.js"></script>
+<script src="web/shared/agent/brain.js"></script>
+<script src="web/shared/agent/insight.js"></script>
+<script src="web/shared/agent/voice.js"></script>
+<script src="web/shared/agent/think.js"></script>
+<script src="web/shared/agent/xiaomo.js"></script>
+<script>
+for (const s of window.HUB_SPOTS || []) {
+  const name = { 语: '📖 语文', 数: '🧮 数学', 英: '🌍 英语' }[s.k];
+  document.querySelector('.hub-hero').append(h('button', { class: 'hub-spot', title: name, style: { left: s.x * 100 + '%', top: s.y * 100 + '%', width: s.r * 200 + '%', aspectRatio: '1.3' },
+    onclick: () => { Sfx.tap(); document.getElementById('subj-' + s.k).scrollIntoView({ behavior: 'smooth' }); } }, h('span', null, name)));
+}
+/* 每科三本：孩子现在用的 2024 新版上册放第一个；下册暂时还是旧版课本；旧版上册留着当拓展 */
+const HUB_SUBJ = [
+  ['语文', '📖', 'web/chinese', '听课文、认字写字、专题互动；口语交际、习作、语文园地也能点读、背一背、写一写', [
+    ['三年级上册', '新版上册.html', '三年级上册新版/语文', 'new'], ['三年级下册', '下册.html', '三年级下册/语文', '', '听课文、认字写字、专题互动；口语交际、习作、语文园地都能点读（下册暂时是旧版课本）'], ['三年级上册 · 旧版', 'index.html', '三年级上册/语文', 'old']]],
+  ['数学', '🧮', 'web/math', '知识点地图 + 3D 实验室 + 例题动画：观察物体、混合运算、曹冲称象、线和角、分数……', [
+    ['三年级上册', '新版上册.html', '三年级上册新版/数学', 'new'], ['三年级下册', '下册.html', '三年级下册/数学', '', '知识点地图 + 3D 实验室 + 例题动画：位置与方向、除法、面积、年月日、小数……（下册暂时是旧版课本）'], ['三年级上册 · 旧版', 'index.html', '三年级上册/数学', 'old']]],
+  ['英语', '🌍', 'web/english', '课本每一页能点能听，对话动画、角色扮演配音、原声录音、3D 单词小屋、AI 陪练', [
+    ['三年级上册 · 外研社', '外研上册.html', '三年级上册新版/英语-外研', 'new'], ['三年级下册 · PEP', '下册.html', '三年级下册/英语-PEP', '', 'PEP 三年级下册：课本每一页能点能听，对话动画、角色扮演配音、3D 单词小屋、AI 陪练（下册暂时是 PEP 版）'], ['三年级上册 · PEP', 'index.html', '三年级上册/英语-PEP', 'old']]],
+];
+const TAG = { new: ['孩子现在用的课本', '#E2574C'], old: ['旧版 · 拓展', '#9AA3AD'] };
+const box = document.getElementById('subjects');
+for (const [name, ico, dir, desc, books] of HUB_SUBJ) {
+  const sec = h('section', { class: 'subj', id: 'subj-' + name[0] }, h('h2', null, ico, name));
+  const grid = h('div', { class: 'books' });
+  for (const [vol, file, rep, tag, own] of books) {
+    const note = own || (tag === 'old' ? '旧版课本的内容都还在：新版里没有的课，可以当拓展来学。' : desc);
+    grid.append(h('a', { class: 'card book', href: `${dir}/${file}`, style: tag === 'new' ? { outline: '3px solid #F2B135' } : tag === 'old' ? { opacity: '.88' } : {} },
+      h('img', { src: `web/books/${rep}/img/p001.webp`, alt: '' }),
+      h('div', null, tag ? h('span', { class: 'pill', style: { background: TAG[tag][1], color: '#fff', fontSize: '13px' } }, TAG[tag][0]) : null, h('h3', null, `${name} · ${vol}`), h('p', null, note),
+        h('div', { class: 'acts' }, h('span', { class: 'btn sm' }, '进入 →'), h('span', { class: 'btn ghost sm', onclick: e => { e.preventDefault(); location.href = `web/books/${rep}/index.html`; } }, '📕 原书')))));
+  }
+  sec.append(grid); box.append(sec);
+}
+document.getElementById('logo').innerHTML = inkSVG() + '<span>学习岛</span>';
+/* 闯关人物：三科共用一个人物、一份金币 */
+(() => {
+  let q = {}; try { q = JSON.parse(localStorage.getItem('quest-v1')) || {}; } catch (e) { /* 还没开始闯关 */ }
+  const lv = Object.keys(q.levels || {}), cnt = k => lv.filter(x => x.startsWith(k)).length, snap = localStorage.getItem('quest-snap');
+  const card = h('section', { class: 'card hub-quest' },
+    snap ? h('img', { src: snap, alt: '我的人物' }) : h('div', { class: 'hq-face' }, '🧒'),
+    h('div', { class: 'grow' }, h('h2', null, '🗺️ 我的闯关人物'), h('p', { class: 'muted' }, '语文、数学、英语共用一个人物和一份金币。每过一关开一个宝箱，装备越来越威风！'),
+      h('div', { class: 'hq-stats' }, h('span', null, '🪙 ', h('b', null, q.coins || 0), ' 金币'), h('span', null, '🏅 ', h('b', null, lv.length), ' 关'),
+        h('span', null, '📖 语文 ', cnt('yw')), h('span', null, '🧮 数学 ', cnt('sx')), h('span', null, '🌍 英语 ', cnt('en')))),
+    h('div', { class: 'hq-go' }, ...[['📖 语文闯关', 'web/chinese/新版上册.html#/quest'], ['🧮 数学闯关', 'web/math/新版上册.html#/quest'], ['🌍 英语闯关', 'web/english/外研上册.html#/quest'], ['🎽 换装备', 'web/chinese/新版上册.html#/hero']].map(([t, u]) => h('a', { class: 'btn sm', href: u }, t))));
+  document.querySelector('.hub-hero').after(card);
+  /* 学习报告：小墨的分析（习惯、误区、瓶颈、盲区、问题本、AI 深度分析） */
+  card.after(h('a', { class: 'card hub-report', href: '学习报告.html', style: { display: 'flex', gap: '14px', alignItems: 'center', padding: '14px 20px', margin: '14px 0', textDecoration: 'none', color: 'inherit' } },
+    h('div', { style: { fontSize: '42px' } }, '📊'), h('div', { class: 'grow' }, h('h2', { style: { margin: '0 0 2px' } }, '学习报告'), h('p', { class: 'muted', style: { margin: 0 } }, '小墨的分析：学了多久、常犯的错、卡住的地方、还没学的地方、孩子问过的问题，还有 AI 给家长的建议。')),
+    h('span', { class: 'btn sm' }, '打开 →')));
+})();
+</script>
+</body>
+</html>

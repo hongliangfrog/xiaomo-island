@@ -1,0 +1,38 @@
+# Reproducible build and runtime caches
+scratch/
+android/.gradle/
+android/.kotlin/
+android/app/build/
+android/build/
+**/__pycache__/
+*.py[cod]
+
+# Local tool environments, models, fonts & secrets
+tools/.venv/
+tools/agent/secret.json
+tools/agent/models/
+tools/vendor/
+
+# IDE and local metadata
+.vscode/
+.idea/
+.agents/
+*.iml
+local.properties
+
+# Copyrighted textbooks, extracted large media & built binaries (bring your own)
+textbooks/
+artifacts/
+web/books/
+web/chinese/media/
+web/english/media/
+web/math/media/
+web/shared/media/
+android/app/src/main/assets/books/
+android/app/src/main/assets/pages/
+android/app/src/main/assets/audio/
+*.pdf
+*.apk
+*.aab
+*.onnx
+*.tgz

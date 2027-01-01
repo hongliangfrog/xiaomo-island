@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>语文岛 · 三年级上册（新版课本）</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>">
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="css/special.css">
+<link rel="stylesheet" href="../shared/quest.css">
+<script>window.VOL = '上'; window.ED = '新'; window.STORE_KEY = 'yw3s-v2';
+/* 新版课本的单元主题：第三单元是"预测"阅读策略单元，第四单元是童话单元（和旧版正好对调） */
+window.UNIT_NAME = { 1: '校园时光', 2: '金色秋天', 3: '猜猜看', 4: '童话王国', 5: '留心观察', 6: '祖国山河', 7: '大自然', 8: '美好品质' };
+window.UNIT_ICO = { 1: '🏫', 2: '🍁', 3: '🏚', 4: '🏰', 5: '🌼', 6: '⛰', 7: '🌲', 8: '🏺' };
+/* 第一次打开新版：把旧版里已经学过的字的复习记录、设置和星星带过来 */
+(function () { try { if (!localStorage.getItem('yw3s-v2')) { const o = JSON.parse(localStorage.getItem('yw3s-v1') || 'null'); if (o) { const items = {}; for (const [k, v] of Object.entries(o.items || {})) if (/^c:/.test(k)) items[k] = v; localStorage.setItem('yw3s-v2', JSON.stringify({ items, set: o.set, stars: o.stars || 0 })); } } } catch (e) { /* 没有旧记录 */ } })();
+</script>
+<link rel="stylesheet" href="../shared/agent/xiaomo.css">
+</head>
+<body>
+<header id="topbar">
+  <a id="logo" class="logo" href="#/" title="回到语文岛"></a>
+  <a class="tb-chip" href="../../index.html" title="回到学习岛首页">🏠<span class="lbl">首页</span></a>
+  <nav id="crumb" class="crumb"></nav>
+  <span class="tb-chip star" id="star-count" title="星星"><span class="ico">★</span><span class="n">0</span></span>
+  <a class="tb-chip" href="#/review" title="今日复习">🔁<span class="lbl">复习</span><span class="badge hide" id="due-badge">0</span></a>
+  <a class="tb-chip" href="#/bank" title="字宝库">💎<span class="lbl">字宝库</span></a>
+  <a class="tb-chip" href="#/box" title="词句宝盒">⭐<span class="lbl">宝盒</span></a>
+  <a class="tb-chip" href="#/parent" title="家长看板">👪<span class="lbl">家长</span></a>
+</header>
+<main></main>
+<script src="data/content-新上.js"></script>
+<script src="data/extras-新上.js"></script>
+<script src="data/audio.js"></script>
+<script src="data/spots.js"></script>
+<script>/* 地图：第三单元（老屋）放在小房子岛，第四单元（童话）放在城堡岛 */
+(function () { const S = window.MAP_SPOTS || [], a = S.find(s => s.n === 3), b = S.find(s => s.n === 4); if (a && b) { a.n = 4; b.n = 3; S.sort((x, y) => x.n - y.n); } })();</script>
+<script src="../shared/vendor/hanzi-writer.min.js"></script>
+<script src="../shared/core.js"></script>
+<script src="../shared/three/three.min.js"></script>
+<script src="../shared/three/OrbitControls.js"></script>
+<script src="../shared/three/GLTFLoader.js"></script>
+<script src="../shared/three/RoomEnvironment.js"></script>
+<script src="../shared/kit3d.js"></script>
+<script src="../shared/quest-items.js"></script>
+<script src="../shared/quest.js"></script>
+<script src="../shared/quest-ui.js"></script>
+<script src="../shared/quest-hooks.js"></script>
+<script src="js/special.js"></script>
+<script src="js/special-新.js"></script>
+<script src="js/app.js"></script>
+<script src="js/extras.js"></script>
+<script src="js/quest-yw.js"></script>
+<script src="../shared/agent/token.js"></script>
+<script src="../shared/agent/lines.js"></script>
+<script src="../shared/agent/brain.js"></script>
+<script src="../shared/agent/insight.js"></script>
+<script src="../shared/agent/voice.js"></script>
+<script src="../shared/agent/think.js"></script>
+<script src="../shared/agent/xiaomo.js"></script>
+</body>
+</html>

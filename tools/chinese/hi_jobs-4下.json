@@ -1,0 +1,6518 @@
+{
+"e1a111994593": {
+"text": "四时田园杂兴（其二十五）。宋，范成大。梅子金黄杏子肥，麦花雪白菜花稀。日长篱落无人过，惟有蜻蜓蛱蝶飞。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"11a1b3bc0345": {
+"text": "梅子金黄杏子肥，",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"95f35e4fbc1a": {
+"text": "麦花雪白菜花稀。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"03249ad9f9ac": {
+"text": "日长篱落无人过，",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"b5bd75b2a266": {
+"text": "惟有蜻蜓蛱蝶飞。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"56ab63dc9b36": {
+"text": "宿新市徐公店。宋，杨万里。篱落疏疏一径深，树头新绿未成阴。儿童急走追黄蝶，飞入菜花无处寻。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"4bf409fb0834": {
+"text": "篱落疏疏一径深，",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"695b8eeadce6": {
+"text": "树头新绿未成阴。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"47c826d54191": {
+"text": "儿童急走追黄蝶，",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"79cc4c886b4f": {
+"text": "飞入菜花无处寻。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"3deb5a6c7501": {
+"text": "清平乐·村居。宋，辛弃疾。茅檐低小，溪上青青草。醉里吴音相媚好，白发谁家翁媪？大儿锄豆溪东，中儿正织鸡笼。最喜小儿亡赖，溪头卧剥莲蓬。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"baac78421e81": {
+"text": "茅檐低小，溪上青青草。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"a77fc09b14b9": {
+"text": "醉里吴音相媚好，白发谁家翁",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"835d0a6c3f37": {
+"text": "媪？大儿锄豆溪东，中儿",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"bef0b830ad84": {
+"text": "正织鸡笼。最喜小儿亡赖，溪",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"45f8cb0e613d": {
+"text": "头卧剥莲蓬。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"2972545837a9": {
+"text": "杂，复杂的杂",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3c2ae1ac9a2f": {
+"text": "篱，篱落的篱",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"cb1947c414c6": {
+"text": "徐，徐州的徐",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"51709f506fde": {
+"text": "疏，奏疏的疏",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"6e861c68f238": {
+"text": "锄",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c9830c39eb21": {
+"text": "剥，剥削的剥",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"0af9e7ca6f18": {
+"text": "稀，珍稀的稀",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"7348aad7b26f": {
+"text": "蜻，蜻蜓的蜻",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"4714e8123181": {
+"text": "蜓，蜻蜓的蜓",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"14811a4521c3": {
+"text": "蝶，蛱蝶的蝶",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a90d9ce51d02": {
+"text": "宿，宿舍的宿",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"08e0260d4fa7": {
+"text": "茅，茅屋的茅",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"bbec311f7ebc": {
+"text": "檐，屋檐的檐",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ad2cc7133ea3": {
+"text": "翁，富翁的翁",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e22668f192a8": {
+"text": "笼，鸡笼的笼",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"7fea93961dde": {
+"text": "赖，依赖的赖",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a0a13a88b936": {
+"text": "有感情地朗读课文。背诵课文。默写《宿新市徐公店》。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"23f113dfd860": {
+"text": "读下面的诗句，说说你眼前浮现出了怎样的情景。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"2f3550924cca": {
+"text": "古诗词三首",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"6e1b14f44b6f": {
+"text": "乡下人家总爱在屋前搭一瓜架，或种南瓜，或种丝瓜，让那些瓜藤攀上棚架，爬上屋檐。当花儿落了的时候，藤上便结出了青的、红的瓜，它们一个个挂在房前，衬着那长长的藤，绿绿的叶。青、红的瓜，碧绿的藤和叶，构成了一道别有风趣的装饰，比那高楼门前蹲着一对石狮子或是竖着两根大旗杆，可爱多了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"dbbd983b175f": {
+"text": "有些人家，还在门前的场地上种几株花，芍药，凤仙，鸡冠花，大丽菊，它们依着时令，顺序开放，朴素中带着几分华丽，显出一派独特的农家风光。还有些人家，在屋后种几十枝竹，绿的叶，青的竿，投下一片浓浓的绿荫。几场春雨过后，到那里走走，你常常会看见许多鲜嫩的笋，成群地从土里探出头来。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"19246b322356": {
+"text": "鸡，乡下人家照例总要养几只的。从他们的房前屋后走过，你肯定会瞧见一只母鸡，率领一群小鸡，在竹林中觅食；或是瞧见耸着尾巴的雄鸡，在场地上大踏步地走来走去。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"9d0daffd871d": {
+"text": "他们的屋后倘若有一条小河，那么在石桥旁边，在绿树荫下，你会见到一群鸭子游戏水中，不时地把头扎到水下去觅食。即使附近的石头上有妇女在捣衣，它们也从不吃惊。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"f458cabfd9dc": {
+"text": "若是在夏天的傍晚出去散步，你常常会瞧见乡下人家吃晚饭的情景。他们把桌椅饭菜搬到门前，天高地阔地吃起来。天边的红霞，向晚的微风，头上飞过的归巢的鸟儿，都是他们的好友。它们和乡下人家一起，绘成了一幅自然、和谐的田园风景画。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"edf87e843c84": {
+"text": "秋天到了，纺织娘寄住在他们屋前的瓜架上。月明人静的夜里，它们便唱起歌来：“织，织，织，织啊！织，织，织，织啊！”那歌声真好听，赛过催眠曲，让那些辛苦一天的人们，甜甜蜜蜜地进入梦乡。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"3d456825a940": {
+"text": "乡下人家，不论什么时候，不论什么季节，都有一道独特、迷人的风景。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"7216d0038fe8": {
+"text": "构，构成的构",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ae1b6ffa0a96": {
+"text": "冠，鸡冠的冠",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"9a568e768ad8": {
+"text": "朴，朴素的朴",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"9112e062ba5a": {
+"text": "素，朴素的素",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"bd412095c981": {
+"text": "率，率领的率",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"0378574b43f2": {
+"text": "倘，倘若的倘",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"13200195d4b1": {
+"text": "附，附近的附",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"75a7d7e63ced": {
+"text": "捣，捣乱的捣",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e26ae9fd43dc": {
+"text": "绘，描绘的绘",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ddd471913edb": {
+"text": "谐，和谐的谐",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"b0563987409d": {
+"text": "饰，装饰的饰",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"bfbac82108c2": {
+"text": "蹲，蹲下的蹲",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"6dd70f1a4bfa": {
+"text": "凤，凤凰的凤",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ad0e48275c43": {
+"text": "序，顺序的序",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"4b24868a43d6": {
+"text": "例，照例的例",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"159dedb018dd": {
+"text": "觅，觅食的觅",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"8f03a2f3c65e": {
+"text": "耸，高耸的耸",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c09a08798439": {
+"text": "踏，踏步的踏",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3d92e9a6d391": {
+"text": "寄，寄住的寄",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"0be672bbf9d4": {
+"text": "眠，催眠曲的眠",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"591ac4df5ee8": {
+"text": "屋檐",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"711df1a65ea8": {
+"text": "构成",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"e729f036e4c8": {
+"text": "装饰",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"66975f8e5737": {
+"text": "顺序",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"156b440dd51f": {
+"text": "华丽",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"3192a6bcc379": {
+"text": "独特",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"bfd914c68ebc": {
+"text": "照例",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"e37f91d3b2f4": {
+"text": "率领",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"7c95daab441b": {
+"text": "踏步",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"eb40ea80d7bd": {
+"text": "倘若",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"c331faab3d9e": {
+"text": "和谐",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"557fa817abd7": {
+"text": "催眠曲",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"f2be03c5e420": {
+"text": "甜蜜",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"f1388555b8cb": {
+"text": "梦乡",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"613d81455a82": {
+"text": "朗读课文，想象画面。如果给课文配画，你觉得可以画几幅？试着给每幅画取个名字。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"6007240051cb": {
+"text": "你对课文描写的哪一处景致最感兴趣？和同学交流。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"bb18b2a1257d": {
+"text": "读一读，再从课文中找出其他生动形象的句子，抄写下来。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"c7393a4619b6": {
+"text": "你眼中的乡村景致是怎样的？用一段话写下来。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"8709f1a15745": {
+"text": "乡下人家",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"549066c3f07b": {
+"text": "乡下的房子只有前面一排木板窗。暖和的晴天，木板窗扇扇打开，光线和空气都有了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"2389d297006f": {
+"text": "碰着大风大雨，或者北风呼呼叫的冬天，木板窗只好关起来，屋子里就黑得像地洞似的。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"446f2cb5c6ae": {
+"text": "于是乡下人在屋顶开一个小方洞，装一块玻璃，叫作“天窗”。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"8e1e2b89e45a": {
+"text": "夏天阵雨来了时，孩子们顶喜欢在雨里跑跳，仰着脸看闪电，然而大人们偏就不许。“到屋里来啊！”随着木板窗的关闭，孩子们也就被关在地洞似的屋里了。这时候，小小的天窗是你唯一的慰藉。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"450e1b7aa26f": {
+"text": "从那小小的玻璃，你会看见雨脚在那里卜落卜落跳，你会看见带子似的闪电一瞥；你想象到这雨，这风，这雷，这电，怎样猛厉地扫荡了这世界，你想象它们的威力比你在露天真实感到的要大十倍百倍。小小的天窗会使你的想象锐利起来！",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a69c027720f3": {
+"text": "晚上，当你被逼着上床去“休息”的时候，也许你还忘不了月光下的草地河滩。你偷偷地从帐子里伸出头来，仰起了脸。这时候，小小的天窗又是你唯一的慰藉！",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"bcb1a5dca4ba": {
+"text": "你会从那小玻璃上面的一粒星，一朵云，想象到无数闪闪烁烁可爱的星，无数像山似的、马似的、巨人似的奇幻的云彩；你会从那小玻璃上面掠过的一条黑影，想象到这也许是灰色的蝙蝠，也许是会唱歌的夜莺，也许是霸气十足的猫头鹰……总之，夜的美丽神奇，立刻会在你的想象中展开。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"8cc5dbf820cb": {
+"text": "发明这天窗的大人们，是应得感谢的。因为活泼会想的孩子们知道怎样从“无”中看出“有”，从“虚”中看出“实”，比任何他们看到的都更真切，更阔达，更复杂，更确实！",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"2876c537ec1f": {
+"text": "慰，慰藉的慰",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"38901651d4f8": {
+"text": "藉，慰藉的藉",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d3992614d605": {
+"text": "卜，萝卜的卜",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"308984e2dadb": {
+"text": "锐，锐利的锐",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"86458b2294f3": {
+"text": "滩，河滩的滩",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"cd1d44c09b37": {
+"text": "帐，帐的帐",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"24d17ec4361e": {
+"text": "烁，闪烁的烁",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"9875811f2985": {
+"text": "蝙，蝙蝠的蝙",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"aed8368056bb": {
+"text": "蝠，蝙蝠的蝠",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"1e74562f3191": {
+"text": "霸，霸气的霸",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"1b83e1b7781d": {
+"text": "鹰，猫头鹰的鹰",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e1b31ee4f8b3": {
+"text": "慰藉",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"1596540291e4": {
+"text": "扫荡",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"9bb9b328d2f2": {
+"text": "威力",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"863472a6bd68": {
+"text": "锐利",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"8b647b8278d8": {
+"text": "河滩",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"8d6836045962": {
+"text": "帐",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"2dcfcaa671ae": {
+"text": "子",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"25b8eb85b5e2": {
+"text": "闪烁",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"221dd9bfb7a1": {
+"text": "奇幻",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"3fb94a2d47a0": {
+"text": "蝙蝠",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"14ea77563c5f": {
+"text": "霸气",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"e43451d9222a": {
+"text": "猫头鹰",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"c9e71e0f4638": {
+"text": "复杂",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"a407e1b8648d": {
+"text": "默读课文，说说天窗在哪儿，为什么要开天窗。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"71cd83a6a07c": {
+"text": "在什么情况下，小小的天窗成了孩子们“唯一的慰藉”？找出相关语句和同学交流，再有感情地读一读。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"1552b5077d49": {
+"text": "读句子，回答括号里的问题。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"595a6e830227": {
+"text": "天窗",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f1dae21cb469": {
+"text": "是什么声音，像一串小铃铛，轻轻地走过村边？是什么光芒，像一匹明洁的丝绸，映照着蓝天？",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"02f4f805082a": {
+"text": "啊，河流醒来了！三月的桃花水，舞动着绮丽的朝霞，向前流啊。有一千朵桃花，点点洒在河面，有一万个小酒窝，在水中回旋。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"e5d68820de01": {
+"text": "三月的桃花水，是春天的竖琴。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"360b6659b9dd": {
+"text": "那忽大忽小的水声，应和着拖拉机的鸣响；那纤细的低语，是在和刚刚从雪被里伸出头来的麦苗谈心；那碰着岸边石块的叮当声，像是大路上车轮滚过的铃声……",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"b8fcb7393973": {
+"text": "三月的桃花水，是春天的明镜。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"3948d9f761d0": {
+"text": "它看见燕子飞过天空，翅膀上裹着白云；它看见垂柳披上了长发，如雾如烟；它看见一群姑娘来到河边，水底立刻浮起一朵朵红莲，她们捧起了水，像抖落一片片花瓣……",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"c9551727ce7e": {
+"text": "啊，地上草如茵，两岸柳如眉，三月桃花水，叫人多沉醉。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"c489dbc5b63a": {
+"text": "绮，绮丽的绮",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d3a37783ec24": {
+"text": "和，和谐的和",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"581b8f3753f9": {
+"text": "谈，谈心的谈",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"687424fd54cd": {
+"text": "在课文中，作者把春水叫作“桃花水”。有感情地朗读课文，体会优美的语言，读出作者对桃花水的喜爱和赞美之情。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"1843f3159119": {
+"text": "三月桃花水",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"0025daf49844": {
+"text": "这个故事发生在很久很久以前，约莫算来，总有几万年了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"1b1a8bfe27c0": {
+"text": "一个夏日，太阳暖暖地照着，海在很远的地方翻腾怒吼，绿叶在树上飒飒地响。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"4b50cb877478": {
+"text": "一只小苍蝇展开柔嫩的绿翅膀，在阳光下快乐地飞舞。它嗡嗡地穿过草地，飞进树林。那里长着许多高大的松树，太阳照得火热，可以闻到一股松脂的香味。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"c4b84cdf896b": {
+"text": "那只小苍蝇停在一棵大松树上。它伸起腿来掸掸翅膀，拂拭那长着一对红眼睛的圆脑袋。它飞了大半天，身上已经沾满了灰尘。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"cb30a7094674": {
+"text": "忽然，有个蜘蛛慢慢爬过来，想把那只苍蝇当作一顿美餐。它小心地划动长长的腿，沿着树干向下爬，离小苍蝇越来越近了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"1f6e138f4ad0": {
+"text": "晌午的太阳热辣辣地照射着整个树林。许多老松树渗出厚厚的松脂，松脂在太阳光里闪闪地发出金黄的光。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"b40afad336b3": {
+"text": "蜘蛛刚扑过去，突然发生了一件可怕的事情。一大滴松脂从树上滴下来，刚好落在树干上，把苍蝇和蜘蛛一齐包在里头。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"442456d4a387": {
+"text": "小苍蝇不能掸翅膀了，蜘蛛也不能再想什么美餐了。两只小虫都淹没在老松树黏稠的黄色泪珠里。它们前俯后仰地挣扎了一番，终于不动了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"583637fb5ad3": {
+"text": "松脂继续滴下来，盖住了原来的，最后积成一个松脂球，把两只小虫重重包裹在里面。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"93c6aec49070": {
+"text": "几十年，几百年，几千年，时间一转眼就过去了。成千上万只绿翅膀的苍蝇和八只脚的蜘蛛来了又去了。谁也不会想到很久很久以前，有两只小虫被埋在一个松脂球里，挂在一棵老松树上。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"052c95075142": {
+"text": "后来，陆地渐渐沉下去，海水渐渐漫上来，逼近那古老的森林。有一天，水把森林淹没了，波浪不断冲刷着树干，甚至把树连根拔起。树断绝了生机，慢慢地腐烂了，剩下的只有那些松脂球，淹没在泥沙下面。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"be9bb4f0b036": {
+"text": "又是几千年过去了，那些松脂球成了化石。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"9f3765a5354e": {
+"text": "海风猛烈地吹，澎湃的波涛把海里的泥沙卷到岸边。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"442ec5d1a63c": {
+"text": "有个渔民带着儿子走过海滩。那孩子赤着脚，他踩着了沙里的一块硬东西，就把它挖了出来。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"ca206c3de388": {
+"text": "“爸爸，你看！”他快活地叫起来，“这是什么？”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"c5824fbeb891": {
+"text": "他爸爸接过来，仔细看了看。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"39684b6fe26b": {
+"text": "“这是琥珀，孩子。”他高兴地说，“有两个小东西关在里面呢，一只苍蝇，一个蜘蛛。这是很少见的。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"ff3849c57a6c": {
+"text": "在那块透明的琥珀里，两个小东西仍旧好好地躺着。我们可以看见它们身上的每一根毫毛，还可以想象它们当时在黏稠的松脂里怎样挣扎，因为它们的腿的四周显出好几圈黑色的圆环。从那块琥珀，我们可以推测发生在几万年前的故事的详细情形，并且可以知道，在远古时代，世界上就已经有苍蝇和蜘蛛了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a44c6c4aa1e0": {
+"text": "琥，琥珀的琥",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"484b379fa5fd": {
+"text": "珀，琥珀的珀",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c8b3c53855e6": {
+"text": "嗡，嗡嗡的嗡",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ffc16715bbb8": {
+"text": "脂，松脂的脂",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"5ffa234f91b4": {
+"text": "拭，拂拭的拭",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a62c76fc7d0b": {
+"text": "渗，渗出的渗",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"cf5314a5f9c1": {
+"text": "俯，前俯后仰的俯",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e96c8daedd45": {
+"text": "扎，挣扎的扎",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"88c97afba134": {
+"text": "番，一番的番",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ef2362a18a77": {
+"text": "埋，埋伏的埋",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ca73e4e4790b": {
+"text": "澎，澎湃的澎",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"8bc9ae03a28f": {
+"text": "湃，澎湃的湃",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"eb0ebcf03016": {
+"text": "怒，怒吼的怒",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a91e53a85287": {
+"text": "吼，怒吼的吼",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"b59ab568d909": {
+"text": "餐，美餐的餐",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d4cc5e65bcf9": {
+"text": "划，计划的划",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e645caac6f0a": {
+"text": "晌，晌午的晌",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"5926ee04ea39": {
+"text": "辣，热辣辣的辣",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"57caecf5eb9d": {
+"text": "挣，挣扎的挣",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"2279eccef0ab": {
+"text": "刷，冲刷的刷",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"5c32d893cdc4": {
+"text": "测，推测的测",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"cb20b3514d9e": {
+"text": "详，详细的详",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"24f88ff5a0ef": {
+"text": "怒吼",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"0123bd47bcf1": {
+"text": "松脂",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"47971425ef91": {
+"text": "拂拭",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"f96e9629d1df": {
+"text": "灰尘",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"cbd826e11d29": {
+"text": "美餐",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"6614640bf3ab": {
+"text": "晌午",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"996c13a7af10": {
+"text": "热辣辣",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"30b2d98c5c06": {
+"text": "淹没",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"d28e5948432c": {
+"text": "挣扎",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"814b50e7902e": {
+"text": "成千上万",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"dfdc74c99678": {
+"text": "冲刷",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"96e8614c0092": {
+"text": "断绝",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"47e0bcac434c": {
+"text": "推测",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"bca467608e4c": {
+"text": "详细",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"eacddadfb4f4": {
+"text": "情形",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"9629e3820631": {
+"text": "默读课文，提出不懂的问题，并试着解决。如，课文为什么说“从那块琥珀，我们可以推测发生在几万年前的故事的详细情形”？",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"28a0a77bb512": {
+"text": "用自己的话说说这块琥珀形成的过程。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"dda148e5fddc": {
+"text": "“推测”是什么意思？联系琥珀形成的过程，说说下面推测的依据是什么。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"fa8988e32406": {
+"text": "读下面的“阅读链接”，找出课文中的相关段落，体会它们在表达上的不同。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"c015250c44a6": {
+"text": "琥珀",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d0066628ffb2": {
+"text": "说到恐龙，人们往往想到凶猛的霸王龙或者笨重、迟钝的马门溪龙；谈起鸟类，我们头脑中自然会浮现轻灵的鸽子或者五彩斑斓的孔雀。二者似乎毫不相干，但近年来发现的大量化石显示：在中生代时期，恐龙的一支经过漫长的演化，最终变成了凌空翱翔的鸟儿。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"be40dfefb001": {
+"text": "早在19世纪，英国学者赫胥黎就注意到恐龙和鸟类在骨骼结构上有许多相似之处。在研究了大量恐龙和鸟类化石之后，科学家们提出，鸟类不仅和恐龙有亲缘关系，而且很可能就是一种小型恐龙的后裔。根据这一假说，一些与鸟类亲缘关系较近的恐龙应该长有羽毛，但一直没有找到化石证据。20世纪末期，我国科学家在辽宁西部首次发现了保存有羽毛的恐龙化石，顿时使全世界的研究者们欣喜若狂。辽西的发现向世人展示了恐龙长羽毛的证据，给这幅古生物学家们描绘的画卷涂上了点睛之笔。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"59bab2be1f8d": {
+"text": "恐龙是如何飞向蓝天的呢？让我们穿越时空隧道，访问中生代的地球，看看这一演化过程吧！",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"b2ec54bfdf44": {
+"text": "地球上的第一种恐龙大约出现在两亿四千万年前。它和狗一般大小，两条后腿粗壮有力，能够支撑起整个身体。数千万年后，它的后代繁衍成一个形态各异的庞大家族。有些恐龙像它们的祖先一样用两足奔跑，有些恐龙则用四足行走。有些恐龙身长几十米，重达数十吨；有些恐龙则身材小巧，体重只有几千克。有些恐龙凶猛异常，是茹毛饮血的食肉动物；有些恐龙则温顺可爱，以植物为食。其中，一些猎食性恐龙的身体逐渐变小，越来越像鸟类：骨骼中空，身体轻盈；脑颅膨大，行动敏捷；前肢越来越长，能像鸟翼一样拍打；体表长出美丽的羽毛，不再披着鳞片或鳞甲。它们中的一些种类可能为了躲避敌害或寻找食物而转移到树上生存。这些树栖的恐龙在树木之间跳跃，降落，慢慢具备了滑翔能力，并最终能够主动飞行。不过，另一种看法是，飞行并非始于树栖生活。有些科学家推测，一种生活在地面上的带羽毛的恐龙，在奔跑过程中学会了飞翔。不管怎样，科学家们认为：原本不会飞的恐龙最终变成了天之骄子——鸟类，它们飞向了蓝天，从此开辟了崭新的生活天地。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"1091e297f9e8": {
+"text": "亿万年前，一种带羽毛的恐龙脱离同类，飞向蓝天，演化出今天的鸟类大家族。科学家们希望能够全面揭示这一历史进程。随着越来越多相关化石的发现，他们离这一愿望的实现已越来越近了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"12d842e0acf4": {
+"text": "钝，迟钝的钝",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e68caeb7140b": {
+"text": "仅，不仅的仅",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"cc3425e82343": {
+"text": "描，描绘的描",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c5ae2d81d772": {
+"text": "隧，隧道的隧",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"13d84ac9ef47": {
+"text": "衍，繁衍的衍",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e2f6a7c73dae": {
+"text": "吨，数十吨的吨",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e4cd83e216e4": {
+"text": "颅，脑颅的颅",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"9cb478808e84": {
+"text": "膨，膨大的膨",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"addf74b466fa": {
+"text": "捷，敏捷的捷",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d53aac8c5ec6": {
+"text": "栖，栖息的栖",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"2006a75f9557": {
+"text": "辟，开辟的辟",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"8aca4238deb6": {
+"text": "崭，崭新的崭",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"465312ffce4f": {
+"text": "笨，笨重的笨",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"0cfe03327c03": {
+"text": "鸽，鸽子的鸽",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ac81f90c7ae7": {
+"text": "毫，毫不的毫",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"865fa21bdca2": {
+"text": "凌，凌空的凌",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"08c93a32b678": {
+"text": "末，末期的末",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"063cebcdbe8f": {
+"text": "态，形态的态",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"11e5250b7395": {
+"text": "肢，前肢的肢",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"096bcc3de778": {
+"text": "翼，左翼的翼",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a03cd5a0c002": {
+"text": "恐龙",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"c4ec3b13f709": {
+"text": "笨重",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"f0d65e3a8763": {
+"text": "迟钝",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"b26f681e5726": {
+"text": "鸽子",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"1e189daf92ff": {
+"text": "凌空",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"a2ab97a39499": {
+"text": "根据",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"1127f3a32a38": {
+"text": "末期",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"164fcf33ab5e": {
+"text": "描绘",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"93bbd2f2db07": {
+"text": "隧道",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"ad18e9ebeb18": {
+"text": "形态",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"f7a12ec5c711": {
+"text": "膨大",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"3f6570bbfc1a": {
+"text": "前肢",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"92e42c46294e": {
+"text": "具备",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"6d121f467033": {
+"text": "开辟",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"1bb922f845a5": {
+"text": "脱离",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"c235a0a0e6c3": {
+"text": "默读课文，把不懂的问题写下来，并试着解决。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"f412c7fe2dc0": {
+"text": "假如你是一个解说员，会怎样简明扼要地介绍恐龙飞向蓝天，演化成鸟类的过程？",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"a6ae62e7d72e": {
+"text": "课文中的不少语句表达很准确，如“科学家们希望能够全面揭示这一历史进程”。找出这样的语句读一读，说说自己的体会。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"3e1572f6644e": {
+"text": "读一读，注意加点的部分，再照样子写一段话。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"974460de34d6": {
+"text": "飞向蓝天的恐龙",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"2cb1982e7496": {
+"text": "科学界存在着多种解释鸟类起源的假说。有人认为鸟类起源于一种早期鳄形动物，也有人提出鸟类源自一类叫作“槽齿类”的爬行动物，还有人推测鸟类由兽脚类恐龙演化而来。1996年以来，在我国辽西及其周边地区，发现了许多保存有羽毛的恐龙化石。有后肢修长的尾羽龙、体态臃肿的北票龙、满嘴利牙的中国鸟龙、身体小巧的小盗龙，还有耀龙、近鸟龙等。这些恐龙，有的身披纤维状的原始羽毛，有的身披五颜六色的片状羽毛，为科学界解答鸟类起源问题提供了重要依据。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": false
+},
+"0772b7659ff1": {
+"text": "纳米技术是20世纪90年代兴起的高新技术。如果说20世纪是微米的世纪，21世纪必将是纳米的世纪。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"d56bbd2d4707": {
+"text": "什么是纳米技术呢？这得从纳米说起。纳米是非常非常小的长度单位，1纳米等于十亿分之一米。如果把直径为1纳米的小球放到乒乓球上，就好像把乒乓球放在地球上，可见纳米有多么小。纳米技术的研究对象一般在1纳米到100纳米之间，不仅肉眼根本看不见，就是普通的光学显微镜也无能为力。这种纳米级的物质拥有许多新奇的特性，纳米技术就是研究并利用这些特性造福人类的一门学问。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"3202df338a41": {
+"text": "纳米技术就在我们身边。冰箱里如果使用一种纳米涂层，就会具有杀菌和除臭功能，能够使蔬菜保鲜期更长。有一种叫作“碳纳米管”的神奇材料，比钢铁结实百倍，而且非常轻，将来我们有可能坐上“碳纳米管天梯”到太空旅行。在最先进的隐形战机上，用到一种纳米吸波材料，能够把探测雷达波吸收掉，所以雷达根本看不见它。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"7f0f67a01ca2": {
+"text": "纳米技术可以让人们更加健康。癌症很可怕，但如果在只有几个癌细胞的时候就能发现的话，死亡率会大大降低。利用极其灵敏的纳米检测技术，可以实现疾病的早期检测与预防。未来的纳米机器人甚至可以通过血管直达病灶，杀死癌细胞。生病的时候，需要吃药。现在吃一次药最多管一两天，未来的纳米缓释技术，能够让药物效力缓慢地释放出来，服一次药可以管一周，甚至一个月。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"350b6445dcfb": {
+"text": "纳米技术将给人类的生活带来深刻的变化。在不远的将来，我们的衣食住行都会有纳米技术的影子。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"ace731b65a9f": {
+"text": "乒，乒乓球的乒",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"1200a3fbccfa": {
+"text": "乓，乒乓球的乓",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"df98ff14f0e3": {
+"text": "拥，拥有的拥",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"df5876a2b72e": {
+"text": "菌，杀菌的菌",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"b1fdadec0689": {
+"text": "臭，除臭的臭",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"beca9a92fda3": {
+"text": "蔬，蔬菜的蔬",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e558123b53ea": {
+"text": "碳",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"533f273462df": {
+"text": "癌，癌症的癌",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"cd47dff5a45b": {
+"text": "症，癌症的症",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f42ed71e3c0a": {
+"text": "率，死亡率的率",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"526798184355": {
+"text": "疾，疾病的疾",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"fc20310f303c": {
+"text": "灶，病灶的灶",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d38eb95c65ef": {
+"text": "纳，纳米的纳",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"9b8dbce982e6": {
+"text": "箱，冰箱的箱",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c1b376be472f": {
+"text": "钢，钢铁的钢",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"63d7751e61b6": {
+"text": "隐，隐形的隐",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"20568804f918": {
+"text": "健，健康的健",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"7337ce9e1050": {
+"text": "康，健康的康",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"4fd181a120d5": {
+"text": "胞，细胞的胞",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f7725dbedca1": {
+"text": "防，预防的防",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ce1028cf5b1c": {
+"text": "需，需要的需",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c0c243c66a7a": {
+"text": "纳米",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"7900e77bd951": {
+"text": "无能为力",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"dca08a825d3c": {
+"text": "拥有",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"c274e796a266": {
+"text": "冰箱",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"504389747495": {
+"text": "功能",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"b0d173bf661b": {
+"text": "蔬菜",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"7ac22a713659": {
+"text": "材料",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"b2b2aafebb8f": {
+"text": "钢铁",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"1b24a402552a": {
+"text": "隐形",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"4b86564f9011": {
+"text": "健康",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"66fa583de2c0": {
+"text": "细胞",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"d6334101e207": {
+"text": "疾病",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"a4761633869f": {
+"text": "预防",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"4fbbe8e75c1a": {
+"text": "病灶",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"ffa53e08e2c9": {
+"text": "需要",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"8490e3adaf7b": {
+"text": "深刻",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"da968f1a9daf": {
+"text": "朗读课文，把课文中的科技术语读正确。读了课文，你有什么不懂的问题？提出来和同学交流。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"26a9e3702bcc": {
+"text": "“纳米技术就在我们身边”“纳米技术可以让人们更加健康”，选择其中一句话，结合课文内容和查找的资料，说说你的理解。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"e9573069f5d2": {
+"text": "如果让你利用纳米技术，你会把它运用到生活中的哪些地方？发挥想象说一说。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"66a6d611fbe4": {
+"text": "纳米技术就在我们身边",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"bec2643ce8e7": {
+"text": "飞离地球、遨游太空是中华民族很久以来的梦想。在古代就有“嫦娥奔月”的神话，有人飞上天、空中飞车的传说，还有“鲲鹏展翅”“九天揽月”的奇妙想象。富有激情和超凡想象力的炎黄子孙，在千百年的岁月流转之中，不断地尝试实现自己的美好愿望。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a62e68a5d6ad": {
+"text": "传说，我国明代的官员万户，是世界历史上第一个试验利用火箭上天的人。他把四十七支火箭安装在椅子背后，自己坐在椅子上，手拿两只大风筝，叫人点火发射。随着一声巨响，他消失在了火焰和烟雾中。尽管他的火箭飞行尝试没有成功，但万户仍然被国际航天史学家公认为人类飞行探索的先驱。为了纪念他，国际天文学联合会将月球上的一座环形山命名为“万户”。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"e00e38010af0": {
+"text": "万户那种勇于实践的探索精神，极大地震撼和鼓舞着人们。数百年来，坚定而执着的炎黄子孙，在实现飞天梦的过程中，遭受了无数失败，付出了惨重代价，但是，始终没有放弃飞离地球的努力。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"4a57d33a91fd": {
+"text": "1949年，中华人民共和国成立，中华民族的历史掀开了崭新的一页，中国的航天事业也呈现出勃勃生机。毛泽东主席在苏联第一颗人造卫星上天之后的第二年——1958年，庄重地表示：“我们也要搞人造卫星。”经过十多年的努力，1970年4月24日，寂寞而辽阔的太空中，第一次响起了中国人的声音，那穿越苍穹的《东方红》乐曲，让海内外华人振奋不已。中国成为世界上第五个能够独立发射卫星的国家。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"5e49a92235c7": {
+"text": "在准备发射人造卫星的同时，中国科学家满怀希望地开始了载人航天技术的探索。1992年9月21日，党中央决定实施载人航天工程，一百一十多个单位直接承担了研制、建设和发射任务。经过广大科技人员、工人和解放军官兵十余年的不懈努力，2003年10月15日早晨9时，在酒泉卫星发射中心，随着一声震耳欲聋的巨响，我国自行研制的“神舟五号”飞船被送上太空。火箭宛若一条巨龙，划出一道绚丽的曲线，瞬间便消失在了苍穹之中。10月16日早晨6时23分，飞船在环绕地球十四圈后成功返回着陆场。航天员杨利伟在即将登机返回北京的时候，用三句话概括了他的太空旅行：“飞船运行正常。我自我感觉良好。我为祖国感到骄傲。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"7f8e7eea212a": {
+"text": "我国首次载人航天飞行的成功，向全世界宣告：中国已经成为第三个独立掌握载人航天技术的国家。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"5a1467ad8a00": {
+"text": "“神舟五号”成功发射的第二年，我国正式实施探月工程。2007年10月24日，我国成功发射第一颗月球探测卫星“嫦娥一号”，这是我国航天事业的又一座里程碑。2019年1月3日，“嫦娥四号”探测器实现了人类首次月球背面软着陆，并传回了第一张月背近距离拍摄的清晰的月表形貌图。随后，“嫦娥四号”着陆器与它的月球车“玉兔二号”，顺利进行了互相拍摄，带有五星红旗的着陆器和月球车，在月球背面留下了历史性的珍贵影像。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"944043edb7fe": {
+"text": "鹏，鲲鹏的鹏",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"7f4b25b70bd1": {
+"text": "揽",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"2b1765798a2a": {
+"text": "驱，先驱的驱",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e79244c1fef2": {
+"text": "践，实践的践",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"095c04ff29ca": {
+"text": "着，随着的着",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"204d0f66537d": {
+"text": "党，党中央的党",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"af99860237d1": {
+"text": "施，实施的施",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"edc6cbedeb18": {
+"text": "懈，不懈的懈",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"bf2f9fbf866d": {
+"text": "宛，宛若的宛",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e80e99553517": {
+"text": "碑，里程碑的碑",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"2e8a249cb7e4": {
+"text": "默读课文，说说中华民族千年的飞天梦是怎样逐步实现的。感兴趣的同学，可以查阅资料，了解我国在航天领域的最新成就。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"62bc2419994d": {
+"text": "千年梦圆在今朝",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"330a65d61b05": {
+"text": "繁星（七一）",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"b35b5f0f81ce": {
+"text": "这些事——是永不漫灭的回忆：月明的园中，藤萝的叶下，母亲的膝上。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"1c922eed7a33": {
+"text": "繁星（一三一）",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"98fd19561f12": {
+"text": "大海啊！哪一颗星没有光？哪一朵花没有香？",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"ec9d3fcb124a": {
+"text": "繁星（一五九）",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"14b2723d1803": {
+"text": "母亲啊！天上的风雨来了，鸟儿躲到它的巢里；心中的风雨来了，我只躲到你的怀里。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"bebe4a15045f": {
+"text": "漫涛",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"fe40d7faa8b3": {
+"text": "漫，漫长的漫",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"8058ca4a9a3b": {
+"text": "涛，波涛的涛",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d14064d66d2d": {
+"text": "繁，繁星的繁",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"057969df37d7": {
+"text": "灭，消灭的灭",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f33c2d2d9758": {
+"text": "藤，藤萝的藤",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"8ad400247a4a": {
+"text": "萝，藤萝的萝",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d7616f1e89e3": {
+"text": "膝，膝盖的膝",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"9d4419052141": {
+"text": "躲，躲避的躲",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d52b5bc2ba53": {
+"text": "繁星",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"126eb87feaff": {
+"text": "藤萝",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"2592a7734fc5": {
+"text": "波涛",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"d4722872e381": {
+"text": "反复朗读课文，体会诗歌的韵味。背诵课文。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"97d3c7be658f": {
+"text": "“月明的园中，藤萝的叶下，母亲的膝上”，唤起了你怎样的感受？",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"c61f781ab7aa": {
+"text": "朗读第2首诗，体会诗歌表达的情感，和同学交流。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"892f5b398b57": {
+"text": "第3首诗中的两个“风雨”有什么不一样？",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"06b876637154": {
+"text": "诗歌的海洋里有无数珍宝。让我们开展综合性学习，感受诗歌的魅力。可以通过阅读报纸、杂志、书籍等方式，收集喜欢的现代诗。准备一个摘抄本，把它们工整地抄写下来，注意写清楚作者和出处。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"0f2893e8d56d": {
+"text": "短诗三首",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"6da73abdc277": {
+"text": "好像绿色的墨水瓶倒翻了，到处是绿的……",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"5581b33737e6": {
+"text": "到哪儿去找这么多的绿：墨绿、浅绿、嫩绿、翠绿、淡绿、粉绿……绿得发黑、绿得出奇。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"3b896247d518": {
+"text": "刮的风是绿的，下的雨是绿的，流的水是绿的，阳光也是绿的。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"733a8074b5a8": {
+"text": "所有的绿集中起来，挤在一起，重叠在一起，静静地交叉在一起。突然一阵风，好像舞蹈教练在指挥，所有的绿就整齐地按着节拍飘动在一起……",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"5ba17f7c5def": {
+"text": "挤叉",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"f80451c77e0b": {
+"text": "挤，拥挤的挤",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"03c928993655": {
+"text": "叉，交叉的叉",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e99e7d83ee33": {
+"text": "瓶，水瓶的瓶",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a4dcdd4f0947": {
+"text": "挥，指挥的挥",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"9f331bbb79cb": {
+"text": "墨",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"ee997bc632da": {
+"text": "绿",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"02a71f0f1fab": {
+"text": "嫩绿",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"ea37f87dc52b": {
+"text": "集中",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"e3c97dfe1bf7": {
+"text": "交叉",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"395625748a15": {
+"text": "教练",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"2f4ff53c1d8b": {
+"text": "指挥",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"a2a04a090f99": {
+"text": "整齐",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"417ee3a0897f": {
+"text": "节拍",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"977fb7d3b1b5": {
+"text": "绿",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c918e3546893": {
+"text": "有一棵白桦，仿佛涂上银霜，披了一身雪花。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"b719f5f667bc": {
+"text": "毛茸茸的枝头，雪绣的花边潇洒，串串花穗齐绽，洁白的流苏如画。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"9f2021998b06": {
+"text": "在朦胧的寂静中玉立着这棵白桦，",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"115da2c35b2d": {
+"text": "绣，刺绣的绣",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"779c6261e6b1": {
+"text": "潇，潇洒的潇",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3bfe2f064e3d": {
+"text": "绽，破绽的绽",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"04da19647fea": {
+"text": "朦，朦胧的朦",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"5fcb5f55ac06": {
+"text": "胧，朦胧的胧",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"9175355618e0": {
+"text": "晖",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e91b6f0a97ea": {
+"text": "徜",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ef2762eb51e0": {
+"text": "徉",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"bfb7d5e9ff54": {
+"text": "桦，白桦的桦",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e955bb22360f": {
+"text": "涂，糊涂的涂",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"46fd0424762f": {
+"text": "茸，毛茸茸的茸",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"5d09a440b53f": {
+"text": "穗",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e75778b75771": {
+"text": "寂，寂静的寂",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"0050b0dc97ba": {
+"text": "霞，霞的霞",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d25c5e8cbe30": {
+"text": "抹，涂抹的抹",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"347bee66228d": {
+"text": "白桦",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"83b5a283ae79": {
+"text": "毛茸茸",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"333d4b9e5730": {
+"text": "潇洒",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"1e9ae0cd4223": {
+"text": "朦胧",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"dff8a57b02e5": {
+"text": "寂静",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"97398fcd6b60": {
+"text": "朝",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"55c6f607b151": {
+"text": "霞",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"7398744eb692": {
+"text": "有感情地朗读课文。读一读，选择几个词语描述这棵白桦，说说它给你留下了怎样的印象。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"8d48a481a525": {
+"text": "诗歌中常常写到一些植物，你知道哪些与植物有关的诗歌？摘抄你最喜欢的一首，和同学交流。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"78f125bf1dc9": {
+"text": "这段时间，我们阅读、收集了许多诗歌，还做了自己的诗歌摘抄本，大家可以交流一下。还可以试着当个“小诗人”写写诗，把自己的感受表达出来。写的时候要注意分行。写完后，和同学交流。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"471abd131a20": {
+"text": "白桦",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"00fdca35792c": {
+"text": "在天晴了的时候，该到小径中去走走：给雨润过的泥路，一定是凉爽又温柔；炫耀着新绿的小草，已一下子洗净了尘垢；不再胆怯的小白菊，慢慢地抬起它们的头，试试寒，试试暖，然后一瓣瓣地绽透；抖去水珠的凤蝶儿，在木叶间自在闲游，把它的饰彩的智慧书页，曝着阳光一开一收。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"28d364b7c860": {
+"text": "到小径中去走走吧，在天晴了的时候：赤着脚，携着手，踏着新泥，涉过溪流。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"66a314c1e37d": {
+"text": "新阳推开了阴霾了，溪水在温风中晕皱，看山间移动的暗绿——云的脚迹——它也在闲游。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": true
+},
+"ac75abc4f45f": {
+"text": "炫，炫耀的炫",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"517825273876": {
+"text": "垢，尘垢的垢",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"723d857da6c6": {
+"text": "怯，胆怯的怯",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"629a0fd8231d": {
+"text": "曝，曝光的曝",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f578afa3ceab": {
+"text": "赤，赤壁的赤",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"32bdc3c2f5e0": {
+"text": "涉，涉及的涉",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"9086ac439751": {
+"text": "晕，头晕的晕",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"885212671a47": {
+"text": "有感情地朗读并背诵课文。结合自己喜欢的诗句，和同学交流读后的感受。有兴趣的同学，还可以用诗的形式，写写自己看到过的雨后天晴的景象。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"6d6998207e71": {
+"text": "在天晴了的时候",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"6114f900277d": {
+"text": "猫的性格实在有些古怪。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"be52562d6c1b": {
+"text": "说它老实吧，它的确有时候很乖。它会找个暖和的地方，成天睡大觉，无忧无虑，什么事也不过问。可是，它决定要出去玩玩，就会出走一天一夜，任凭谁怎么呼唤，它也不肯回来。说它贪玩吧，的确是啊，要不怎么会一天一夜不回家呢？可是，它听到老鼠的一点儿响动，又是多么尽职。它屏息凝视，一连就是几个钟头，非把老鼠等出来不可！",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"c862d702bf91": {
+"text": "它要是高兴，能比谁都温柔可亲：用身子蹭你的腿，把脖子伸出来让你给它抓痒，或是在你写作的时候，跳上桌来，在稿纸上踩印几朵小梅花。它还会丰富多腔地叫唤，长短不同，粗细各异，变化多端。在不叫的时候，它还会咕噜咕噜地给自己解闷。这可都凭它的高兴。它若是不高兴啊，无论谁说多少好话，它也一声不出，连半朵小梅花也不肯印在稿纸上！",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"4ecb1f30070c": {
+"text": "它什么都怕，总想藏起来。可是它又那么勇猛，不要说见着小虫和老鼠，就是遇上蛇也敢斗一斗。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"80d08c816aa4": {
+"text": "这种古怪的小动物，真让人觉得可爱。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"0675e767c081": {
+"text": "满月的小猫们就更好玩了，腿脚还不稳，可是已经学会淘气。妈妈的尾巴，一根鸡毛，都是它们的好玩具，耍个没完没了。一玩起来，它们不知要摔多少跟头，但是跌倒了马上起来，再跑再跌。它们的头撞在门上，桌腿上，和彼此的头上，撞疼了也不哭。它们的胆子越来越大，逐渐开辟新的游戏场所。它们到院子里来了。院中的花草可遭了殃。它们在花盆里摔跤，抱着花枝打秋千，所过之处，枝折花落。你见了，绝不会责打它们，它们是那么生气勃勃，天真可爱！",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"01d32c457a29": {
+"text": "虑，无忧无虑的虑",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"9445b6fe3afe": {
+"text": "职，尽职的职",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"baf7772f3c6a": {
+"text": "屏，屏息的屏",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"5c31565a43a6": {
+"text": "蹭",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d964d547f504": {
+"text": "稿，稿纸的稿",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"9d80d6958dd2": {
+"text": "腔，多腔的腔",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f7e83e8ef7c7": {
+"text": "殃",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"54607d6ae3b7": {
+"text": "折，曲折的折",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f3d584dc72d5": {
+"text": "忧，无忧的忧",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e9f18e474c32": {
+"text": "贪，贪玩的贪",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"152776f152b6": {
+"text": "解，解闷的解",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"7f0fc5f0bb4a": {
+"text": "闷，解闷的闷",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"313426932429": {
+"text": "蛇，毒蛇的蛇",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"2668f4deb8aa": {
+"text": "遭，遭到的遭",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f7768345479c": {
+"text": "盆，花盆的盆",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ff31224e0ba1": {
+"text": "勃，生气勃勃的勃",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f2bcbdad77a6": {
+"text": "呼唤",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"d1d28b0a8b18": {
+"text": "响动",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"49bab435332a": {
+"text": "尽职",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"d22deb200eba": {
+"text": "屏息",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"94ff98b5b03d": {
+"text": "稿纸",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"91764f1b70e2": {
+"text": "梅花",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"dbd7a70283de": {
+"text": "解闷",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"a0ac05d7267b": {
+"text": "勇猛",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"bd278b53ae68": {
+"text": "满月",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"316259599cb5": {
+"text": "淘气",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"f2e0e1771770": {
+"text": "默读课文，说说课文围绕猫的可爱讲了哪几层意思。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"57070cb358ee": {
+"text": "举例说说可以从哪些地方看出作者非常喜欢猫，再把你的体会有感情地读出来。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"721f653a5a8c": {
+"text": "读一读，体会这段话的表达特点，再照样子写一写。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"f0175ecf6107": {
+"text": "读下面的“阅读链接”，体会不同作家对猫的喜爱之情。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"0b787aded3ab": {
+"text": "猫",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f97db015e2b1": {
+"text": "我一向讨厌母鸡。听吧，它由前院嘎嘎到后院，由后院再嘎嘎到前院，没完没了，并且没有什么理由，讨厌！有的时候，它不这样乱叫，而是细声细气的，有什么心事似的，颤颤巍巍的，顺着墙根，或沿着田坝，那么扯长了声如怨如诉，使人心中立刻结起个小疙瘩来。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"3857c48cb851": {
+"text": "它永远不反抗公鸡，有时候却欺侮最忠厚的鸭子。更可恶的是遇到另一只母鸡的时候，它会下毒手，趁其不备，狠狠地咬一口，咬下一撮儿毛来。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"abef4bf3b99c": {
+"text": "到下蛋的时候，它差不多是发了狂，恨不能让全世界都知道它这点儿成绩；就是聋人也会被它吵得受不了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"3d5b030be8a9": {
+"text": "可是，现在我改变了心思，我看见一只孵出一群小雏鸡的母鸡。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"46487856fb75": {
+"text": "不论是在院里，还是在院外，它总是挺着脖儿，表示出世界上并没有可怕的东西。一只鸟儿飞过，或是什么东西响了一声，它立刻警戒起来：歪着头听；挺着身儿预备作战；看看前，看看后，咕咕地警告鸡雏要马上集合到它身边来。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"f0663be66dce": {
+"text": "发现了一点儿可吃的东西，它咕咕地紧叫，啄一啄那个东西，马上便放下，让它的儿女吃。结果，每一只鸡雏的肚子都圆圆地下垂，像刚装了一两个汤圆儿似的，它自己却消瘦了许多。假若有别的大鸡来抢食，它一定出击，把它们赶出老远，连大公鸡也怕它三分。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"17977480f9eb": {
+"text": "它教鸡雏们啄食，掘地，用土洗澡，一天不知教多少次。它还半蹲着，让它们挤在它的翅下、胸下，得一点儿温暖。它若伏在地上，鸡雏们有的便爬到它的背上，啄它的头或别的地方，它一声也不哼。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"286e24a0c1db": {
+"text": "在夜间若有什么动静，它便放声啼叫，顶尖锐，顶凄惨，无论多么贪睡的人都得起来看看，是不是有了黄鼠狼。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"e134a9a980a2": {
+"text": "它负责，慈爱，勇敢，辛苦，因为它有了一群鸡雏。它伟大，因为它是鸡母亲。一个母亲必定就是一位英雄。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"7c631348faed": {
+"text": "我不敢再讨厌母鸡了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"6e6c2ad1c318": {
+"text": "疙，疙瘩的疙",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f0c6a04e56ad": {
+"text": "瘩，疙瘩的瘩",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3e1503b83696": {
+"text": "侮，欺侮的侮",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"80623e0a4783": {
+"text": "恶，可恶的恶",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"13b1dff7f237": {
+"text": "聋，聋人的聋",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ea2b7dda250b": {
+"text": "啄，啄食的啄",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"b9b56acba7b7": {
+"text": "伏，起伏的伏",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"1b10790d5065": {
+"text": "哼，哼哼的哼",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"952dc6610c6c": {
+"text": "啼，啼叫的啼",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"5fbfaaac094e": {
+"text": "凄，凄惨的凄",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"bace0f2b782d": {
+"text": "讨，讨厌的讨",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"4b68b12be01e": {
+"text": "厌，讨厌的厌",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"09dce252f9ed": {
+"text": "坝，大坝的坝",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"0b5868fafed6": {
+"text": "忠，忠厚的忠",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"b6c56528c4dd": {
+"text": "毒，毒手的毒",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3052453b2762": {
+"text": "绩，成绩的绩",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"941e122d5faf": {
+"text": "孵，孵化的孵",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"7b5453578648": {
+"text": "警，警戒的警",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"6017cf8735fb": {
+"text": "戒，警戒的戒",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ef2455ea3e84": {
+"text": "歪",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"249556d95058": {
+"text": "咕，咕咕的咕",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f4434375d9c1": {
+"text": "汤，汤圆的汤",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"84c9a0ff95a9": {
+"text": "掘，发掘的掘",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"5d4e49b8592d": {
+"text": "讨厌",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"c7a0fe8979bb": {
+"text": "理由",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"0b6bee38ea79": {
+"text": "心事",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"6fb89ed15601": {
+"text": "反抗",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"92c46b1c7c78": {
+"text": "忠厚",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"fda2f587e2e7": {
+"text": "毒手",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"cef62958d72b": {
+"text": "成绩",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"f0762621b588": {
+"text": "警戒",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"0afb9e90afdd": {
+"text": "预备",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"39918645b05a": {
+"text": "汤圆",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"7747ddc88db5": {
+"text": "默读课文，画出“我”对母鸡的态度前后变化的句子，说说为什么有这样的变化。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"fd681cb7250f": {
+"text": "老舍先生用词很严谨，他写母鸡“负责，慈爱，勇敢，辛苦”，母鸡真的就是这样。结合课文内容说一说。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"da814061233d": {
+"text": "《猫》和《母鸡》都是老舍先生的作品。比一比，说说两篇课文在表达上有哪些相同和不同之处。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"b416fc900714": {
+"text": "母鸡",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"b203d2944fd7": {
+"text": "老舍（1899—1966），原名舒庆春，字舍予，“老舍”是他最常用的笔名。他是杰出的语言大师，被誉为“人民艺术家”。他一生创作了一千多篇（部）作品，有长篇小说《骆驼祥子》、话剧《茶馆》等经典著作。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": false
+},
+"a00512782a93": {
+"text": "这白鹅，是一位即将远行的朋友送给我的。我抱着这雪白的“大鸟”回家，放在院子里。它伸长了头颈，左顾右盼，我一看这姿态，想道：“好一个高傲的动物！”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"90f7c47333a3": {
+"text": "鹅的高傲，更表现在它的叫声、步态和吃相中。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"02461da5fdec": {
+"text": "鹅的叫声，音调严肃郑重，似厉声呵斥。它的旧主人告诉我：养鹅等于养狗，它也能看守门户。后来我看到果然如此：凡有生客进来，鹅必然厉声叫嚣；甚至篱笆外有人走路，它也要引吭大叫，不亚于狗的狂吠。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"291feaac2025": {
+"text": "鹅的步态，更是傲慢了。大体上与鸭相似，但鸭的步调急速，有局促不安之相；鹅的步调从容，大模大样的，颇像京剧里的净角出场。它常傲然地站着，看见人走来也毫不相让；有时非但不让，竟伸过颈子来咬你一口。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"491aa80ee4f7": {
+"text": "鹅的吃饭，常常使我们发笑。我们的鹅是吃冷饭的，一日三餐。它需要三样东西下饭：一样是水，一样是泥，一样是草。先吃一口冷饭，再喝一口水，然后再到别处去吃一口泥和草。大约这些泥和草也有各种可口的滋味。这些食料并不奢侈，但它的吃法，三眼一板，一丝不苟。譬如吃了一口饭，倘若水盆放在远处，它一定从容不迫地大踏步走上前去，饮一口水，再大踏步走去吃泥、吃草。吃过泥和草再回来吃饭。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"1d2a48dcf6ae": {
+"text": "这样从容不迫地吃饭，必须有一个人在旁侍候，像饭馆里的堂倌一样。因为附近的狗，都知道我们这位鹅老爷的脾气，每逢它吃饭的时候，狗就躲在篱边窥伺。等它吃过一口饭，踏着方步去喝水、吃泥、吃草的当儿，狗就敏捷地跑过来，努力地吃它的饭。鹅老爷偶然早归，伸颈去咬狗，并且厉声叫骂，狗立刻逃往篱边，蹲着静候；看它再吃了一口饭，再走开去喝水、吃泥、吃草的时候，狗又敏捷地跑上来，把它的饭吃完，扬长而去。等到鹅再来吃饭的时候，饭罐已经空空如也。鹅便昂首大叫，似乎责备人们供养不周。这时我们便替它添饭，并且站着侍候。因为邻近狗很多，一狗方去，一狗又来蹲着窥伺了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a6a55f3195a5": {
+"text": "我们不胜其烦，以后便将饭罐和水盆放在一起，免得它走远去，让鸡、狗偷饭吃。然而它所必需的泥和草，所在的地点远近无定。为了找这些食物，它仍是要走远去的。因此鹅吃饭时，非有一个人侍候不可，真是架子十足！",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"582cb06e7ad6": {
+"text": "看，看到的看",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a208ad6bbda8": {
+"text": "嚣，叫嚣的嚣",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"2a24e7b64c01": {
+"text": "吭，引吭的吭",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"410c3bf2ed86": {
+"text": "吠，狂吠的吠",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ac13403b4031": {
+"text": "促，局促的促",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"8ecc8aecca1d": {
+"text": "颇，颇具的颇",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"2cc66669e66a": {
+"text": "奢，奢侈的奢",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"136a2412434b": {
+"text": "侈，奢侈的侈",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ff3918da2643": {
+"text": "苟，一丝不苟的苟",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"42e95ae13d29": {
+"text": "侍，侍候的侍",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"52b29500fc6b": {
+"text": "窥，窥伺的窥",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e51c86351fb0": {
+"text": "伺，窥伺的伺",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d8215a23ceb4": {
+"text": "供，供养的供",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"22f92649e752": {
+"text": "剧，京剧的剧",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"b1c65140332f": {
+"text": "譬，譬如的譬",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ada1440b2c64": {
+"text": "馆，饭馆的馆",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c4a7f9ddc994": {
+"text": "脾，脾气的脾",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e9252c313d17": {
+"text": "敏，敏捷的敏",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a2e991741f80": {
+"text": "昂，昂首的昂",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"8ebcfe417171": {
+"text": "添，添加的添",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c41e5b6bddd1": {
+"text": "即将",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"bbf62bcfcedb": {
+"text": "姿态",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"15763a1b782b": {
+"text": "高傲",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"dc658995ea0c": {
+"text": "狂吠",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"1d1f41763691": {
+"text": "局促",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"ba6daed3f9fa": {
+"text": "京剧",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"d863c2418f6f": {
+"text": "一丝不苟",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"819cf91b270e": {
+"text": "譬如",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"c42f286f1d98": {
+"text": "侍候",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"7f5aa149ea08": {
+"text": "饭馆",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"18faee0f650e": {
+"text": "附近",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"416fbfb155ee": {
+"text": "脾气",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"68d138f6887b": {
+"text": "敏捷",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"d31cbca74e38": {
+"text": "空空如也",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"6789d5199b8d": {
+"text": "昂首",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"e86076cd3dd2": {
+"text": "供养",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"7924483a7830": {
+"text": "朗读课文，体会语言的趣味。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"301a1efac135": {
+"text": "课文里有许多表现鹅高傲的词语，如“引吭大叫”“傲然”“架子十足”。找一找，分类抄下来，再体会作者是如何把“高傲”写清楚的。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"9c14225dbb4f": {
+"text": "读下面的“阅读链接”，和课文《白鹅》比一比，说说两位作家笔下的鹅有什么共同点，再体会两篇文章表达上的相似之处。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"eed73ae699cd": {
+"text": "白鹅",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"b87a40cfb764": {
+"text": "为了看日出，我常常早起。那时天还没有大亮，周围非常清静，船上只有机器的响声。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"46ee6953ebcf": {
+"text": "天空还是一片浅蓝，颜色很浅。转眼间天边出现了一道红霞，慢慢地在扩大它的范围，加强它的亮光。我知道太阳要从天边升起来了，便不转眼地望着那里。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a8b5e4405d60": {
+"text": "果然，过了一会儿，在那个地方出现了太阳的小半边脸，红是真红，却没有亮光。太阳好像负着重荷似的一步一步，慢慢地努力上升，到了最后，终于冲破了云霞，完全跳出了海面，颜色红得非常可爱。一刹那间，这个深红的圆东西，忽然发出了夺目的亮光，射得人眼睛发痛，它旁边的云片也突然有了光彩。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"06a5754245b1": {
+"text": "有时太阳走进了云堆中，它的光线却从云里射下来，直射到水面上。这时候要分辨出哪里是水，哪里是天，倒也不容易，因为我就只看见一片灿烂的亮光。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"7eeb40ceb458": {
+"text": "有时天边有黑云，而且云片很厚，太阳出来，人眼还看不见。然而太阳在黑云里放射的光芒，透过黑云的重围，替黑云镶了一道发光的金边。后来太阳才慢慢地冲出重围，出现在天空，甚至把黑云也染成了紫色或者红色。这时候发亮的不仅是太阳、云和海水，连我自己也成了光亮的了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"2fcabe2c6a88": {
+"text": "这不是很伟大的奇观吗？",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"7defcaac5671": {
+"text": "扩，扩大的扩",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"df4a7536e9c0": {
+"text": "荷，重荷的荷",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"1bc085456e74": {
+"text": "刹，刹那的刹",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3dd9dc044074": {
+"text": "镶，镶嵌的镶",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ce047c72e35b": {
+"text": "范，范围的范",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"fbd508e15595": {
+"text": "努，努力的努",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"de100ffa1506": {
+"text": "烂，灿烂的烂",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"85f187574299": {
+"text": "替，代替的替",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"86c6185c8d1b": {
+"text": "紫，紫色的紫",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c6aef56ce12c": {
+"text": "清静",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"16c6da7fde7a": {
+"text": "扩大",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"3df623e81a4a": {
+"text": "范围",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"0da499518f2b": {
+"text": "努力",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"835eea3a6407": {
+"text": "刹那",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"fba0e83862d8": {
+"text": "夺目",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"fef24791dc50": {
+"text": "分辨",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"2df5bf23c763": {
+"text": "灿烂",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"7fd08cddaac9": {
+"text": "不仅",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"96afb904c3cd": {
+"text": "默读课文，说说海上日出的景象。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"a0d236fb3307": {
+"text": "读句子，注意加点的部分，想想这样写有什么好处。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"211e3206b2e6": {
+"text": "有兴趣的同学可以去看看日出，结合自己的体会，说说课文描写日出的精彩之处。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"81de2d8da471": {
+"text": "海上日出",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"746848695937": {
+"text": "4月14日，我在浙江金华，游北山的双龙洞。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"b17654034d82": {
+"text": "出金华城大约五公里到罗店，过了罗店就渐渐入山。公路盘曲而上。山上开满了映山红，无论花朵还是叶子，都比盆栽的杜鹃显得有精神。油桐也正开花，这儿一丛，那儿一簇，很不少。山上沙土呈粉红色，在别处似乎没有见过。粉红色的山，各色的映山红，再加上或浓或淡的新绿，眼前一片明艳。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"4e5f7bfcbe80": {
+"text": "一路迎着溪流。随着山势，溪流时而宽，时而窄，时而缓，时而急，溪声也时时变换调子。入山大约五公里就来到双龙洞口，那溪流就是从洞里出来的。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"70c4a18a1ecc": {
+"text": "在洞口抬头望，山相当高，突兀森郁，很有气势。洞口像桥洞似的，很宽。走进去，仿佛到了个大会堂，周围是石壁，头上是高高的石顶，在那里聚集一千或是八百人开个会，一定不觉得拥挤。泉水靠着洞口的右边往外流。这是外洞。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"c0fa970dd5a8": {
+"text": "在外洞找泉水的来路，原来从靠左边的石壁下方的孔隙流出。虽说是孔隙，可也容得下一只小船进出。怎样小的小船呢？两个人并排仰卧，刚合适，再没法容第三个人，是这样小的小船。船两头都系着绳子，管理处的工人先进内洞，在里边拉绳子，船就进去，在外洞的工人拉另一头的绳子，船就出来。我怀着好奇的心情独个儿仰卧在小船里，自以为从后脑到肩背，到臀部，到脚跟，没有一处不贴着船底了，才说一声“行了”，船就慢慢移动。眼前昏暗了，可是还能感觉左右和上方的山石似乎都在朝我挤压过来。我又感觉要是把头稍微抬起一点儿，准会撞破额角，擦伤鼻子。大约行了两三丈的水程吧，就登陆了。这就到了内洞。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"93d4cc052d59": {
+"text": "内洞一团漆黑，什么都看不见。工人提着汽油灯，也只能照见小小的一块地方，余外全是昏暗，不知道有多么宽广。工人高高举起汽油灯，逐一指点洞内的景物。先看到的是蜿蜒在洞顶的双龙，一条黄龙，一条青龙。我顺着他的指点看，有点儿像。其他那些石钟乳和石笋，这是什么，那是什么，大都依据形状想象成神仙、动物以及宫室、器用，名目有四十多。这些石钟乳和石笋，形状变化多端，再加上颜色各异，即使不比作什么，也很值得观赏。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"e901efe6ea00": {
+"text": "在洞里走了一转，觉得内洞比外洞大得多，大概有十来进房子那么大。泉水靠着右边缓缓地流，声音轻轻的。上源在深黑的石洞里。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"d47f865cc9de": {
+"text": "我排队等候，又仰卧在小船里，出了洞。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"faada521104f": {
+"text": "浙，浙江的浙",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"6e677dadb043": {
+"text": "簇，簇拥的簇",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"9c51765db4e7": {
+"text": "臀，臀部的臀",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"318ff7558957": {
+"text": "漆，漆黑的漆",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"6e6587162b52": {
+"text": "蜿，蜿蜒的蜿",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"5d910667c26d": {
+"text": "蜒，蜿蜒的蜒",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"b77677fac696": {
+"text": "罗，罗店的罗",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"39e388dfe346": {
+"text": "杜，杜鹃的杜",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"fc19ac0dd85b": {
+"text": "鹃，杜鹃的鹃",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"dd4880d5eeb8": {
+"text": "窄，狭窄的窄",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"6c9cfc79239f": {
+"text": "郁，浓郁的郁",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"bcea964846b3": {
+"text": "肩，肩头的肩",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c11f677dab9d": {
+"text": "移，移动的移",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"98947850d2e6": {
+"text": "额，额角的额",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e36ea4343116": {
+"text": "陆，登陆的陆",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"fb92caa3d93b": {
+"text": "乳，石钟乳的乳",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d78b375ab43c": {
+"text": "笋，石笋的笋",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"70e91d21350b": {
+"text": "端，变化多端的端",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a362343e1ea5": {
+"text": "源，资源的源",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ef890a5fedd5": {
+"text": "杜鹃",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"37deb694dd2e": {
+"text": "气势",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"31b5f99131cb": {
+"text": "聚集",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"ddc37cb1d75c": {
+"text": "拥挤",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"59809dc952f2": {
+"text": "心情",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"fd062eb1cb71": {
+"text": "脚跟",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"727d3a53358f": {
+"text": "移动",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"0e9b13efb91e": {
+"text": "昏暗",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"90b37224d000": {
+"text": "挤压",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"2d5bb2941d33": {
+"text": "额角",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"a3b67a7d40b2": {
+"text": "登陆",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"3154b401834c": {
+"text": "宽广",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"1da69562b26c": {
+"text": "石钟乳",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"5d849125d802": {
+"text": "石笋",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"636beed6985a": {
+"text": "观赏",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"f0ba901d089c": {
+"text": "默读课文，理清作者游双龙洞的顺序，再把下面的路线图补充完整。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"999999af2de2": {
+"text": "读由外洞进内洞的部分，体会作者是怎样把孔隙的狭小和自己的感受写清楚的。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"73c986a0abd4": {
+"text": "星期天，你要带一位同学参观植物园。根据下面的示意图，画出参观路线，再按顺序说一说。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"720f72f14e96": {
+"text": "观察附近的一处景物，和同学交流看到了什么，再试着按一定的顺序写下来。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"019b8a00fa7a": {
+"text": "记金华的双龙洞",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"02104bf74e3a": {
+"text": "囊萤夜读。胤恭勤不倦，博学多通。家贫不常得油，夏月则练囊盛数十萤火以照书，以夜继日焉。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-15%",
+"marks": true
+},
+"6e19d4597395": {
+"text": "胤恭勤不倦，博学多通。家贫不常得油，夏月则练囊盛数十萤火以照书，以夜继日焉。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-15%",
+"marks": true
+},
+"00b0ce3ede3e": {
+"text": "铁杵成针。磨针溪，在象耳山下。世传李太白读书山中，未成，弃去。过是溪，逢老媪方磨铁杵。问之，曰：“欲作针。”太白感其意，还卒业。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-15%",
+"marks": true
+},
+"6f6cca7e9e6a": {
+"text": "磨针溪，在象耳山下。世传李太白读书山中，未成，弃去。过是溪，逢老媪方磨铁杵。问之，曰：“欲作针。”太白感其意，还卒业。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-15%",
+"marks": true
+},
+"1f8d8c3e44b6": {
+"text": "恭，恭敬的恭",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"07bff59a477b": {
+"text": "勤，辛勤的勤",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"75c307a6e9fd": {
+"text": "焉，焉耆的焉",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"1b3826b695db": {
+"text": "卒，士卒的卒",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"0e5913803453": {
+"text": "囊，气囊的囊",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c54674f13f77": {
+"text": "萤，萤火的萤",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"cfa3c01d1c0d": {
+"text": "博，博学的博",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"60537ab07fbf": {
+"text": "贫，家贫的贫",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3c389e3fe27a": {
+"text": "逢，每逢的逢",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"542b43b7502e": {
+"text": "正确、流利地朗读课文。背诵《囊萤夜读》。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"966abcdc2cef": {
+"text": "借助注释，理解课文中每句话的意思。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"850c7aee8b5b": {
+"text": "照样子，根据课文内容填一填。用这样的方法，我",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"36e28a641886": {
+"text": "文言文二则",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"393fa3266359": {
+"text": "一",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a2e71d2eb763": {
+"text": "晋察冀边区的北部有一条还乡河，河里长着很多芦苇。河边有个小村庄。芦花开的时候，远远望去，黄绿的芦苇上好像盖了一层厚厚的白雪。风一吹，鹅毛般的苇絮就飘飘悠悠地飞起来，把这几十家小房屋都罩在柔软的芦花里。因此，这村就叫芦花村。十二岁的雨来就是这村的。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"f253ab48b38d": {
+"text": "雨来最喜欢这条紧靠着村边的还乡河。每到夏天，雨来和铁头、三钻儿，还有很多小朋友，好像一群鱼，在河里钻上钻下，藏猫猫，狗刨，立浮，仰浮。雨来仰浮的本领最高，能够脸朝天在水里躺着，不但不沉底，还要把小肚皮露在水面上。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"e195e410844b": {
+"text": "妈妈不让雨来耍水，怕出危险。有一天，妈妈见雨来从外面进来，光着身子，浑身被太阳晒得黝黑发亮。妈妈知道他又去耍水了，把脸一沉，叫他过来，扭身就到炕上抓笤帚。雨来一看要挨打了，撒腿就往外跑。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"5f6f68894547": {
+"text": "妈妈紧跟着追出来。雨来一边跑一边回头看。糟了！眼看要追上了，往哪儿跑呢？铁头正赶着牛从河沿回来，远远地向雨来喊：“往河沿跑！往河沿跑！”雨来听出了话里的意思，转身就朝河沿跑。妈妈还是死命追着不放，到底追上了，可是雨来浑身光溜溜的像条小泥鳅，怎么也抓不住。只听见扑通一声，雨来扎进河里不见了。妈妈立在河沿上，望着渐渐扩大的水圈直发愣。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a4e08709fe26": {
+"text": "忽然，远远的水面上露出个小脑袋来。雨来像小鸭子一样抖着头上的水，用手抹一下眼睛和鼻子，嘴里吹着气，望着妈妈笑。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"7178c446d7bb": {
+"text": "二",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"00cf68d5ef83": {
+"text": "秋天。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"0c4fc89bbeae": {
+"text": "爸爸从集上卖苇席回来，同妈妈商量：“看见了区上的工作同志，说是孩子们不上学念书不行，起码要上夜校。叫雨来上夜校吧。要不，将来闹个睁眼瞎。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"f2f3326f6a9a": {
+"text": "夜校就在三钻儿家的豆腐房里，房子很破。教夜课的是东庄学堂里的女老师，穿着青布裤褂，胖胖的，剪着短发。女老师走到黑板前面，屋里嗡嗡嗡嗡说话的声音立刻停止了，只听见哗啦哗啦翻课本的声音。雨来从口袋里掏出课本，这是用土纸油印的，软鼓囊囊的。雨来怕揉坏了，向妈妈要了一块红布，包了个书皮，上面用铅笔歪歪斜斜地写了“雨来”两个字。雨来把书放在腿上，翻开书。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"8f428a3ec455": {
+"text": "女老师斜着身子，用手指点着黑板上的字，念着：",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"f4a3a0218ce9": {
+"text": "“我们是中国人，我们爱自己的祖国。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"48b03327877b": {
+"text": "大家就随着女老师的手指，齐声轻轻地念起来：",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"0cec51cc5d85": {
+"text": "“我们——是——中国人，我们——爱——自己的——祖国。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"8269bb6cae77": {
+"text": "三",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"684ea20ac493": {
+"text": "有一天，雨来从夜校回到家，躺在炕上，背诵当天晚上学会的课文。可是背了不到一半，他就睡着了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"0a1b08bab02f": {
+"text": "不知什么时候，门吱扭响了一声。雨来睁开眼，看见闪进一个黑影。妈妈划了根火柴，点着灯，一看，原来是爸爸出外卖席子回来了。他肩上披着子弹袋，腰里插着手榴弹，背上还背着一杆长长的步枪。爸爸怎么忽然这样打扮起来了呢？",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"d2a40e042a80": {
+"text": "爸爸对妈妈说：“鬼子又‘扫荡’了，民兵都到区上集合，要一两个月才能回来。”雨来问爸爸：“爸爸，远不远？”爸爸把手伸进被里，摸着雨来光溜溜的脊背，说：“这哪有准儿呢？说远就远，说近就近。”爸爸又转过脸对妈妈说：“明天你到东庄他姥姥家去一趟，告诉他舅舅，就说区上说的，叫他赶快把村里的民兵带到区上去集合。”妈妈问：“区上在哪儿？”爸爸装了一袋烟，吧嗒吧嗒抽着，说：“叫他们在河北一带村里打听。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a05eaa105cb2": {
+"text": "雨来还想说什么，可是门哐啷响了一下，就听见爸爸走出去的脚步声。不大一会儿，什么也听不见了，只从街上传来一两声狗叫。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"02f8eaa56b33": {
+"text": "第二天，吃过早饭，妈妈就到东庄去，临走说晚上才能回来。过了晌午，雨来吃了点儿剩饭，因为看家，不能到外面去，就趴在炕上念他那红布包着的识字课本。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"f50818d89200": {
+"text": "忽然听见街上咕咚咕咚有人跑，把屋子震得好像摇晃起来，窗户纸哗啦哗啦响。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"08769e6a2853": {
+"text": "雨来一骨碌下了炕，把书塞在怀里就往外跑，刚要迈门槛，进来一个人，雨来正撞在这个人的怀里。他抬头一看，是李大叔。李大叔是区上的交通员，常在雨来家落脚。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a7d0e93dcad7": {
+"text": "随后听见日本鬼子呜哩哇啦地叫。李大叔忙把墙角那盛着一半糠皮的缸搬开。雨来愣住了：“咦！这是什么时候挖的洞呢？”李大叔跳进洞里，说：“把缸搬回原地方，你就快到别的院里去，对谁也不许说。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"54cbf182a872": {
+"text": "十二岁的雨来使尽气力，才把缸挪回到原地。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"cc560aa32a59": {
+"text": "雨来刚到堂屋，见十几把雪亮的刺刀从前门进来，他撒腿就往后院跑。背后咔啦一声枪栓响，有人大声叫道：“站住！”雨来没理他，脚下像踩着风，一直朝后院跑去。只听见子弹向他头上嗖嗖地飞来。可是后院没有门，把雨来急出一身冷汗。靠墙有一棵桃树，雨来抱着树就往上爬。鬼子已经追到树底下，伸手抓住雨来的脚，往下一拉，雨来就摔在地上。鬼子把他两只胳膊向背后一拧，捆绑起来，推推搡搡回到屋里。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"4ba3204c0fd9": {
+"text": "四",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"915cf4304f8f": {
+"text": "鬼子把前后院都翻遍了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"0f984dfb130c": {
+"text": "屋子里遭了劫难，连枕头都给刺刀挑破了。炕沿上坐着个鬼子军官，两眼红红的，用中国话对雨来说：“小孩，问你话，不许撒谎！”他突然望着雨来的胸脯，张着嘴，眼睛睁得圆圆的。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"fbabd6814f69": {
+"text": "雨来低头一看，原来刚才一阵子挣扎，识字课本从怀里露出来了。鬼子一把抓在手里，翻着看了看，问他：“谁给你的？”雨来说：“捡来的！”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"ce8a4d3434d4": {
+"text": "鬼子露出满口金牙，做了个鬼脸，温和地对雨来说：“不要害怕！小孩，皇军是爱护的！”说着，就叫人给他松绑。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"9ec1500ea150": {
+"text": "雨来把手放下来，觉得胳膊发麻发痛。扁鼻子军官用手摸着雨来的脑袋，说：“这本书谁给你的，没有关系，我不问了。别的话要统统告诉我！刚才有个人跑进来，看见没有？”雨来用手背抹了一下鼻子，嘟嘟囔囔地说：“我在屋里，什么也没看见。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"67891afb85dc": {
+"text": "扁鼻子军官把书扔在地上，伸手往皮包里掏。雨来心里想：“掏什么呢？找刀子？鬼子生了气要挖小孩眼睛的！”只见他掏出来的却是一把雪白的糖块。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"1730cd3a43ad": {
+"text": "扁鼻子军官把糖往雨来手里一塞，说：“吃！你吃！你得说出来他在什么地方！”他又伸出那个戴金戒指的手指，说：“这个，金的，也给你！”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"3ad150380abd": {
+"text": "雨来没有接他的糖，也没有回答他。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"214bdb4f177d": {
+"text": "旁边一个鬼子嗖地抽出刀来，瞪着眼睛要向雨来头上劈。扁鼻子军官摇摇头。两个人叽叽咕咕说了一阵。那鬼子向雨来横着脖子翻白眼，使劲把刀放回鞘里。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"25915d07918d": {
+"text": "扁鼻子军官压住肚子里的火气，用手轻轻地拍着雨来的肩膀，说：“我最喜欢小孩。那个人，你看见没有？说啊！”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"9358180f1091": {
+"text": "雨来摇摇头，说：“我在屋里，什么也没看见。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"ef40cd9579f4": {
+"text": "扁鼻子军官的目光立刻变得凶恶可怕，他向前弓着身子，伸出两只大手。啊！那双手就像鹰的爪子，扭着雨来的两只耳朵，向两边拉。雨来疼得直咧嘴。鬼子又抽出一只手来，在雨来的脸上打了两巴掌，又把他脸上的肉揪起一块，咬着牙拧。雨来的脸立刻变成白一块，青一块，紫一块。鬼子又向他胸脯上打了一拳。雨来打个趔趄，后退几步，后脑勺正碰在柜板上，但立刻又被抓过来，肚子撞在炕沿上。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"1160274eb59d": {
+"text": "雨来半天才喘过气来，脑袋里像有一窝蜂，嗡嗡地叫。他两眼直冒金星，鼻子流着血。一滴一滴的血滴下来，溅在课本那几行字上：",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"d6c7adec0de3": {
+"text": "鬼子打得累了，雨来还是咬着牙，说：“没看见！”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"6a1e6cde295b": {
+"text": "扁鼻子军官气得暴跳起来，嗷嗷地叫：“枪毙，枪毙！拉出去，拉出去！”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"8297b05d5808": {
+"text": "五",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"41260e5a04b1": {
+"text": "太阳已经落下去。蓝蓝的天上飘着的浮云像一块一块红绸子，映在还乡河上，像开了一大朵一大朵鸡冠花。苇塘的芦花被风吹起来，在上面飘飘悠悠地飞着。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"3250400143b9": {
+"text": "芦花村里的人听到河沿上响了几枪。老人们含着泪，说：",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"6bd778f3990b": {
+"text": "“雨来是个好孩子！死得可惜！”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"f81fcd694a2c": {
+"text": "“有志不在年高。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"87bf15422886": {
+"text": "芦花村的孩子们，雨来的好朋友铁头和三钻儿几个人，听到枪声都呜呜地哭了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"8210af4f181c": {
+"text": "六",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"3781d86bdd2e": {
+"text": "李大叔在地洞里等了好久，不见雨来来搬缸，就往另一个出口走。他试探着推开洞口的石板，扒开苇叶。院子里空空的，一个人影也没有，四处也不见动静。忽然听见街上有人吆喝：“豆腐啦！卖豆腐啦！”这是芦花村的暗号，李大叔知道敌人已经走远了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"6e8096185289": {
+"text": "可是怎么不见雨来呢？他跑到街上，看见许多人往河沿跑，一打听，才知道雨来被鬼子打死在河里了！",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a073b866a8e8": {
+"text": "李大叔脑袋轰的一声，眼泪就流下来了。他一股劲地跟着人们向河沿跑。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"da1b1e05b0b4": {
+"text": "到了河沿，别说尸首，连一滴血也没看见。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"2c9c040dbddc": {
+"text": "大家呆呆地在河沿上立着。还乡河静静的，河水打着漩涡哗哗地向下流去。虫子在草窝里叫着。不知谁说：“也许鬼子把雨来扔在河里，冲走了！”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"e9d94c211b85": {
+"text": "大家就顺着河岸向下找。突然铁头叫起来：“啊！雨来！雨来！”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"76202deaec63": {
+"text": "在芦苇丛里，水面上露出个小脑袋来。雨来还是像小鸭子一样抖着头上的水，用手抹一下眼睛和鼻子，扒着芦苇，向岸上的人问道：“鬼子走了？”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"9279319436eb": {
+"text": "“啊！”大家都高兴得叫起来，“雨来没有死！雨来没有死！”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"8e70e7f9137d": {
+"text": "原来枪响以前，雨来就趁鬼子不防备，一头扎到河里去了。鬼子慌忙向水里打枪，可是我们的小英雄雨来已经从水底游到远处去了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"eb98be384de0": {
+"text": "晋，晋察冀的晋",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"05fb2a0abf0b": {
+"text": "絮",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"15615bb693bb": {
+"text": "扭，扭转的扭",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"aa7daa645119": {
+"text": "姥，姥姥的姥",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"4a54bcbd7fef": {
+"text": "吧，吧嗒的吧",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"acf5e3e20abd": {
+"text": "塞，活塞的塞",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"0f894c3ff16e": {
+"text": "呜，呜呜的呜",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"09a79f6b1391": {
+"text": "哇，哇啦的哇",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"0fd2e593a807": {
+"text": "糠",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"629988cf12e8": {
+"text": "栓，枪栓的栓",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"144afa4af12b": {
+"text": "捆，捆绑的捆",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"95d25b085e88": {
+"text": "绑，捆绑的绑",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"508107df9246": {
+"text": "劫，劫难的劫",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"036a5ffa8f77": {
+"text": "毙，枪毙的毙",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"18735082c17e": {
+"text": "扒，扒开的扒",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"2eaaa97e1da3": {
+"text": "尸，尸首的尸",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"fbf48670f189": {
+"text": "炕，炕沿的炕",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"8d313d7709f5": {
+"text": "铅，铅笔的铅",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f2e06f118612": {
+"text": "哩，唧哩哩的哩",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"4ffb4b757ee3": {
+"text": "胳，胳膊的胳",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ae7f72436b20": {
+"text": "膊，胳膊的膊",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"b2e0fe2a3c40": {
+"text": "绸，绸子的绸",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d82c46cafbf5": {
+"text": "敌，敌人的敌",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"353e2f0bf5e7": {
+"text": "趁，趁机的趁",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"43896428741a": {
+"text": "慌，慌忙的慌",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"b9144585264f": {
+"text": "芦花",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"656914b1e526": {
+"text": "发愣",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"07d89e874ef2": {
+"text": "铅笔",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"e59e2af570e8": {
+"text": "枪栓",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"203e01ed01d1": {
+"text": "胳膊",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"15ad88c83f11": {
+"text": "劫难",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"f0d0936fc4b8": {
+"text": "鬼脸",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"2b67155c8e52": {
+"text": "戒指",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"47a60e72cdb5": {
+"text": "绸子",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"301b8b57a443": {
+"text": "敌人",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"7fc8780b4824": {
+"text": "尸首",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"547f3cd960dc": {
+"text": "防备",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"d6be3f5022a5": {
+"text": "慌忙",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"e89864d904de": {
+"text": "为什么说雨来是小英雄？带着这个问题，尝试用较快的速度默读课文。给其他五个部分列出小标题，再说说课文的主要内容。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"47c36cc9d4ee": {
+"text": "课文中多次写到还乡河的景色，找出来读一读，再说说写这些景色有什么作用。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"5cc0ed6cbbdb": {
+"text": "小英雄雨来（节选）",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"4afb56d58dae": {
+"text": "我们家里有一个男子汉，那是姐姐的孩子。姐姐生下他后，就和姐夫到安徽去了，把他留在家中由我们来照看。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"129460331f53": {
+"text": "“他吃饭很爽气。”带他的保姆这么说他。确实，他吃饭吃得很好，量很多，范围很广——什么都要吃，而且吃得极有滋味，叫人看了不由得也会嘴馋起来。当然，和所有的孩子一样，他不爱吃青菜。可是我对他说：“不吃青菜会死的。”他便吃了，吃得很多。他不愿死，似乎是深感活着的乐趣的。他对所有的滋味都有兴趣，为了吃一客小笼包子，他可以耐心地等上三刻钟；他会为他喜欢吃的东西编儿歌一样的谜语。当实在不能再吃了的时候，他便吃自己的大拇指，吃得十分专心，以至前边的嘴唇都有些翘了起来。当《少林寺》风靡全国时，他也学会了一套足以乱真的醉拳。耍起来，眼神都恍惚了，十分入迷。他向往着去少林寺当和尚。可是我们告诉他，当和尚不能吃荤。他说：“用肉汤拌饭可以吗？”“不可以。”“那么棒冰可以吃吗？”他小心地问，是问“棒冰”，而不是冰激凌，甚至不是雪糕。“那山上恐怕是没有棒冰的。”我们感到非常抱歉。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"1d55064faf67": {
+"text": "不知从什么时候起，和他出去，他不愿让人牵他的手了。一只胖胖的小手在我的手掌里，像一条倔强的活鱼一样挣扎着。有一次，我带他去买东西，他提出要让他自己买。我给了他一角钱。他攥着钱，走近了柜台，忽然又胆怯起来。我说：“你递上钱，我帮你说好了。”“不要，不要，我自己说。”他说。到了柜台前，他又嘱咐我一句：“你不要讲话啊！”营业员终于过来了，他神情有点儿紧张，勇敢地开口了：“同志，买，买，买……”他忘了要买什么东西了。我终于忍不住了：“买一包山楂片。”他好久没说话，潦草地吃着山楂片，神情有些沮丧，我有点儿后悔起来。后来，他会自个儿拿着五个汽水瓶和一元钱到门口小店换橘子水了。他是一定要自己去的。假如我不放心，跟在他后面，他便停下脚步不走了：“你回去，回去嘛！”我只得由他去了。他买橘子水日益熟练起来，情绪日益高涨，最终变成了一种可怕的狂热。为了能尽快地拿着空瓶再去买，他便努力地喝橘子水。一个炎热的中午，我从外面回来，见他正在门口小店买橘子水。他站在冰箱前面，露出半个脑袋。营业员只顾和几个成年人做生意，看都不看他一眼。他满头大汗地、耐心地等待着。我很想走过去帮他叫一声“同志”，可最后还是忍住了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"c234cc8f974d": {
+"text": "当他满两周岁的时候，我们决定把他送进托儿所。去的那天早晨，他一声不吭，很镇静地四下打量着。当别的孩子哭的时候，他才想起来哭。哭声嘹亮，并无伤感，似乎只为了参加一个仪式。每天早上，送他去托儿所都很容易，不像我们姐妹几个小时候那样，哭着闹着不肯去。问他喜欢托儿所吗，他说：“不喜欢。”可是他明白了自己不得不去，也就坦然地接受了这个现实，不作任何无效的挣扎。据老师说，他吃饭很好，睡觉很好，唱歌游戏都很好，只不过有点儿拘束。然而，他迅速地熟悉起来，开始交朋友，打架。每天去接他，都要听老师几句抱怨。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"3f71fe4e7bec": {
+"text": "他四岁那年，他的保姆病了，回乡了，他终于要去安徽了。他是极不愿意去的。走的前一天，他对外婆说：“外婆，你不要我了，把我扔出去了。”外婆几乎动摇了，想把他留下。那时候，上海到合肥，每天只有一班火车，人很多。车门被行李和人堵满了，大人们只好先挤上车，把他留在月台上。他着急地喊起来：“我怎么办呢？”我安慰他：“上不去，就不走了。”他仍然很着急，认为自己是非走不可的。姐姐说：“让他从窗口爬进来吧！”我把他抱了起来，他勇敢地抓住窗框，两只脚有力地蹬着车厢，攀上了窗口。窗口边的旅客不约而同地伸手去抱他。他推开那些妨碍他的手，抓住一双最得力的，蹿进了车厢，淹没在拥挤的人群里了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"5524f5e22fa1": {
+"text": "这就是我们家的男子汉。看着他一点儿一点儿长大，他的脸盘的轮廓，他的手掌上的细纹，他的身体，他的力气，他的智慧，他的性格，还有他的性别，那样神秘地一点儿一点儿鲜明，突出，扩大，再扩大，实在是一件最最奇妙的事情。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"17f203d16b24": {
+"text": "徽，安徽的徽",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a21b2f2c7347": {
+"text": "谜，谜语的谜",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c8daa1feb2b4": {
+"text": "唇，嘴唇的唇",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f6507d6d4aad": {
+"text": "尚，和尚的尚",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"764ced2bb7d8": {
+"text": "荤，吃荤的荤",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"fa76236285bd": {
+"text": "倔，倔强的倔",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a269ea63748c": {
+"text": "强，倔强的强",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3f856ff0a85b": {
+"text": "嘱，嘱咐的嘱",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a55734764de1": {
+"text": "咐，嘱咐的咐",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"5c458a2f80fe": {
+"text": "沮，沮丧的沮",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"573a0d507ef7": {
+"text": "吭，一声不吭的吭",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"12ec83077241": {
+"text": "嘹，嘹亮的嘹",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d76213adf71b": {
+"text": "仪，仪式的仪",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"80f15f370c9f": {
+"text": "蹬",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"315d0dc71db1": {
+"text": "妨，妨碍的妨",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"69996d5d0eeb": {
+"text": "尝试用较快的速度默读课文。结合课文中的小标题，说说为什么称这个孩子为“男子汉”，作者对他有着怎样的情感。还可以给每个部分换个小标题。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"4b04f7625b01": {
+"text": "我们家的男子汉",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"df1ee314784b": {
+"text": "这里出产一种冬天穿的芦花鞋。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"4d0d6682a923": {
+"text": "那鞋的制作工序是：先将上等的芦花采回来，然后将它们均匀地搓进草绳里，再编织成鞋。那鞋很厚实，像暖和和的鸟窝。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"2c4f7fdec011": {
+"text": "收罢秋庄稼，青铜家就已决定：今年冬闲时，全家人一起动手，编织一百双芦花鞋，然后让青铜背着，到油麻地镇上去卖。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"2e083a2c5284": {
+"text": "这是家里的一笔收入，一笔很重要的收入。想到这笔收入，全家人都很兴奋，觉得心里亮堂堂的，未来的日子亮堂堂的。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"23ed0b9874cd": {
+"text": "青铜拿着一只大布口袋，钻进芦苇荡的深处，挑那些毛茸茸的、蓬松松的、闪着银光的芦花，将它们从穗上捋下来。头年的不要，只采当年的。那芦花很像鸭绒，看着，心里就觉得暖和。妹妹葵花跟着青铜，一起走进芦苇荡。她仰起头来，不停地寻觅着，见到特别漂亮的一穗，她不采，总是喊：“哥，这儿有一穗！”青铜闻声，就会赶过来。见到葵花手指着的那一穗真是好花，就会笑眯眯的。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"ab08e8fc6e15": {
+"text": "当第一双男鞋和第一双女鞋分别从爸爸和妈妈的手中编织出来时，全家人都很开心。两双鞋，在一家人手里传来传去地看个没够。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"e3000364877c": {
+"text": "这两双芦花鞋，实在是太好看了。那柔软的芦花，竟像是长在上面的一般。被风一吹，那花都往一个方向倾覆而去，露出金黄的稻草来。让人想到落在树上的鸟，风吹起时，细软的绒毛被吹开，露出身子来。两双鞋，既像四只鸟窝，又像两对鸟。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"7ef40dba053c": {
+"text": "青铜一家，老老少少，将所有空闲都用在了芦花鞋的编织上。他们编织了一百零一双鞋。第一百零一双是为青铜编的。青铜也应该有一双新的芦花鞋。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"6974f7d5df6d": {
+"text": "接下来的日子里，青铜天天背着几十双芦花鞋到油麻地镇上去卖。那些芦花鞋实在太招人喜欢了，一双一双地卖了出去，仅仅过了三天，就只剩下十一双了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"2f14d2a6ed7b": {
+"text": "天下了一夜大雪，积雪足有一尺厚，早晨门都很难推开。雪还在下。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"b35a9acc74eb": {
+"text": "奶奶对青铜说：“今天就别去镇上卖鞋了。”爸爸妈妈也都对青铜说：“剩下的十一双，一双是给你的，还有十双，卖得了就卖，卖不了就留着自家人穿。”葵花也一个劲地说：“哥，今天就别去卖鞋了。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"f6342c633176": {
+"text": "但青铜却坚持着今天一定要去镇上。他用手势对奶奶他们说：“今天天冷，更会有人买鞋的。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"23f650479485": {
+"text": "妈妈说：“那你选一双穿上，不然就别去了。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"92739545a37b": {
+"text": "青铜同意了。他挑了一双适合他的芦花鞋，将脚洗得干干净净，穿上了。然后拿起余下的十双芦花鞋，朝大人们摇摇手，便跑进了风雪里。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"64644010f236": {
+"text": "到了镇上一看，街上几乎没有人，只有大雪不住地抛落在空寂的街面上。不一会儿，挂在绳子上的十双芦花鞋就落满了雪。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"159bac92f845": {
+"text": "对面屋子里围炉烤火的人招呼青铜：“进屋里来吧，这里能看到你的鞋，丢不了。”青铜摇了摇手，坚持守在芦花鞋旁。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"9dda1fff0d44": {
+"text": "到了中午，雪大了起来，成团成团地往下抛落。望着漫天大雪，青铜在心里不住地说着：“买鞋的，快来吧！买鞋的，快来吧！……”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"cb9942fb372e": {
+"text": "雪在他的祈求中，渐渐停了。青铜将芦花鞋一双双取下，把落在上面的积雪扑打干净后，重又挂到绳子上。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"aaa8e2952c63": {
+"text": "这时，街上走来一行路过这里的城里人，马上要过年了，他们要从这里坐轮船回城里去。他们或背着包，或提着包，一路说笑着，一路咯吱咯吱地踩着雪走过来。青铜没有招呼他们。因为他认为，城里人是不会买他的芦花鞋的，他们只穿布棉鞋和皮棉鞋。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"2c4b29ac0a78": {
+"text": "但他们走过芦花鞋时，却有几个人停住了。其余的见这几个人停住了，也都停住了。那十双被雪地映照着的芦花鞋，一下吸引住了他们。其中肯定有一两个是搞艺术的，看着这些鞋，嘴里啧啧啧地感叹不已。他们忘记了它们的用途，只是觉得它们好看——不是一般地好看，而是特别地好看。他们一个个走上前来，用手抚摸着它们——这一抚摸，使他们对这些鞋更加喜欢。还有几个人将它们拿到鼻子底下闻了闻，一股稻草香，在这清新的空气里，格外分明。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"6854671d1615": {
+"text": "一个人说：“买一双回去挂在墙上，倒不错。”好几个人点头，并各自取了一双，唯恐下手晚了，被别人拿了去。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"c4a3a76549e5": {
+"text": "一共九个人，都拿了芦花鞋，其中一个人拿了两双，十双鞋都在他们手中了。接下来就是谈价钱。青铜一直疑惑着，直到人家一个劲地问他多少钱一双，他才相信他们真的要买这些鞋。他没有因为他们的眼神里闪现出来的那份欣喜而涨价，还是报了他本来想卖的价。他们都觉得便宜，二话没说，就付了钱。青铜抓着一大把钱，站在雪地上，一时竟有点儿反应不过来。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"937fb2e5f8c3": {
+"text": "天晴了，四周一片明亮。青铜沿着来时的路往回走着。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"d636a02b2adc": {
+"text": "有一个人朝他追了过来，并在他身后大声喊着：“孩子，你停一停！”青铜停下了，转过身去，疑惑地望着向他跑过来的人。那人跑到青铜跟前，说：“我看到他们买的芦花鞋了，心里好喜欢，你还有卖的吗？”青铜摇了摇头，心里很为那人感到遗憾。那人失望地一摊手，并叹息了一声。青铜望着那个人，心里觉得有点儿对不住他。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"d79a5c2b561c": {
+"text": "那人掉头朝轮船码头走去。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"af0754593c41": {
+"text": "青铜掉头往家走去。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"3b770609e290": {
+"text": "走着走着，青铜放慢了脚步。他的目光落在了自己脚上的那双芦花鞋上。雪在芦花鞋下咯吱咯吱地响着。他越走越慢，后来停下了。他看看天空，看看雪地，最后又把目光落在了自己脚上的芦花鞋上。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"2ca0a98b5661": {
+"text": "他觉得双脚暖和和的。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"cd97c5b438e2": {
+"text": "但过了一会儿，他将右脚从芦花鞋里拔了出来，站在了雪地上。他的脚板顿时感到了一股针刺般的寒冷。他又将左脚从芦花鞋里拔了出来，站在了雪地上。又是一股刺骨的寒冷。他弯下腰，捡起了那双芦花鞋，放到眼前看着。因为一路上都是雪，那双鞋竟然没有一丝污迹，看上去完全是一双新鞋。他笑了笑，掉头朝那个人追了过去。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"54f4e8ca929f": {
+"text": "他的赤脚踏过积雪时，溅起了一蓬蓬雪屑……",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"d40897e40fee": {
+"text": "搓",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"41f6cd790e8f": {
+"text": "葵，葵花的葵",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"6d0014733de9": {
+"text": "祈，祈求的祈",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"cbb7ac9710ae": {
+"text": "遗，遗憾的遗",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"67675c5e4a90": {
+"text": "憾，遗憾的憾",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"67f0607f03db": {
+"text": "污，污迹的污",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"10d95d260fde": {
+"text": "屑，不屑的屑",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"fefb8eea9687": {
+"text": "默读课文，为每个部分列出小标题，再和同学交流印象最深的内容。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"98e0d4b6ecfe": {
+"text": "芦花鞋",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"cadb483a43d8": {
+"text": "芙蓉楼送辛渐。唐，王昌龄。寒雨连江夜入吴，平明送客楚山孤。洛阳亲友如相问，一片冰心在玉壶。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"3b8f419e6346": {
+"text": "寒雨连江夜入吴，",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"4bbe88ef9539": {
+"text": "平明送客楚山孤。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"6489c9de6c51": {
+"text": "洛阳亲友如相问，",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"32723b827aab": {
+"text": "一片冰心在玉壶。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"1f6dfc2c2711": {
+"text": "塞下曲。唐，卢纶。月黑雁飞高，单于夜遁逃。欲将轻骑逐，大雪满弓刀。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"f4b0e230cb67": {
+"text": "月黑雁飞高，",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"9cde2f28b4dd": {
+"text": "单于夜遁逃。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"509f72e4c1d5": {
+"text": "欲将轻骑逐，",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"602778345400": {
+"text": "大雪满弓刀。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"f6ee05dda3c7": {
+"text": "墨梅。元，王冕。我家洗砚池头树，朵朵花开淡墨痕。不要人夸好颜色，只留清气满乾坤。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"f9738d237df6": {
+"text": "我家洗砚池头树，",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"f9b73a4f288c": {
+"text": "朵朵花开淡墨痕。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"7ca1dabae4ad": {
+"text": "不要人夸好颜色，",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"c0851fba5cd9": {
+"text": "只留清气满乾坤。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-18%",
+"marks": true
+},
+"15401b9f5dfe": {
+"text": "芙，芙蓉的芙",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"996133617ffe": {
+"text": "蓉，芙蓉的蓉",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ae250abec96f": {
+"text": "洛，洛阳的洛",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3bdf1a2ea90e": {
+"text": "单，单于的单",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"1e33480bbc74": {
+"text": "砚",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"997d291ce1db": {
+"text": "乾，乾坤的乾",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"23990d182d9d": {
+"text": "坤，乾坤的坤",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e92daf90b823": {
+"text": "壶，玉壶的壶",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"50a9cc05f720": {
+"text": "雁，雁湖的雁",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"7399e7fd64cc": {
+"text": "有感情地朗读课文。背诵课文。默写《芙蓉楼送辛渐》。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"d8c1c4113f9c": {
+"text": "说说下面诗句的意思，再想想这些诗句表现了怎样的精神品格。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"aa61406d6e88": {
+"text": "古诗三首",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"34f7d463403b": {
+"text": "1870年3月17日夜晚，哈尔威船长照例走着从南安普敦到根西岛这条航线。大海上夜色正浓，烟雾弥漫。船长站在驾驶室里，小心翼翼地驾驶着他的“诺曼底号”。乘客们都进入了梦乡。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"c7323196c04b": {
+"text": "“诺曼底号”是一艘大轮船，在英伦海峡也许可以算得上是最漂亮的邮船之一。它装货容量六百吨，船体长二百二十英尺，宽二十五英尺。海员们都说它很“年轻”，因为它才七岁，是1863年造的。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"63b4259f9549": {
+"text": "雾越来越浓了，轮船驶出南安普敦河后，来到茫茫大海上，距离埃居伊山脉估计有十五海里。轮船缓缓行驶着。这时大约凌晨四点钟。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"1e89162b0e1d": {
+"text": "周围一片漆黑，船桅的梢尖隐约可辨。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"e47dd2daa511": {
+"text": "像这类英国船，晚上出航是没有什么可怕的。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"f503fb4f4d8d": {
+"text": "突然，沉沉夜雾中冒出一枚黑点，它好似一个幽灵，又仿佛一座山峰。只见一个阴森森的往前翘起的船头，突破黑暗，在一片浪花中飞驶过来。那是“玛丽号”，一艘装有螺旋推进器的大轮船，它从敖德萨起航，船上载着五百吨小麦，行驶速度非常快，负载又特别大。它笔直地朝着“诺曼底号”逼了过来。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a2443f580c64": {
+"text": "眼看就要撞船，已经没有任何办法避开它了。一瞬间，大雾中似乎耸起许许多多船只的幻影，人们还没来得及一一看清，就要死到临头，葬身鱼腹了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"7b83e92bdace": {
+"text": "全速前进的“玛丽号”向“诺曼底号”的侧舷撞过去，在它的船身上剖开一个大窟窿。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"9e46d6a2da29": {
+"text": "由于这一猛撞，“玛丽号”自己也受了伤，终于停了下来。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"eefa6f8f8ddd": {
+"text": "“诺曼底号”上有二十八名船员和一名女服务员，还有三十一名乘客，其中十二名是妇女。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"29354bad2889": {
+"text": "震荡可怕极了。一刹那间，男人、女人、小孩，所有的人都奔到甲板上，人们半裸着身子，奔跑着，尖叫着，哭泣着，惊恐万状，一片混乱。海水哗哗往里灌，汹涌湍急，势不可当。轮机火炉被海浪呛得嘶嘶地直喘粗气。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a6db220112e2": {
+"text": "船上没有封舱用的防漏隔墙。哈尔威船长站在指挥台上，大声吼喝：“全体安静，注意听命令！把救生艇放下去。妇女先走，其他乘客跟上，船员断后。必须把六十人救出去！”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"9b58fbac9629": {
+"text": "实际上一共有六十一人，但是他把自己给忘了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"e84dccabe238": {
+"text": "船员赶紧解开救生艇的绳索。大家一窝蜂拥了上去，这股你推我搡的势头，险些把小艇都弄翻了。奥克勒福大副和三名工头拼命想维持秩序，但整个人群因为猝然而至的变故简直都像疯了似的，乱得不可开交。几秒钟前大家还在酣睡，蓦地，而且，立时立刻，就要丧命，这怎么不叫人失魂落魄！",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"b1565bd19655": {
+"text": "就在这时，船长威严的声音压倒了一片呼号和嘈杂，黑暗中人们听到这一段简短有力的对话：",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"689e04fddcb2": {
+"text": "“洛克机械师在哪儿？”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"209bb6f5b1cc": {
+"text": "“船长叫我吗？”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"43dac0a97bff": {
+"text": "“炉子怎么样了？”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"1ddcb8d86e10": {
+"text": "“海水淹了。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"dba765a290eb": {
+"text": "“火呢？”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"28e6986acd14": {
+"text": "“灭了。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"6e3683907915": {
+"text": "“机器怎样？”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"f4e881bb591a": {
+"text": "“停了。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"f15cf986c002": {
+"text": "船长喊了一声：“奥克勒福大副？”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"723a96d6aedc": {
+"text": "大副回答：“到！”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"673e4d4f0a4e": {
+"text": "船长问道：“还有多少分钟？”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"5a7c74ecc404": {
+"text": "“二十分钟。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"1b983692986b": {
+"text": "“够了，”船长说，“让每个人都下到小艇上去。奥克勒福大副，你的手枪在吗？”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"6d559c8b34e9": {
+"text": "“在，船长。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"da3afe520c1f": {
+"text": "“哪个男人胆敢抢在女人前面，你就开枪打死他。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"aed580f6bb90": {
+"text": "大家立时不出声了。没有一个人违抗他的意志，人们感到有一个伟大的灵魂出现在他们的上空。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"5579ab1cad6f": {
+"text": "“玛丽号”也放下救生艇，赶来搭救由于它肇祸而遇难的人员。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"e60ccf6ae1df": {
+"text": "救援工作进行得井然有序，几乎没有发生什么争执或殴斗。事情总是这样，哪里有可鄙的利己主义，哪里也会有悲壮的舍己救人。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"4a03d17a618a": {
+"text": "哈尔威巍然屹立在他的船长岗位上，指挥着，主宰着，领导着大家。他把每件事和每个人都考虑到了，面对惊慌失措的众人，他镇定自若，仿佛他不是给人而是给灾难下达命令，就连失事的船舶似乎也听从他的调遣。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"26c719a1f59a": {
+"text": "过了一会儿，他喊道：“把克莱芒救出去！”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"062752141ab0": {
+"text": "克莱芒是见习水手，还不过是个孩子。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"ff4e62cf6431": {
+"text": "轮船在深深的海水中慢慢下沉。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"ad10cd6a9670": {
+"text": "人们尽力加快速度划着小艇，在“诺曼底号”和“玛丽号”之间来回穿梭。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"0976ef90bb10": {
+"text": "“快干！”船长又叫道。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"78523c24faff": {
+"text": "二十分钟到了，轮船沉没了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"d42579ec7607": {
+"text": "船头先下去，须臾，海水把船尾也浸没了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"69ad144b4a46": {
+"text": "哈尔威船长一个手势也没有做，一句话也没有说，犹如铁铸，纹丝不动，随着轮船一起沉入了深渊。人们透过阴惨惨的雾气，凝视着这尊黑色的雕像徐徐沉进大海。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"fc1d010f5911": {
+"text": "哈尔威船长的生命就这样结束了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"8af8ab91fef0": {
+"text": "在英伦海峡上，没有任何一个海员能与他相提并论。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"40a3b656044d": {
+"text": "他一生都要求自己忠于职守，履行做人之道。面对死亡，他又践行了一次英雄的壮举。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"4a35b6ef2d3a": {
+"text": "弥，弥漫的弥",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"88d763dcd005": {
+"text": "脉，山脉的脉",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"42db25844554": {
+"text": "葬，葬身的葬",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"281e241c5704": {
+"text": "剖，剖开的剖",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d6b8515ae904": {
+"text": "裸，裸露的裸",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"195cf286ee75": {
+"text": "泣，哭泣的泣",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"4a4611e6387c": {
+"text": "汹，汹涌的汹",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"03d8319c8e11": {
+"text": "维，维持的维",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"b0d5710e1c71": {
+"text": "酣，酣睡的酣",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3df1886f5320": {
+"text": "械，机械的械",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"2471f1258f2d": {
+"text": "岗，岗位的岗",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"1cb2296af254": {
+"text": "宰，主宰的宰",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"71e03fd2013b": {
+"text": "遣，调遣的遣",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"328a23c02acd": {
+"text": "伦，英伦的伦",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"7793bc39af09": {
+"text": "腹，鱼腹的腹",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"8948908839f1": {
+"text": "窟，窟窿的窟",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"930cf8a6ecdd": {
+"text": "窿，窟窿的窿",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"435fe66716e7": {
+"text": "混，混乱的混",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"db56c50f966e": {
+"text": "嘶，嘶哑的嘶",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"57734ac7600e": {
+"text": "秩，秩序的秩",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"407982e59496": {
+"text": "措，惊慌失措的措",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"caf70e4bebb9": {
+"text": "践，践行的践",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"52c026b4d024": {
+"text": "行驶",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"5cce8fc489a7": {
+"text": "凌晨",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"1614e3fd6a71": {
+"text": "窟窿",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"ab35e4d13bc6": {
+"text": "混乱",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"c06249bae8ce": {
+"text": "维持",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"96ec5be13ff1": {
+"text": "秩序",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"811252d5babf": {
+"text": "岗位",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"e67a5dc15f09": {
+"text": "主宰",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"d85e988f94f4": {
+"text": "调遣",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"6191da8b336b": {
+"text": "践行",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"ae532cdcaeb0": {
+"text": "朗读课文，读好人物的对话。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"148356b336f7": {
+"text": "“诺曼底号”遇难时，哈尔威船长是怎么做的？你从中感受到他怎样的品质？",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"934c56732564": {
+"text": "哈尔威船长的英雄壮举，让你对生命有了怎样的体会？",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"ab478478b543": {
+"text": "“诺曼底号”遇难记",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"42f5b8c024bc": {
+"text": "1952年10月，上甘岭战役打响了。这是朝鲜战场上最激烈的一次阵地战。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"4bb97ef20d1d": {
+"text": "黄继光所在的营已经持续战斗了四天四夜，第五天夜晚接到上级的命令，要在黎明之前夺下被敌人占领的597.9高地。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"8be3d38c9fd5": {
+"text": "进攻开始了，大炮在轰鸣。战士们占领了一个又一个山头，就要到达597.9高地的主峰了。突然，敌人一个火力点凶猛地射击起来。战士们屡次突击，都被比雨点还密的枪弹压了回来。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"cb5a4ca659be": {
+"text": "东方升起了启明星，营参谋长看看表，已经四点多了。如果不很快摧毁这个火力点，在黎明前就攻不下597.9高地的主峰，已经夺得的那些山头就会全部丢失。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"9f0a634dfb74": {
+"text": "黄继光愤怒地注视着敌人的火力点，他转过身来坚定地对营参谋长说：“参谋长，请把这个任务交给我吧！”营参谋长紧握着黄继光的手，说：“好，我相信你一定能完成这个光荣而艰巨的任务。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"67d21ffea0ed": {
+"text": "黄继光带上两个战士，拿了手雷，喊了一声：“让祖国人民听我们胜利的消息吧！”便向敌人的火力点爬去。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"0f20864e6f3b": {
+"text": "敌人发现他们了。几发照明弹升上天空，黑夜变成了白天。炮弹在他们周围爆炸。他们冒着浓烟，冒着烈火，匍匐前进。一个战士牺牲了，另一个战士也负伤了。摧毁火力点的重任落在了黄继光一个人的肩上。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"5b96de401fea": {
+"text": "火力点里的敌人把机枪对准黄继光，子弹像冰雹一样射过来。黄继光肩上腿上都负了伤。他用尽全身的力气，更加顽强地向前爬，还有二十米，十米……近了，更近了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a3eca87281b6": {
+"text": "啊！黄继光突然站起来了！在暴风雨一样的子弹中站起来了！他举起右臂，手雷在探照灯的光亮中闪闪发光。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"13323c5aa7bb": {
+"text": "轰！敌人的火力点塌了半边，黄继光晕倒了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"c9acf1bfaf7b": {
+"text": "战士们赶紧冲上去，不料才冲到半路，敌人的机枪又叫起来，战士们被压在山坡上。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"5aa2d4d13090": {
+"text": "天快亮了，规定的时间马上到了。营参谋长正在着急，只见黄继光又站起来了！他张开双臂，向喷射着火舌的火力点猛扑上去，用自己的胸膛堵住了敌人的枪口。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"6cce3b1c470e": {
+"text": "“冲啊，为黄继光报仇！”喊声惊天动地。战士们像海涛一样向上冲，占领了597.9高地，消灭了阵地上的全部敌人。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"ce2e391b2c8f": {
+"text": "役，战役的役",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e9c07647bdf3": {
+"text": "屡，屡次的屡",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"372dd2912603": {
+"text": "启，启明的启",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"1ceee4c163b2": {
+"text": "摧，摧毁的摧",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"14feaf4cb685": {
+"text": "雹，冰雹的雹",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"71059eb8eca2": {
+"text": "晕，晕倒的晕",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f68ef23199ce": {
+"text": "膛，胸膛的膛",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f1ea96d1631e": {
+"text": "课文讲述了抗美援朝特级英雄黄继光的事迹。读一读，找出课文中描写语言、动作的语句，说说从中体会到了他怎样的英雄气概。再读读其他英雄人物故事，和同学交流。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"b676e45fa7e9": {
+"text": "黄继光",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"2fb158394f94": {
+"text": "在泰山上，随处都可以碰到挑山工。他们肩上搭一根光溜溜的扁担，扁担两头的绳子挂着沉甸甸的货物。登山的时候，他们一条胳膊搭在扁担上，另一条胳膊随着步子有节奏地一甩一甩，使身体保持平衡。他们走的路线是折尺形的，从台阶左侧起步，斜行向上，登上七八级，到了台阶右侧，就转过身子，反方向斜行，到了左侧再转回来。每转一次身，扁担换一次肩。这样曲折向上登，才能使挂在扁担前头的东西不碰到台阶，还可以省些力气。担了重物，如果照一般登山的人那样直往上走，膝盖会受不住的。但是路线曲折，就会使路程加长。挑山工登山走的路程大约比游人多一倍！",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"642ee3d2b62b": {
+"text": "奇怪的是挑山工花的时间并不比游人多。你轻快地从他们身边走过，以为把他们远远地甩在后边了。你在什么地方饱览壮丽的山色，或者在道边诵读凿在石壁上的古人的题句，或者在喧闹的溪流边洗脸洗脚，他们已经不声不响地从你身旁走过，悄悄地走到前头去了。等你发现，你会大吃一惊，以为他们像仙人那样，是腾云驾雾赶上来的。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"4a96a5e19951": {
+"text": "有一次，我同几个画友去泰山写生，就遇到过这种情况。我们在山下买登山用的青竹杖，遇到一个挑山工，矮个子，脸黑生生的，眉毛很浓，四十来岁，敞开的白土布褂子中间露出鲜红的背心。他扁担一头拴着几张木凳子，另一头捆着五六个青皮西瓜。我们很快就超过了他。到了回马岭那条陡直的山道前，我们累了，舒展身子躺在一块被山风吹得干干净净的大石头上歇歇脚。我们发现那个挑山工就坐在对面的草地上抽烟。随后，我们跟他差不多同时起程，很快就把他甩在后边，直到看不见他了。等到爬上半山的五松亭，我们看见有个人在那株姿态奇特的古松下整理挑子，那正是他。他把褂子脱掉了，光穿着红背心，现出健美的黑黝黝的肌肉。我很惊异，走过去跟他攀谈起来。这位山民倒不拘束，挺爱说话。他告诉我，他家住在山脚下，他天天挑货上山，干了近二十年了，一年四季，一天一个来回。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"2a3c7323d7a5": {
+"text": "我把心中那个不解之谜说了出来：“我看你们走得很慢，怎么反而常常跑到我们前头去了呢？你们有什么近道吗？”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"220ee7eaa550": {
+"text": "他听了，黑生生的脸上显出一丝得意的神色。他说：“我们哪里有近道，还不是和你们走的同一条道？你们肩膀上没有挑子，是走得快，可是一路上东看西看，玩玩闹闹，总得停下来嘛！我们跟你们不一样，不像你们那么随便，高兴怎么就怎么。一步踩不实不行，更不能耽误工夫。我们得一个劲往前走。别看我们慢，走长了就跑到你们前边去了。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"1996f0f35940": {
+"text": "我心悦诚服地点着头，感到这位山民的几句朴素的话，似乎包蕴着意味深长的哲理。没等我细细体味，他担起挑子又起程了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"fc3494e946a5": {
+"text": "从泰山回来，我画了一幅画——在陡直的似乎没有尽头的山道上，一个穿红背心的挑山工给肩头的重物压弯了腰，他一步一步地向上攀登。这幅画一直挂在我的书桌前，因为我需要它。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"ffa426faf09b": {
+"text": "泰，泰山的泰",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"0a48a9fdfc44": {
+"text": "杖，廷杖的杖",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"51a7071ea803": {
+"text": "敞，敞开的敞",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ef0c46f33f7e": {
+"text": "拘，拘束的拘",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"b3eaa2b26e17": {
+"text": "蕴，蕴藏的蕴",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"bc5a812cbfa7": {
+"text": "默读课文，说说挑山工是怎样登山的。作者说“这位山民的几句朴素的话，似乎包蕴着意味深长的哲理”，找出这几句话读一读，联系上下文说说其中包含了怎样的哲理。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"f4880677c8c9": {
+"text": "挑山工",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"fac63ec80fc5": {
+"text": "我来给你们讲个故事。可是我先得介绍介绍我自己：我姓王，叫王葆。我要讲的，正是我自己的一件事情，是我和宝葫芦的故事。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"3a0e00ddb4b4": {
+"text": "你们也许要问：“什么？宝葫芦？就是传说故事里的那种宝葫芦吗？”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"19765f4229c8": {
+"text": "不错，正是那种宝葫芦。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"13755f3e480d": {
+"text": "可是我要声明，我并不是什么神仙，也不是什么妖怪。我和你们一样，是一个平平常常的普通人。你们瞧，我是一个少先队员，我也和你们一样，很爱听故事。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"0ee83898cb7f": {
+"text": "至于宝葫芦的故事，那我从小就知道了。那是我奶奶讲给我听的。奶奶每逢要求我干什么，就得给我讲个故事。这是我们的规矩。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"9deb0b87e79c": {
+"text": "“乖小葆，来，奶奶给你洗个脚。”奶奶总是一面撵我，一面招手。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"bb6edf2a92b1": {
+"text": "“我不干，我怕烫。”我总是一面溜开，一面摆手。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"b2276b760242": {
+"text": "“不烫啊。冷了好一会儿了。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"b60d9477a985": {
+"text": "“那，我怕冷。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"49ceb4dfb83c": {
+"text": "奶奶撵上了我，说洗脚水刚好不烫也不冷，非洗不可。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"18ae6380b96b": {
+"text": "我只好让步。不过我有一个条件：“你爱洗就让你洗。你可得讲个故事。”就这么着，奶奶讲了个宝葫芦的故事。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"f0bc02b30428": {
+"text": "“好小葆，别动！”奶奶刚给我洗了脚，忽然又提出一个新的要求来，“让我给你剪一剪……”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"544ed38e2c9e": {
+"text": "什么！剪脚指甲啊？那不行！我光着脚丫，一下地就跑。可是胳膊给奶奶拽住了。没有办法。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"7f290c0f468f": {
+"text": "不过我得提出我的条件：“那，非得讲故事。”于是奶奶又讲了一个——又是宝葫芦的故事。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"033365d2bc16": {
+"text": "我就这么着，从很小的时候起，听奶奶讲故事，一直听到我十来岁。奶奶每次讲的都不一样。上次讲的是张三劈面撞见了一位神仙，得了一个宝葫芦。下次讲的是李四出去远足旅行，一游游到了龙宫，得到了一个宝葫芦。王五呢，他因为是一个好孩子，肯让奶奶给他换衣服，所以得到了一个宝葫芦。至于赵六得的一个宝葫芦——那是掘地掘出来的。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"9bdcc6974a05": {
+"text": "不管张三也好，李四也好，一得到了这个宝葫芦，可就幸福极了，要什么有什么。张三想：“我要吃水蜜桃。”立刻就有一盘水蜜桃。李四希望有一条大花狗，马上就冒出了那么一条——冲着他摇尾巴，舔他的手。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a8396b8ce108": {
+"text": "后来呢？后来不用说，他们全都过上了好日子。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"2f8b1f1bcb6b": {
+"text": "我听了这些故事，常常就联系到自己：“我要是有了一个宝葫芦，我该怎么办？我该要些什么？”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"1a664720ee81": {
+"text": "一直到我长大了，有时候还想起它来。我有几次对着一道算术题发愣，不知道要怎么列式子，就由“8”字想到了宝葫芦——假如我有这么一个，那可就省心了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"62f18f3dec0c": {
+"text": "我和同学们比赛种向日葵，我家里的那几棵长得又瘦又长，上面顶着一个小脑袋，可怜巴巴的样儿，比谁的也比不上。我就又想到了那个宝贝：“那，我得要一棵最好最好的向日葵，长得不能再棒的向日葵。”可那只不过是幻想罢了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"c23374b70b00": {
+"text": "可我总还是要想到它。那一天我和科学小组的同学闹翻了，我又想到了它。“要是我有那么一个葫芦，那……”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"98476f43735b": {
+"text": "妖，妖怪的妖",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"78695a0db0c8": {
+"text": "矩，规矩的矩",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"97889dfb1864": {
+"text": "乖，乖乖的乖",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"0f1d589609de": {
+"text": "撵",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"9bcba4bc95ab": {
+"text": "丫，脚丫的丫",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"963f1aa84d39": {
+"text": "拽",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a95cc7327f1f": {
+"text": "冲，冲着的冲",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"9981bd21d906": {
+"text": "瘦，瘦子的瘦",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"866b4ad83cc0": {
+"text": "介，介绍的介",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"05aecdf3df69": {
+"text": "绍，介绍的绍",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c376cd0655ef": {
+"text": "烫",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e847e5b75730": {
+"text": "福，幸福的福",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d243c9f427fd": {
+"text": "舔，舔一舔的舔",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ef4636da9570": {
+"text": "葵，向日葵的葵",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"26c6daffe97d": {
+"text": "棒，真棒的棒",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"0f890d7b7c04": {
+"text": "罢，罢了的罢",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"5aba683516c2": {
+"text": "介绍",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"3fb96c4e844d": {
+"text": "声明",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"b20b712eaa85": {
+"text": "妖怪",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"c8cf7db6d82e": {
+"text": "规矩",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"a360dbadcefb": {
+"text": "劈面",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"bb022553555a": {
+"text": "幸福",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"94da053aaf48": {
+"text": "向日葵",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"9e4a97429a6a": {
+"text": "默读课文，说一说王葆为什么想得到一个宝葫芦。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"ce9ab9636771": {
+"text": "奶奶给王葆讲了哪些故事？选一个，根据已有内容创编故事，讲给同学听。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"99d9f498f46e": {
+"text": "当王葆真的得到了一个宝葫芦时，他逐渐认识到靠宝葫芦不劳而获，带给他的不是幸福，而是烦恼。这是怎么回事呢？感兴趣的同学可以读读《宝葫芦的秘密》这本书。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"b09403419dc9": {
+"text": "宝葫芦的秘密（节选）",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"7134b95532b2": {
+"text": "每天下午，孩子们放学后，总喜欢到巨人的花园里去玩。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"8fe18199d747": {
+"text": "这是一个很可爱的大花园。园里长满了柔嫩的青草，草丛中到处露出星星似的美丽花朵。还有十二棵桃树，春天开出淡红色和珍珠色的鲜花，秋天结出丰硕的果子。小鸟们在树上唱着悦耳的歌，歌声是那么动听，孩子们都停止了游戏来听他们唱歌。“我们在这儿多么快乐！”孩子们欢叫着。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"e436287f7448": {
+"text": "有一天，巨人回来了。之前，他离家去看朋友，在那里一住就是七年。现在他回到家，看见孩子们正在花园里玩。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"9837cc87e18c": {
+"text": "“你们在这儿做什么？”他叱责道。孩子们吓得跑开了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"4fcee1b7fedc": {
+"text": "“我自己的花园就是我自己的花园，”巨人自言自语道，“这是随便什么人都懂得的。除了我自己以外，我不允许任何人在里面玩。”于是他在花园的四周砌了一道高墙，挂出一块布告牌：",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"ce3ea2e0f43c": {
+"text": "那些可怜的孩子们现在没有地方玩了，只能在高墙外面转来转去，谈论着墙内美丽的花园。“我们从前在那儿是多么快乐啊！”他们都这样说。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"e9ee736d4cd0": {
+"text": "春天来了，乡下到处开着小花，到处有小鸟歌唱。单单在巨人的花园里，仍旧是冬天的景象。小鸟不肯在他的花园里唱歌，因为那里没有孩子们的踪迹；桃树也忘了开花；偶尔有一朵美丽的花从草丛中伸出头来，可是一看见那块布告牌，就马上缩回到地里睡觉去了。高兴的只有雪和霜两位。他们嚷道：“春天把这个花园忘记了，我们一年到头都可以住在这儿啦！”雪用他的白色大衣覆盖着青草，霜把所有的树枝涂成了银色。他们还请来北风同住。北风身上裹着皮衣，整天在花园里呼啸着。他说：“这是个好地方，我们一定要请雹来玩一玩。”于是雹也来了。他每天总要在屋顶上闹三个钟头，然后又在花园里绕着圈子用力跑。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"9fb53805f1a2": {
+"text": "“我不懂为什么春天来得这样迟，”巨人坐在窗前，望着窗外那凄凉的花园，“我盼望天气快点儿变好。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"fe84f386e3b4": {
+"text": "可是春天始终没有来，夏天也没有来。秋天给每个花园带来了金色果实，但巨人的花园却什么也没有。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"692e31012373": {
+"text": "一天早晨，巨人还在睡觉，忽然听见了动人的音乐。他以为是国王的乐队从门外走过，其实是一只小小的梅花雀在窗外唱歌。他很久没有听见小鸟在花园里唱歌了，觉得这是全世界最动听的音乐。这时，雹停止了疯闹，北风也不再吼叫，一缕阳光从窗外射进来。“春天到底来了。”巨人说。他跳下床往外看。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a6fbb91a8f01": {
+"text": "他看见一幅奇特的景象。孩子们从墙上一个小洞爬进花园里来了，他们都坐在桃树上面。桃树看见孩子们回来十分高兴，纷纷用花朵把自己装饰起来，还在孩子们头上轻轻地舞动胳膊。小鸟们快乐地飞舞歌唱。花儿们也从绿草丛中伸出头来。这的确是很可爱的景象。只有一个角落还是冬天。这是花园里最远的角落，一个小男孩正站在那里。他太小了，手还挨不到树枝，只好在树旁转来转去，哭得很厉害。这棵可怜的树仍然满身盖着雪和霜，北风还在树顶上吼叫。“快爬上来，孩子！”桃树一面对小男孩说，一面尽可能地把树枝垂下去，然而孩子还是太小了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"324006a9cdac": {
+"text": "巨人看见这个情景，心也软了。他对自己说：“我多么自私啊！现在我明白为什么春天不肯到这儿来了。”他十分后悔自己先前的举动。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"40ccea75ca08": {
+"text": "他轻轻地走下楼，静悄悄地打开前门，走进花园里。孩子们看见他，非常害怕，立刻逃走了，花园里又出现了冬天的景象。只有那个小男孩没有跑开，因为他的眼里充满了泪水，看不见巨人走过来。巨人悄悄地走到他后面，轻轻抱起他，放到树枝上。这棵树马上开花了，小鸟们也飞来歌唱。小男孩伸手搂住巨人，亲吻着他的脸颊。别的孩子看见巨人不再像先前那样凶狠了，也都跑了回来。春天也跟着一起回来了。巨人对他们说：“孩子们，花园现在是你们的了。”他拿出一把大斧子，拆除了围墙。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"17988efebd1b": {
+"text": "从那以后，巨人的花园又成了孩子们的乐园。孩子们站在巨人的脚下，爬上巨人的肩膀，尽情地玩耍。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"d2fac3e090ab": {
+"text": "许多年过去，巨人老了。他不能再跟孩子们一块儿玩了，只能坐在椅子上看孩子们玩各种游戏，同时也欣赏着他自己的花园。他说：“我有许多美丽的花，可孩子们却是最美丽的花。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"31574a9a609f": {
+"text": "硕，丰硕的硕",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"116b6aede4bf": {
+"text": "允，允许的允",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f5f4b9e5914b": {
+"text": "砌",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"cba05239ff81": {
+"text": "覆，覆盖的覆",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"0a48597b0eb3": {
+"text": "啸，呼啸的啸",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"53d707a328ab": {
+"text": "缕，一缕的缕",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c7ed9ef64f27": {
+"text": "搂",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"487e9343311f": {
+"text": "颊，脸颊的颊",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d4d66b196a4a": {
+"text": "牌，品牌的牌",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f25a3dce2707": {
+"text": "禁，禁止的禁",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"95ff9cea44a0": {
+"text": "惩，惩罚的惩",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"71027f0115b0": {
+"text": "踪，踪迹的踪",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"77d1303b6c6b": {
+"text": "私，自私的私",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a0bdc2e26738": {
+"text": "拆，拆除的拆",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ccafac8650ab": {
+"text": "柔嫩",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"a608b9f0ca39": {
+"text": "丰硕",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"71989066d04f": {
+"text": "允许",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"08cff9ba6436": {
+"text": "禁止",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"73966df0a8b2": {
+"text": "踪迹",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"339d264935f7": {
+"text": "呼啸",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"6f791042f1b3": {
+"text": "始终",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"ae19d4edea7d": {
+"text": "吼叫",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"0c10f7ab8d03": {
+"text": "自私",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"4cb17bf777f6": {
+"text": "举动",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"f0ba590a4933": {
+"text": "脸颊",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"d57ba3827abf": {
+"text": "凶狠",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"f74ed9016dce": {
+"text": "拆除",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"74962fa32e18": {
+"text": "后",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"45039fb9cc03": {
+"text": "记",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-8%",
+"marks": false
+},
+"01732089fe18": {
+"text": "朗读课文，边读边想象画面。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"022c31715d59": {
+"text": "说说巨人的花园发生了哪些变化，巨人又有什么转变。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"d3c2c9aff1c7": {
+"text": "发挥想象，把孩子们在巨人的花园里尽情玩耍的情景写下来。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"27567ffad9ad": {
+"text": "巨人的花园",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"2652b31b1df2": {
+"text": "在海的远处，水是那么蓝，像最美丽的矢车菊花瓣；又是那么清，像最明亮的玻璃。同时它又是那么深，深得任何铁锚都达不到底。要想从海底一直达到水面，必须把许多许多教堂的尖塔一个一个地叠起来才成。海底的人就住在这下面。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"8fbd8c25eff9": {
+"text": "不过，千万不要以为那儿只是一片铺满了白沙的海底。不是的，那儿生长着最奇异的树木和其他植物。它们的枝干和叶子是那么柔软，只要水轻微地流动一下，它们就摇动起来，好像活的一样。鱼儿们在这些枝叶中间游来游去，像是天空中的飞鸟。海里最深的地方有一座海王的宫殿。它的墙是用珊瑚砌成的，尖顶的高窗子是用最亮的琥珀做成的，屋顶上铺着黑色的蚌壳，它们随着水的流动可以自动开合。这简直太好看了，因为每一个蚌壳里面都含有亮晶晶的珍珠。随便哪一颗珍珠都可以成为王后皇冠上最耀眼的装饰品。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"b350d76ba91f": {
+"text": "住在海底的海王已经独自生活了好多年，他的老母亲为他管理着家务。她是一个聪明的女人，可是对于自己高贵的出身总感到不可一世，因此她的尾巴上老是戴着一打牡蛎——其余的显贵只能每人戴上半打。除此以外，她是值得大加称赞的，特别是因为她非常爱那些小小的海公主——她的孙女们。她们是六个美丽的女孩，而她们之中，那位最年幼的要算是最美丽的了。她的皮肤光滑柔嫩，像玫瑰的花瓣；她的眼睛是蔚蓝色的，像最深的湖水。不过跟其他公主一样，她没有腿，她的下身是一条鱼尾。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"bfbeee01a4b1": {
+"text": "她们可以把漫长的日子消磨在王宫里，在墙上长着鲜花的大厅里。那些琥珀镶的大窗子是开着的，鱼儿向她们游去，正如我们打开窗子的时候，燕子会飞进来一样。不过鱼儿会一直游向这些公主，在她们手里找东西吃，让她们抚摸自己。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"a87a91ac5027": {
+"text": "宫殿外面有一座很大的花园，里边生长着许多火红和深蓝色的树木。树上的果子亮得像黄金，花朵开得像燃烧着的火，枝干和叶子在不停地摇动。地上全是最细的沙子，蓝得像硫黄发出的光焰。在那儿，处处都闪烁着一种奇异的蓝色光彩。你很容易以为自己是在高高的空中而不是在海底，你的头上和脚下全是一片蓝天。当海非常沉静的时候，你可以瞥见太阳：它像一朵紫色的花，从它的花萼里射出各种颜色的光。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"930af5667355": {
+"text": "在花园里，每一位公主都有自己的一小块地方，在那里她们可以随意栽种。有的把自己的花坛布置得像一条鲸鱼，有的觉得最好把自己的花坛布置得像一个小人鱼。可是最年幼的那位却把自己的花坛布置得圆圆的，像一轮太阳，同时她也只种像太阳一样红的花。她是一个古怪的孩子，不大爱讲话，总是静静地在想着什么。当姐姐们从沉船中弄来新奇的东西装点花园的时候，她除了火红的花以外，只想要一个美丽的大理石像。这石像是一个美丽的男子，它是用一块洁白的石头雕刻出来的，跟一条遭难的船一同沉到海底。在石像旁边，她种了一株像玫瑰花那样红的垂柳。这树长得非常茂盛，它新鲜的枝叶垂向石像，一直垂到那蓝色的沙底。它的倒影带有一种紫蓝的色调。像它的枝条一样，这影子也从不静止：树根和树顶看起来好像在做着亲昵的游戏。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"eb8091360128": {
+"text": "她最大的乐趣是听关于我们人类世界的故事。她的老祖母不得不把自己所知道的关于船只和城市、人类和动物的知识全都讲给她听。特别使她感到美好的事情是：地上的花能散发出香气，而海底的花却不能；地上的森林是绿色的，而且在树枝间游来游去的鱼儿会唱得那么清脆和好听。老祖母所说的“鱼儿”其实就是小鸟，但是假如她不这样讲的话，小公主就听不懂她的故事了，因为小公主还从来没有看到过一只小鸟。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"7492683c271f": {
+"text": "“等你满了十五岁，”老祖母说，“我就准许你浮到水面上去。那时你可以坐在月光底下的石头上面，看巨大的船只从你身边驶过。你也可以看到树林和城市。”",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"844ccce13ef9": {
+"text": "在一年之内，她最大的姐姐就要满十五岁了。可是其余的呢——她们一个比一个小一岁。因此，小公主还要足足地等五个年头才能从海底浮上来，来看看我们的世界。不过，每一位公主都答应大家说，她要把自己第一天看到和发现的东西讲给大家听，因为她们的老祖母所讲的确实不太够——她们希望了解的东西真不知有多少！",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"fe1fea0c44d1": {
+"text": "她们谁也没有那位最年幼的妹妹渴望得厉害，而她恰恰要等最久，同时她是那么地沉默和富于深思。不知道有多少个夜晚，她站在开着的窗子旁边，透过深蓝色的水朝上面凝望，凝望着鱼儿摆动它们的尾巴和翅。她还看到月亮和星星——当然，它们射出的光显得比较弱，但是透过海水，它们看起来要比我们人眼看到的大得多。假如有一块类似黑云的东西在它们下面浮过去的话，她便知道，这如果不是一条鲸鱼从她上面游过，就是一条装载着许多旅客的船在航行。可是那些旅客们怎么也想不到，他们下面有一位美丽的小人鱼，正朝着他们的船伸出一双洁白的小手。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"cc876ca58d60": {
+"text": "现在，那位最大的公主已经到了十五岁，可以浮到水面上去了。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-5%",
+"marks": true
+},
+"0c6473e7a22e": {
+"text": "矢，矢车菊的矢",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"beb9861fbf1e": {
+"text": "殿，宫殿的殿",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"90a162528aff": {
+"text": "抚，抚摸的抚",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"4ddea5c38753": {
+"text": "硫，硫黄的硫",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"1b2937073d85": {
+"text": "鲸，鲸鱼的鲸",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3a07acbdfbc6": {
+"text": "昵，亲昵的昵",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3ef48fa02657": {
+"text": "恰，恰恰的恰",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"afaabe2dd8dc": {
+"text": "这篇课文是著名童话《海的女儿》的开头部分。用较快的速度读一读，说说你觉得奇妙的地方，再和同学交流那位最小的公主给你留下的印象。感兴趣的同学可以完整地读读这篇童话，说说你对最小的公主有了哪些新的了解。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"c39fe1ad4db8": {
+"text": "海的女儿",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a0c173d21d68": {
+"text": "纯朴的乡村，一道独特的风景，一幅和谐的画卷。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": false
+},
+"2b9cdc92ad9d": {
+"text": "蓝天、森林、大海，蕴藏着自然的奥秘；过去、现在、未来，述说着科技的精彩……",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": false
+},
+"0c1a80282f69": {
+"text": "宾，宾馆的宾",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f11bf0f2c9a8": {
+"text": "吉，吉祥的吉",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"1fb7860ac56f": {
+"text": "咸，咸宁的咸",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"5d9eb2a2dfb4": {
+"text": "兆，征兆的兆",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ca7af688bac1": {
+"text": "廷，朝廷的廷",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"b81d52b7e623": {
+"text": "予，给予的予",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"df14449751db": {
+"text": "肿，肿瘤的肿",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ae3a08a252cd": {
+"text": "阶，阶段的阶",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3e5157d42d98": {
+"text": "趾",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"576662e3b401": {
+"text": "巩，巩固的巩",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f808be02a9cc": {
+"text": "政，政治的政",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"53e0289b4c88": {
+"text": "浏，浏览的浏",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"076ddd884c9c": {
+"text": "诗歌，让我们用美丽的眼睛看世界。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": false
+},
+"cd3c392d89f0": {
+"text": "屈，委屈的屈",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"a96239b5cb09": {
+"text": "渊，渊源的渊",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"37d3d82b92f8": {
+"text": "孟，孟子的孟",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"6a493f033a2b": {
+"text": "甫，杜甫的甫",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"c3aa47371fb7": {
+"text": "韩，韩国的韩",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"b66bd66a3619": {
+"text": "愈，愈合的愈",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"bfb7ad585550": {
+"text": "禹",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"20fe925227f9": {
+"text": "锡，无锡的锡",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"aa3a3d6bac14": {
+"text": "仲，仲裁的仲",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3a859b4addb7": {
+"text": "龚",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3742d10bc356": {
+"text": "奔跑，飞舞；驻足，凝望。可爱的动物，我们的好朋友。（图）吴冠中",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": false
+},
+"a783a836e13c": {
+"text": "肝，肝脏的肝",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"068dd8c4356c": {
+"text": "秆",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"5b2cab6dcff5": {
+"text": "俏",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"4fa5ac16e948": {
+"text": "峭，峭壁的峭",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e8d003511a4d": {
+"text": "哺",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"bf96dd9721d0": {
+"text": "浦，浦东的浦",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"ac9c132dd513": {
+"text": "沦，沦为的沦",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"6d456c9c05a5": {
+"text": "抡",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"35fd59e07f9e": {
+"text": "涣",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d13452ef3c0b": {
+"text": "焕",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"549dfe23c785": {
+"text": "俊，李俊的俊",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f10c5d6d8b01": {
+"text": "峻，严峻的峻",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"5f8ffefa58f3": {
+"text": "妙笔写美景，巧手著奇观。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": false
+},
+"4f3e2f6f5755": {
+"text": "深深浅浅的脚印，写满成长的故事。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": false
+},
+"cbb1e605bf3a": {
+"text": "没有伟大的品格，就没有伟大的人，甚至也没有伟大的艺术家，伟大的行动者。，[法国]罗曼·罗兰",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": false
+},
+"6dc3d9680e20": {
+"text": "蔼",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"f6ced851690b": {
+"text": "慷，慷慨的慷",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"4c26de999338": {
+"text": "慨，感慨的慨",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"4630064a015f": {
+"text": "贤，贤良的贤",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"53736c841983": {
+"text": "戚，亲戚的戚",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"3c5f1b44eb2b": {
+"text": "惧，恐惧的惧",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"d53218645dee": {
+"text": "彬",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"fefc77cdc24a": {
+"text": "躁，烦躁的躁",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"4a1c3cffdea6": {
+"text": "焚，焚烧的焚",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-10%",
+"marks": false
+},
+"e83522f924ab": {
+"text": "奇妙的童话，点燃缤纷的焰火，照亮我们五彩的梦。",
+"voice": "zh-CN-XiaoxiaoNeural",
+"rate": "-12%",
+"marks": false
+},
+"bf63ed744423": {
+"text": "你好！我是小墨。点一座小岛，我们出发吧！",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"14c8ad53d006": {
+"text": "点一点卡片：先听读音，再翻过来看看它在课文里的样子。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"5bc8cd496161": {
+"text": "先听题目，想一想，再说给爸爸妈妈听。也可以录下来，自己听一听说得清不清楚。",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"bb3812753a61": {
+"text": "太棒了！",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"5b32fd0d14f0": {
+"text": "答对啦！",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"13f1db00dc29": {
+"text": "真不错！",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+},
+"9a25c138d059": {
+"text": "你真厉害！",
+"voice": "zh-CN-XiaoyiNeural",
+"rate": "-5%",
+"marks": false
+}
+}

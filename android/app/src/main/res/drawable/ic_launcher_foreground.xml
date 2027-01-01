@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 小墨：沿用网页版的墨水滴形象（原 SVG 视框 100×110），缩小一半放进自适应图标的安全区 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:translateX="29" android:translateY="27" android:scaleX="0.5" android:scaleY="0.5">
+        <path android:fillColor="#3442A8" android:pathData="M50,4 C58,22 88,42 88,68 C88,90 71,104 50,104 C29,104 12,90 12,68 C12,42 42,22 50,4Z" />
+        <path android:strokeColor="#59FFFFFF" android:strokeWidth="5" android:strokeLineCap="round" android:pathData="M50,4 C46,14 40,20 34,28" />
+        <path android:fillColor="#5FC27E" android:pathData="M52,2 Q62,-4 70,4 Q61,10 52,2Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M26,54 A10,12 0 1,0 46,54 A10,12 0 1,0 26,54Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M54,54 A10,12 0 1,0 74,54 A10,12 0 1,0 54,54Z" />
+        <path android:fillColor="#1B1B2F" android:pathData="M32.5,56 A5.5,5.5 0 1,0 43.5,56 A5.5,5.5 0 1,0 32.5,56Z" />
+        <path android:fillColor="#1B1B2F" android:pathData="M56.5,56 A5.5,5.5 0 1,0 67.5,56 A5.5,5.5 0 1,0 56.5,56Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M38,53 A2,2 0 1,0 42,53 A2,2 0 1,0 38,53Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M62,53 A2,2 0 1,0 66,53 A2,2 0 1,0 62,53Z" />
+        <path android:fillColor="#BFFF8FB1" android:pathData="M20,70 A6,4 0 1,0 32,70 A6,4 0 1,0 20,70Z" />
+        <path android:fillColor="#BFFF8FB1" android:pathData="M68,70 A6,4 0 1,0 80,70 A6,4 0 1,0 68,70Z" />
+        <path android:fillColor="#E86A6A" android:strokeColor="#7A2E3A" android:strokeWidth="3.5" android:strokeLineCap="round" android:pathData="M41,62 Q50,72 59,62" />
+    </group>
+</vector>

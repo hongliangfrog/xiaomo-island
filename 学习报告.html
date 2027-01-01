@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学习报告 · 三年级学习岛</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+<link rel="stylesheet" href="web/shared/base.css">
+<style>
+  main { max-width: 1100px; margin: 0 auto; padding: 16px 20px 60px; }
+  .rp-hero { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; padding: 18px 22px; }
+  .rp-hero h1 { margin: 0 0 4px; }
+  .rp-sec { padding: 16px 22px; margin-top: 16px; }
+  .rp-sec h2 { margin: 0 0 4px; font-size: 22px; }
+  .rp-sec h3 { margin: 16px 0 6px; font-size: 18px; }
+  .rp-empty { color: #8a8178; background: #F7F3EA; border-radius: 12px; padding: 10px 14px; }
+  .rp-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 16px; }
+  .rp-stat { background: #fff; border-radius: 16px; padding: 14px; box-shadow: 0 2px 0 rgba(0,0,0,.05); border: 1px solid #eee6d6; }
+  .rp-stat .ico { font-size: 28px; } .rp-stat .big { font-size: 26px; font-weight: 700; margin: 2px 0; }
+  .rp-chart { width: 100%; height: auto; max-height: 260px; }
+  .rp-leg { display: flex; gap: 14px; font-size: 14px; } .rp-leg i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 4px; vertical-align: -1px; }
+  .rp-ins { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 10px; margin-top: 8px; }
+  .rp-in { border-radius: 14px; padding: 10px 14px; border-left: 6px solid #c9c2b4; background: #fff; }
+  .rp-in p { margin: 4px 0 8px; line-height: 1.6; }
+  .rp-in.rp-warn { border-color: #E07A5F; background: #FFF4F0; } .rp-in.rp-tip { border-color: #E9B949; background: #FFFBEA; }
+  .rp-in.rp-good { border-color: #2FA58A; background: #EEF9F4; } .rp-in.rp-info { border-color: #3D8FD1; background: #F1F7FD; }
+  .rp-list { padding-left: 20px; line-height: 1.75; } .rp-list li { margin: 4px 0; }
+  .rp-list li.rp-warn::marker { color: #E07A5F; } .rp-list li.rp-tip::marker { color: #E9B949; } .rp-list li.rp-good::marker { color: #2FA58A; }
+  .rp-tbl { width: 100%; border-collapse: collapse; font-size: 15px; margin: 6px 0 10px; }
+  .rp-tbl th, .rp-tbl td { border-bottom: 1px solid #eee6d6; padding: 6px 8px; text-align: left; }
+  .rp-tbl th { background: #F7F3EA; font-weight: 700; }
+  .rp-bar { display: inline-flex; align-items: center; gap: 6px; } .rp-bar i { display: inline-block; height: 10px; border-radius: 5px; min-width: 2px; max-width: 120px; }
+  .rp-bar::before { content: ''; } .rp-bar em { font-style: normal; font-size: 13px; color: #6D6472; }
+  .rp-chip { display: inline-block; margin: 3px 6px 3px 0; padding: 3px 10px; border-radius: 999px; background: #F1F7FD; border: 1px solid #cfe1f3; font-size: 14px; text-decoration: none; color: #2d5f8f; }
+  .rp-deep { display: inline-block; background: #FFE07A; color: #7A5B00; border-radius: 6px; padding: 0 6px; font-size: 12px; margin-right: 6px; }
+  .rp-ai { margin-top: 10px; line-height: 1.75; } .rp-ai h4 { margin: 12px 0 4px; font-size: 17px; }
+  @media print { .btn, #topbar, .xm-fab { display: none !important; } .rp-sec { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<header id="topbar"><a class="logo" href="index.html" id="logo"></a><span class="grow"></span><span class="muted" style="font-size:15px">学习报告 · 语文 · 数学 · 英语</span></header>
+<main></main>
+<script src="web/shared/core.js"></script>
+<script src="web/shared/agent/token.js"></script>
+<script src="web/shared/agent/lines.js"></script>
+<script src="web/shared/agent/brain.js"></script>
+<script src="web/shared/agent/insight.js"></script>
+<script src="web/shared/agent/voice.js"></script>
+<script src="web/shared/agent/report.js"></script>
+<script>document.getElementById('logo').innerHTML = inkSVG() + '<span>学习岛</span>';</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+ "_说明": "对话类活动的说话人和顺序：键是 单元_活动序号，值是 [[文字块序号, 角色], ...]（按说话顺序）；看 scratch/shots/wy/ 的拼图定的",
+ "1_3": [[0, "pal"], [1, "zhangyinuo"]],
+ "1_4": [[0, "narr"], [2, "narr"], [3, "dad"], [4, "peck"], [5, "dad"], [6, "peck"], [7, "mum"], [8, "peck"], [9, "girl"], [10, "peck"], [11, "grandpa"], [13, "friends"], [12, "peck"], [14, "all"], [15, "peck"]],
+ "1_6": [[1, "nana"], [4, "tutu"], [0, "tutu"], [2, "nana"], [5, "nana"], [6, "tutu"]],
+ "1_7": [[0, "mswang"], [6, "mswang"], [2, "wukai"], [3, "zhangxg"], [1, "mswang"], [7, "kids"], [5, "mswang"], [9, "wukai"], [11, "zhangxg"], [8, "mswang"], [4, "wukai"], [10, "zhangxg"]],
+ "2_5": [[0, "narr"], [2, "nana"], [5, "nana"], [6, "nana"], [7, "nana"], [8, "nana"], [9, "nana"], [12, "nana"], [10, "nana"], [11, "nana"], [13, "nana"], [14, "nana"], [15, "mum"]],
+ "3_5": [[0, "narr"], [2, "pat"], [4, "pit"], [1, "pit"], [3, "dad"], [5, "pat"], [7, "pit"], [6, "pat"], [9, "pat"], [8, "pit"], [10, "dad"], [12, "pat"], [13, "pit"], [15, "dad"], [11, "pat"], [14, "pit"], [16, "all"], [18, "dad"], [17, "pat"], [19, "pit"]],
+ "4_4": [[0, "narr"], [1, "nana"], [2, "mingming"], [3, "nana"], [5, "mingming"], [7, "nana"], [4, "mingming"], [6, "nana"], [8, "mum"], [9, "nana"], [10, "nana"], [11, "nana"], [12, "nana"], [13, "mingming"], [14, "nana"], [15, "nana"]],
+ "4_8": [[0, "teacher"], [2, "teacher"], [1, "teacher"], [5, "teacher"], [3, "teacher"], [4, "toby"], [6, "toby"], [7, "toby"]],
+ "5_4": [[0, "narr"], [2, "kids"], [3, "pit"], [4, "kids"], [5, "pit"], [6, "pit"], [8, "pit"], [7, "pat"], [9, "kids"], [12, "pit"], [10, "teacher"], [11, "teacher"], [13, "teacher"], [14, "pit"], [15, "narr"], [16, "pat"], [17, "pit"], [18, "pit"]],
+ "5_7": [[0, "teacher"], [1, "teacher"], [3, "teacher"], [2, "teacher"], [5, "teacher"], [4, "teacher"], [6, "kids"]],
+ "6_4": [[0, "narr"], [3, "pat"], [4, "pat"], [5, "pat"], [7, "grandma"], [6, "grandpa"], [8, "pat"], [9, "pit"], [10, "pat"], [11, "pit"], [12, "pat"], [13, "dad"], [14, "pit"], [15, "pat"], [16, "pat"], [18, "dad"], [17, "pat"]],
+ "6_8": [[0, "lishuai"], [3, "lishuai"], [2, "dongfang"], [4, "lishuai"], [6, "lishuai"], [5, "liluo"], [7, "liluo"]]
+}

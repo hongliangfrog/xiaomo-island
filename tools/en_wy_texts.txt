@@ -1,0 +1,746 @@
+W-0	Let's begin!
+W-0	Welcome
+W-0	unit
+W-1	Join
+W-1	English is easy.
+W-1	Come on and join in.
+W-1	listen
+W-1	Let's begin.
+W-1	Are you ready, kids?
+W-1	sing
+W-1	Yeah!
+W-1	OK. Join in.
+W-1	act
+W-1	speak
+W-1	ABCDEF write
+W-1	look
+W-1	guess
+W-1	draw
+W-1	read
+W-1	colour
+W-1	think
+W-1	play
+W-1	Listen, sing and colour.
+W-2	Look and listen.
+W-2	Listen and sing.
+W-2	Listen and point. Then match.
+W-3	Let's play.
+W-3	Listen and write.
+W-3	Listen and act.
+W-3	ABCDEF
+W-3	Listen and colour.
+W-3	Hello!
+W-3	Meet your new friends.
+W-3	Tutu
+W-3	Nana
+W-3	Toby
+W-3	Pit
+W-3	pat
+W-5	Aa.BC FGg KL NO:P Qa UVWwX Yy
+W-5	D H
+W-5	C
+W-5	Ee
+W-5	g
+W-5	Jjy
+W-5	M
+W-5	d
+W-5	T
+W-5	R
+W-5	X
+W-5	z
+W-5	Z
+W-5	Listen, point and say.
+1-0	Hello, hello!
+1-0	Unit
+1-1	HELLO YOUR
+1-1	WHAT'S
+1-1	NAME?
+1-1	Hello! What's your name?
+1-1	I'm Toby. I'm Toby.
+1-1	Hello, hello, hello!
+1-1	Hello, hello. Let's go!
+1-1	Listen and point. Then sing the song.
+1-2	Listen and number.
+1-3	What's your name?
+1-3	I'm Zhang Yinuo.
+1-3	Work in pairs. Ask and answer.
+1-4	We all Love
+1-4	Peck
+1-4	Peck is a clever bird. We all love him.
+1-4	Good morning, Peck!
+1-4	Good morning!
+1-4	Goodbye, Peck!
+1-4	Goodbye.
+1-4	Hello, Peck!
+1-4	Good night, Peck!
+1-4	Good night!
+1-4	This is Peck.
+1-4	Nice to meet you!
+1-4	Nice to meet you, Peck!
+1-4	Happy birthday, Peck!
+1-4	Read the story.
+1-5	Good Peck!
+1-5	night,
+1-5	Read and match.
+1-6	Good afternoon, Nana.
+1-6	Good morning.
+1-6	Good afternoon, Tutu.
+1-6	Tutu.
+1-6	Morning!
+1-6	Bye, Tutu.
+1-6	Look and say. Then act it out.
+1-7	I'm Ms Wang.
+1-7	I'm Wu Kai.
+1-7	I'm Zhang Xiaoguo.
+1-7	2. Bye.
+1-7	1. How are you today?
+1-7	3. What's your name?
+1-7	4. Nice to meet you, too!
+1-7	Goodbye, children.
+1-7	I'm fine.
+1-7	Goodbye, Ms Wang.
+1-7	I'm OK.
+1-7	Listen and match. Then act it out.
+1-8	Cut
+1-8	2
+1-8	Wu Lili
+1-8	Write
+1-8	Draw
+1-8	Make a name card.
+1-9	Hello. My name is Zhou Yi.
+1-9	Hi, I'm Li Shuai.
+1-9	Nice to meet you, too!
+1-9	ZhouYi
+1-9	Li Shuai
+1-9	Work in pairs. Show and say.
+1-10	ABC
+1-10	The
+1-10	song
+1-10	ABCDEFG
+1-10	HIJKLMN
+1-10	OPQRST
+1-10	UVWXYZ XYz now you see, I can say my A B C.
+1-10	Listen and sing the song.
+1-99	Now I can say my name; greet friends; speak nicely.
+1-1	1. Hi. I'm Toby.
+1-1	Good morning, Tutu.
+1-1	2. Nice to meet you!
+1-1	3. Good afternoon, Nana.
+1-1	4. Goodbye.
+1-1	5. Morning!
+1-2	Helo, hello!
+1-2	How are you?
+1-2	I'm fine. I'm fine.
+1-2	Thank you!
+1-2	Hi, I'm Toby.
+1-2	My name is
+1-2	Read and write your name. Then listen and sing.
+1-3	Hh Jj Kk
+1-3	Aa
+1-3	BbCcDdGgPpTt Vv
+1-3	Ff LL
+1-3	NnSs Xx Zz
+1-3	Mm
+1-3	li
+1-3	Uu
+1-3	Ww
+1-3	Qq
+1-3	Rr
+1-4	F12
+1-4	Esc
+1-4	F3
+1-4	F1
+1-4	F4
+1-4	F8
+1-4	F6
+1-4	F11
+1-4	F2
+1-4	F5
+1-4	F9
+1-4	F10
+1-4	Backspace
+1-4	Tab
+1-4	Q
+1-4	Caps
+1-4	AS[D[F[GH(J(K(LD Z
+1-4	Enter
+1-4	A
+1-4	Lock
+1-4	Shift
+1-4	Alt
+1-4	Ctrl
+1-4	Listen and circle ( ) the letters you hear.
+1-5	B
+1-5	D
+1-5	E
+1-5	F
+1-5	b
+1-5	a
+1-5	G
+1-5	田
+1-5	e
+1-5	H
+1-5	K
+1-5	f
+1-5	S
+1-5	N
+1-5	U
+1-5	V
+1-5	h
+1-5	W
+1-5	k
+1-5	m
+1-5	n
+1-5	t
+1-5	u
+1-5	Y
+1-5	q
+1-5	y
+1-5	Look and read.
+2-0	world
+2-0	Colourful
+2-1	orange
+2-1	yellow
+2-1	red
+2-1	pink
+2-1	blue
+2-1	green
+2-1	purple
+2-1	black
+2-1	brown
+2-1	white
+2-2	rainbow
+2-2	It's red.
+2-2	It's orange and yellow.
+2-2	Oh, what a rainbow!
+2-2	It's green.
+2-2	It's blue and purple.
+2-3	START!
+2-3	Listen and point. What colour is Toby's house?
+2-4	3
+2-4	4
+2-4	Listen and write
+2-5	A colourful
+2-5	necklace
+2-5	What's for Mum?
+2-5	Mum's birthday
+2-5	22
+2-5	Oh, an old necklace.
+2-5	I can paint it.
+2-5	Only white, red, yellow and blue...
+2-5	Let me think...
+2-5	Red and yellow.
+2-5	Blue and yellow.
+2-5	It's orange.
+2-5	A colourful necklace!
+2-5	Happy birthday, Mum!
+2-5	Thank you, my dear!
+2-6	Red and yellow is orange.
+2-6	Colour and say. How does Nana make the colours?
+2-7	It's..
+2-7	Colour the necklace. Then point and say.
+2-9	The lovely butterfly.
+2-9	Hello, hello, hello.
+2-9	Bye-bye, bye-bye, bye-bye.
+2-9	Oh, little butterfly.
+2-9	My little butterfly.
+2-9	Look at the butterfly.
+2-10	Listen again. Then colour and sing.
+2-11	What's your favourite colour?
+2-11	Is it blue?
+2-11	No, no, no.
+2-11	Is it green?
+2-11	Is it pink?
+2-11	Is it red?
+2-11	Is it white?
+2-11	Yes, that's right.
+2-11	Listen and chant.
+2-12	My favourite colour is red.
+2-12	It's red. It's red.
+2-12	And it's red, too.
+2-12	Find your favourite colour in life. Then say.
+2-12	make
+2-12	cake
+2-12	name
+2-12	cat
+2-13	Listen and point. Then read and write.
+2-99	Now I can name colours, like red and blue; use It's... and My favourite colour is...
+2-99	to talk about colours; find colours in life.
+2-1	blaek
+2-1	oroun
+2-1	Read and colour the words.
+2-2	FG
+2-2	CDEF
+2-2	B A
+2-2	What colour is A?
+2-2	It's red!
+2-3	Think and colour. Then point and say.
+2-5	It is...
+2-5	Look and colour. Then say.
+2-6	Colour and say.
+3-0	fun!
+3-0	Numbers are
+3-1	The tiger
+3-1	jump
+3-1	The tiger jump, the tiger jump.
+3-1	Come on, let's do the tiger jump.
+3-1	ten
+3-1	eight
+3-1	six
+3-1	nine
+3-1	seven
+3-1	Hooray!
+3-1	five
+3-1	four
+3-1	three
+3-1	two
+3-1	one
+3-1	Listen and point.
+3-2	Listen again and act.
+3-3	Look and colour the numbers.
+3-4	Five and three.
+3-4	Eight.
+3-4	Work in pairs. Play the game.
+3-5	The ducks
+3-5	Dad, what's wrong?
+3-5	The show is about to begin.
+3-5	Look!
+3-5	Dad, please hurry up.
+3-5	I see ducks!
+3-5	One, two, three, four, five, six, seven, eight, nine, ten!
+3-5	Ducks! How many?
+3-5	Only six?
+3-5	One, two, three, four, five, six.
+3-5	Let's get out and have a look.
+3-5	One, two, three, four!
+3-5	Oh, no!
+3-5	Let's help.
+3-5	Great!
+3-5	OK.
+3-5	Goodbye, ducks!
+3-5	That's OK.
+3-5	Oh, we're late.
+3-5	The ducks are safe!
+3-6	How many little ducks?
+3-6	Look and say.
+3-7	Look, think and say. How many people are in the show?
+3-8	8
+3-8	6
+3-8	10
+3-8	Read, write and say. Then make a puzzle.
+3-9	Call
+3-9	Look and write. Then say.
+3-10	Pos1
+3-10	9
+3-10	5
+3-10	Find numbers in your life.
+3-11	What's the number?
+3-11	It's ten.
+3-11	Numbers
+3-11	Make a poster. Then work in pairs and talk.
+3-12	福
+3-12	Chinese
+3-12	email
+3-12	he
+3-12	pen
+3-99	Now I can say numbers from 1 to 10; use How many...? and What's the number? to talk about numbers; find numbers in life.
+3-99	8 5
+3-1	I
+3-1	0
+3-1	L
+3-1	Circle (O) the numbers.
+3-2	Listen and draw.
+3-3	4 VII
+3-3	X 七三
+3-3	五 11
+3-3	Look and match.
+3-4	Zhao Meng
+3-4	Yang Lele
+3-4	Alice
+3-4	John
+3-4	Listen and write the phone numbers.
+3-5	Paul
+3-5	Pat
+3-5	Sally
+3-5	Rose
+3-5	Lisa
+3-5	Read the children's names. Then listen and write the numbers.
+3-6	THE
+3-6	ROCK
+3-6	NUMBERS
+3-6	Let's go.
+3-6	Sing the numbers rock!
+4-0	My school things
+4-1	4. schoolbag
+4-1	2. pen
+4-1	3.eraser
+4-1	1. pencil case
+4-1	6.book
+4-1	5.ruler
+4-1	7. pencil
+4-1	Listen, point and say. Then look and match.
+4-3	What colour is Tutu's schoolbag?
+4-3	It's
+4-3	green.
+4-3	Work in pairs. Close your book and play the game.
+4-4	What's this?
+4-4	I'm home!
+4-4	Nana! What's this?
+4-4	It's a pencil case.
+4-4	It's an eraser.
+4-4	It's a pencil.
+4-4	Nana, help me, please.
+4-4	OK, Mum.
+4-4	Where's my pencil case?
+4-4	Where's Mingming?
+4-4	Oh, no! What's this?
+4-4	You and me.
+4-4	No pictures on the wall.
+4-4	Let's draw on the paper.
+4-5	It's a pencil case)
+4-5	/ a book.
+4-5	1. What's this?
+4-5	2. What's this?
+4-5	It's a ruler / a pencil.
+4-5	It's an eraser / a pen.
+4-5	3. What's this?
+4-5	It's a schoolbag / a book.
+4-5	4. What's this?
+4-5	Read and circle ( O ).
+4-6	answers.
+4-6	It's a I an...
+4-6	Look and guess. Then listen and find the
+4-7	Draw your school things. Then work in pairs and talk.
+4-8	Open your schoolbag.
+4-8	Take out two books.
+4-8	Take out a ruler.
+4-8	Take out four pencils.
+4-8	Take out three pens.
+4-8	A skipping rope.
+4-9	Listen and write the numbers.
+4-10	Prepare a schoolbag for children in need.
+4-10	Think about:
+4-10	What's in it?
+4-10	How many...?
+4-10	What's in the schoolbag?
+4-10	Pencils and books.
+4-10	How many pencils?
+4-10	Work in pairs. Ask and answer about your schoolbag. Then donate it.
+4-12	write
+4-12	ship
+4-99	Now I can name school things; use What's this? and It's... to talk about school things; talk about my schoolbag.
+4-1	0enc
+4-1	0OOR
+4-1	Write and match.
+4-2	schoolbag
+4-2	pencil
+4-2	pencil case
+4-2	book
+4-2	ruler
+4-2	eraser
+4-3	START
+4-3	Listen and point. What colour is Toby's schoolbag?
+4-4	rulers
+4-4	pens
+4-4	an
+4-4	pencils
+4-4	erasers
+4-4	6op
+4-4	apple
+4-4	dogs
+4-4	apples
+4-4	Think and match. Then read.
+4-5	two pens
+4-5	five rulers
+4-5	one pencil case
+4-5	four pencils
+4-5	three erasers
+4-5	Read and colour.
+4-6	two red schoolbags
+4-6	four green pencils
+4-6	three orange pens
+4-6	one blue pencil case
+4-6	Read and draw.
+4-7	Listen and number. Then point and say.
+4-8	1. How many things are red?
+4-8	2. How many things are orange?
+4-8	3. How many things are blue and yellow?
+4-8	4. How many things are pink and green?
+4-8	Look and answer.
+5-0	classroom
+5-0	In my c
+5-1	wall
+5-1	blackboard
+5-1	door
+5-1	window
+5-1	desk
+5-1	chair
+5-1	floor
+5-1	Listen and colour the things. Then point and sing the song.
+5-2	behind
+5-2	in
+5-2	Where's the ball?
+5-2	in front of
+5-2	It's...
+5-2	beside
+5-2	on
+5-2	under
+5-3	In picture A, the pencil case is on the desk.
+5-3	In picture B, the pencil case is under the chair.
+5-3	Look and find the differences. Then say.
+5-4	bird
+5-4	What's that?
+5-4	A bird!
+5-4	Where is it?
+5-4	It's in front of the window.
+5-4	It's on the floor now.
+5-4	It's on my book.
+5-4	It's in my desk.
+5-4	Look, it's under the desk.
+5-4	Good morning, class.
+5-4	What's that, Pit?
+5-4	Come on, bird.
+5-4	Wow!
+5-4	What can we do?
+5-4	What's next
+5-4	Let it go.
+5-4	Let's keep it in the classroom.
+5-4	Come home with me, bird.
+5-4	Read the story and guess.
+5-5	Where is the bird?
+5-5	Look, point and say.
+5-6	Act out the story.
+5-7	School is over. Let's clean the classroom.
+5-7	Clean the blackboard.
+5-7	Put your chair under the desk.
+5-7	Sweep the floor.
+5-7	See you tomorrow!
+5-7	The classroom is clean.
+5-7	Bye-bye!
+5-8	Where is the ball?
+5-8	It's on the floor.
+5-8	Where are the books?
+5-8	They are on the desk.
+5-8	Work in pairs. Talk about things in the classroom.
+5-9	Look! This is...
+5-9	It's on / in / beside / under / behind / in front of....
+5-9	Draw your classroom. Then talk about it.
+5-10	home
+5-10	no
+5-10	hot
+5-10	box
+5-99	Now I can name things in my classroom, like desks and windows; use Where's...? and It's... to talk about where things are; talk about how to clean my classroom.
+5-1	W1200W
+5-1	Number I is...
+5-1	Write and say.
+5-3	1. The cat is behind the window.
+5-3	2. The green book is on the desk.
+5-3	3. The schoolbag is on the floor.
+5-3	4. The pencils are on the desk.
+5-3	5. The pen is under the red chair.
+5-3	6. The pink ball is under the desk.
+5-3	7. The picture is on the wall.
+5-3	Look and write"√ " or "X"
+5-4	2. Molly 4. Ouyang Tao
+5-4	1. Eric 3. Zhang Ting
+5-4	Mike
+5-4	Mia
+5-4	Wang Lulu
+5-4	ZhaoXiaolei
+5-4	Liu Jia
+5-5	... is behind / beside / in front of..
+5-5	Look at the children in your classroom and say.
+5-6	Listen and order.
+5-7	One, two, three...
+5-7	Oh, it's Wang Lan.
+5-7	Where are you?
+5-7	Oh, it's Pete.
+5-7	Who's behind the curtain?
+5-7	Who's behind the door?
+5-7	Where's Li Hao?
+5-7	Who's on the chairs?
+5-7	Oh, it's Mary.
+5-7	Ha ha, he's in the bushes.
+5-7	Let's play hide-and-seek.
+6-0	family
+6-0	Meet my 1
+6-1	dad
+6-1	me
+6-1	mum
+6-1	HAPPY
+6-1	MY
+6-1	FAMILY
+6-1	Hello, Dad. Hello, Mum.
+6-1	Read with me. Read with me.
+6-1	sister
+6-1	brother
+6-1	Hello, Brother. Hello, Sister.
+6-1	Play with me. Play with me.
+6-1	Good morning, Grandpa.
+6-1	Good morning, Grandma.
+6-1	grandma
+6-1	grandpa
+6-1	Have some tea. Have some tea.
+6-1	uncle
+6-1	aunt
+6-1	Good morning, Uncle.
+6-1	Good morning, Aunt.
+6-1	Long time no see. Long time no see.
+6-1	Listen and chant. Then point and say.
+6-2	Circle () the family words.
+6-3	BINGO
+6-3	Play the game.
+6-4	Family
+6-4	Rop
+6-4	sports
+6-4	Today is family sports day.
+6-4	This is Dad. This is Mum.
+6-4	That is Grandpa. That is Grandma. And that is their dog, Lucky.
+6-4	We are the best!
+6-4	We can win!
+6-4	One, two, three, go!
+6-4	Come on, Mum!
+6-4	Good job, Grandma!
+6-4	Great, Grandpa!
+6-4	Ready? Go!
+6-4	Are you all right?
+6-4	Yes, I'm fine.
+6-4	Thank you.
+6-4	What a great day!
+6-4	Well done, Pit!
+6-5	1. This is my
+6-5	3. He is my
+6-5	is my grandpa.
+6-5	i
+6-5	This is me.
+6-5	4. This is my
+6-5	二, Pit.
+6-5	protner
+6-5	5. She is my
+6-5	Look and write.
+6-6	grandfather
+6-6	mother
+6-6	grandmother
+6-6	father
+6-6	Match and say.
+6-7	Who is this / that?
+6-8	Hi, Dongfang Yutong.
+6-8	Hi, Li Shuai. This is my cousin. Her name is Li Luo.
+6-8	Who's this?
+6-8	Hello, Li Luo.
+6-8	Hi, Li Shuai.
+6-8	Nice to meet you.
+6-8	Nice to meet you, too.
+6-8	Listen, read and act.
+6-9	Anna
+6-9	Peter
+6-9	Lucy
+6-9	Ben
+6-9	Emma
+6-9	Lily
+6-9	Sam
+6-9	Tom
+6-9	1. Who is Lily's grandma?
+6-9	2. Who is Mike's sister?
+6-9	3. Who is Tom and Sam's mother?
+6-9	4. Who is Tom's brother?
+6-9	5. Who is Lily's uncle?
+6-9	Look at the family tree and answer the questions.
+6-10	This is my brother.
+6-10	Draw your family tree. Then work in pairs, point and say.
+6-11	music
+6-11	cute
+6-11	student
+6-11	sun
+6-11	run
+6-99	Now I can name family members, like father and mother; use This / That is... to talk about my family; talk about a happy family.
+6-1	1. This is my St S t e!
+6-1	2. This is my
+6-1	3. This is my
+6-1	uncte
+6-2	a. This is my brother.
+6-2	1. Who's that?
+6-2	b. That is my aunt.
+6-2	2. Who's this?
+6-2	c. This is my grandma.
+6-2	3. Who's that?
+6-2	d. That is my dad.
+6-2	4. Who's this?
+6-3	my mother's
+6-3	This is
+6-3	book.
+6-3	my mother
+6-3	my brother
+6-3	That is
+6-3	ball.
+6-3	my brother's
+6-3	your sister
+6-3	What's
+6-3	name?
+6-3	your sister's
+6-4	mother's mother mother's father mother's brother mother's sister father's mother father's father father's brother father's sister
+6-4	Find out the words. Then match.
+6-5	n5
+6-5	Meet wy family andme!
+6-5	Who is she? Who is she?
+6-5	She is my mother, my dear, dear mother!
+6-5	Who is he? Who is he?
+6-5	He is my father, my dear, dear father!
+6-5	Meet my family and me!
+6-5	He is my brother, my dear, dear brother!
+6-5	She is my sister, my dear, dear sister!
+6-5	My mother, my father, my brother, my sister and me.
+6-5	We're a happy family!
+6-5	米
+6-6	Where is l are my...?
+6-7	Dear family,
+6-7	Happy New Year!
+6-7	I love you!
+6-7	Yours, Tutu
+6-7	Read and make a card for your family.
+P-0	PLAYS
+P-0	The magic paintbrush
+P-0	(Ma Liang likes drawing. One day, he meets an old man.) Old Man: (The old man puts a paintbrush on the desk.) Ma Liang: (Ma Liang paints a brown and white bird.) Bird: (The bird flies.) Ma Liang: (Ma Liang paints a yellow dog.) Dog: (The dog runs.) Ma Liang: paintbrush!
+P-0	You're a good boy, Ma Liang. Here you are.
+P-0	A paintbrush!
+P-0	Cheep! Cheep!
+P-0	Woof! Woof!
+P-0	Wow! It's a magic
+P-0	Girl: (Ma Liang paints noodles.) Girl: Boy: (Ma Liang paints a coat.) Boy:
+P-0	I'm hungry!
+P-0	Noodles! Thank you, Ma Liang!
+P-0	I'm cold!
+P-0	A coat! Thank you, Ma Liang!
+P-0	(The emperor hears of Ma Liang's magic paintbrush.) Emperor: (Ma Liang paints an island in the sea.) I don't want an island! I want a money tree!
+P-0	Ma Liang, I want a money tree!
+P-0	Emperor: (Ma Liang paints a money tree on the island.) Good! Now, I want a ship!
+P-0	Emperor: (Ma Liang paints a ship. The emperor gets on the ship.) Emperor: (Ma Liang paints some wind.) Emperor: (Ma Liang paints more wind.) Oh, no! Help! Help!
+P-0	Good! Now I want some wind!
+P-0	More wind!
+P-0	Emperor: (The emperor falls into the sea.) (After that, Ma Liang uses his magic paintbrush to do many good things. He helps many people, and they all like him.)
+P-0	Kong Rong gives out pears
+P-0	Kong Rong:
+P-0	Hello. My name is Kong Rong. I'm four years old. I've got six brothers.
+P-0	Big Brothers: Little Brother:
+P-0	Hello. We're the big brothers.
+P-0	Hello. I'm the little brother.
+P-0	Father: Children: Mother: Little Brother: Father:
+P-0	Hello, children!
+P-0	Hello, Father!
+P-0	Welcome home!
+P-0	Look! Pears.
+P-0	Can you help me, Kong Rong?
+P-0	(Kong Rong helps give out the pears.) Kong Rong: A big, good pear! Thank you!
+P-0	Here you are, Big Brother.
+P-0	Big Brother 1: Kong Rong: Big Brother 2: Kong Rong: Big Brother 3: Kong Rong:
+P-0	A big, juicy pear! Thank you!
+P-0	A big, lovely pear! Thank you!
+P-0	A big, sweet pear! Thank you!
+P-0	Big Brother 4: Kong Rong: Big Brother 5: Kong Rong: Little Brother: Mother: Kong Rong: (The brothers eat their pears.) Father: Mother:
+P-0	A big, beautiful pear! Thank you!
+P-0	Here you are, Little Brother.
+P-0	A big, yellow pear! Thank you!
+P-0	How about you, Kong Rong?
+P-0	I want this small, nice pear. Thank you.
+P-0	Thank you, Kong Rong. You're a clever boy.
+P-0	And you're a very kind boy, too.

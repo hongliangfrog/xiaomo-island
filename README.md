@@ -1,8 +1,30 @@
+<div align="center">
+
 # 小墨学习岛（Xiaomo Island）
 
-> [English](README.en.md) · **协议**：[MIT](LICENSE)
+**离线优先的小学语数英互动学习平台**  
+Web 网站 + 安卓 App · 教材抽取与生成工具链 · 可选本机 AI 老师服务 · 自备教材开箱即用
 
-![小墨学习岛界面总览](docs/assets/overview.jpg)
+<p>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square" alt="License MIT" /></a>
+  <img src="https://img.shields.io/badge/Android-Kotlin%20%2B%20Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin Compose" />
+  <img src="https://img.shields.io/badge/Web-HTML%20%2F%20CSS%20%2F%20JS-F59E0B?style=flat-square&logo=javascript&logoColor=white" alt="Web" />
+  <img src="https://img.shields.io/badge/Tools-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Mode-Offline--first-0f172a?style=flat-square" alt="Offline-first" />
+</p>
+
+<p>
+  <a href="README.en.md">English</a> ·
+  <a href="#快速开始">快速开始</a> ·
+  <a href="#目录结构">目录结构</a> ·
+  <a href="LICENSE">MIT License</a>
+</p>
+
+<img src="docs/assets/overview.jpg" width="860" alt="小墨学习岛 12 宫格界面总览" />
+
+</div>
+
+---
 
 离线运行的小学（含三年级）语数英互动学习平台，包含 **Web 互动网站**、**Kotlin + Jetpack Compose 安卓 App**、**教材抽取与内容生成工具链**以及可选的本机 AI 老师服务。
 
